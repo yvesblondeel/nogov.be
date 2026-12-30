@@ -1,0 +1,87 @@
+name: Propose Situational Briefing Update (Gemini)
+
+on:
+  schedule:
+    # Twice daily: 07:00 & 17:00 UTC (08:00 & 18:00 CET / 09:00 & 19:00 CEST)
+    - cron: "0 7,17 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+concurrency:
+  group: briefing-proposal
+  cancel-in-progress: false
+
+jobs:
+  propose-briefing-update:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Set up Python
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Gemini SDK
+        run: pip install --no-cache-dir -r requirements.txt
+
+      - name: Evaluate latest Belgian news with Gemini
+        id: evaluate
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+          GEMINI_MODEL: ${{ vars.GEMINI_MODEL }}
+        run: |
+          python3 scripts/update_briefing.py \
+            --refresh-feeds \
+            --pr-title-out /tmp/briefing_pr_title.txt \
+            --pr-body-out /tmp/briefing_pr_body.md
+
+          if [ -n "$(git status --porcelain data/briefing.json)" ]; then
+            echo "changed=true" >> "$GITHUB_OUTPUT"
+          else
+            echo "changed=false" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Open or update Pull Request for owner approval
+        if: steps.evaluate.outputs.changed == 'true'
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          BRANCH="briefing-proposal"
+          DEFAULT_BRANCH="${{ github.event.repository.default_branch }}"
+          if [ -z "$DEFAULT_BRANCH" ]; then
+            DEFAULT_BRANCH="main"
+          fi
+
+          git config user.name "nogov-briefing-bot"
+          git config user.email "bot@nogov.be"
+
+          git checkout -B "$BRANCH"
+          git add data/briefing.json
+          if [ -f data/translations_cache.json ] && [ -n "$(git status --porcelain data/translations_cache.json)" ]; then
+            git add data/translations_cache.json
+          fi
+
+          PR_TITLE="$(cat /tmp/briefing_pr_title.txt)"
+          git commit -m "chore(briefing): $PR_TITLE"
+          git push --force origin "$BRANCH"
+
+          EXISTING_PR="$(gh pr list --head "$BRANCH" --base "$DEFAULT_BRANCH" --state open --json number --jq '.[0].number // empty')"
+          if [ -n "$EXISTING_PR" ]; then
+            gh pr edit "$EXISTING_PR" --title "$PR_TITLE" --body-file /tmp/briefing_pr_body.md
+            echo "Updated existing Pull Request #$EXISTING_PR for review."
+          else
+            gh pr create \
+              --base "$DEFAULT_BRANCH" \
+              --head "$BRANCH" \
+              --title "$PR_TITLE" \
+              --body-file /tmp/briefing_pr_body.md
+            echo "Created new Pull Request for review."
+          fi

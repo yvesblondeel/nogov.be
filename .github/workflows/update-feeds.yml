@@ -1,0 +1,37 @@
+name: Update Belgian News Feeds
+
+on:
+  schedule:
+    # Runs every 15 minutes (free on public GitHub Pages repos)
+    - cron: "*/15 * * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-feeds:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Fetch latest RTBF, VRT NWS & Brussels Times feeds (+ optional DeepL EU translations)
+        env:
+          DEEPL_API_KEY: ${{ secrets.DEEPL_API_KEY }}
+        run: python3 scripts/fetch_feeds.py
+
+      - name: Commit updated data files if changed
+        run: |
+          if [ -n "$(git status --porcelain data/feeds.json data/translations_cache.json)" ]; then
+            git config user.name "nogov-feed-bot"
+            git config user.email "bot@nogov.be"
+            git add data/feeds.json
+            if [ -f data/translations_cache.json ]; then
+              git add data/translations_cache.json
+            fi
+            git commit -m "chore(feeds): refresh RTBF, VRT NWS & Brussels Times feeds"
+            git push
+          else
+            echo "No feed changes."
+          fi

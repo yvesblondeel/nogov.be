@@ -1,0 +1,882 @@
+{
+  "fetchedAt": "2026-12-30T23:25:43.156828Z",
+  "caretakerStartIso": "2026-12-12T15:00:00+01:00",
+  "translation": {
+    "provider": "DeepL",
+    "enabled": true,
+    "translatedNew": 0,
+    "cacheHits": 93,
+    "error": null
+  },
+  "status": {
+    "frLive": true,
+    "nlLive": true,
+    "enLive": true,
+    "frSourcesOk": 4,
+    "nlSourcesOk": 5,
+    "enSourcesOk": 4
+  },
+  "fr": [
+    {
+      "id": "fr-live-1-lerecapdu29dec",
+      "title": "Le récap du 29 décembre : Vooruit refuse la proposition de Bart De Wever, le Conseil de sécurité de l'ONU se réunit en urgence et le poste de Premier ministre ouvert à Alberto Núñez Feijóo en Espagne",
+      "summary": "",
+      "category": "Coalition Arizona",
+      "timestamp": "2026-12-29T22:37:03Z",
+      "url": "https://news.google.com/rss/articles/CBMi0wJBVV95cUxQOEZwbEVHVE53a0phbTBwZkR1T0EtTkNLbFRkR29EWHZmQS0xemJ1aGZxY1NjVVNobnJUWDduNVFJeVdSQ3RxR3IydlNIVnRXci0yLTdNekthTWJxaWZ4amJyam1kaG5zNC1HSWI2NncyZkxubnNfVEdhdkExSFRNQjBvNW9LVEU5WjI1eGhNNXVYYXVoaUxBZVVaUHVjTXZjWjNCdHJONUFHcjN1elkyTm5ic3Z5VnNWMmQxeU12STBMbHYtV2NJRnBwczM5Q29HM3B1a0FHUEtlbUNKWElFVVlQeFY4OFNzU05GMkIza3otS1doQ1hwMkh6dkZIMDllSXpmN3Bia0pjWktWS2phQlZTeTRlbURsekU1WmRDU1ZtbnlmbUVKbWlvLWczS2RrTUNCSHpwQnY5ZDNka3dDRmlRSzNqYTNSR2YxWjBFQVNzcVk?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Het overzicht van 29 december: Vooruit wijst het voorstel van Bart De Wever af, de VN-Veiligheidsraad komt in spoedzitting bijeen en de functie van premier in Spanje ligt open voor Alberto Núñez Feijóo",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Zusammenfassung vom 29. Dezember: Vooruit lehnt den Vorschlag von Bart De Wever ab, der UN-Sicherheitsrat tritt zu einer Dringlichkeitssitzung zusammen und in Spanien steht das Amt des Ministerpräsidenten für Alberto Núñez Feijóo offen",
+          "summary": ""
+        },
+        "en": {
+          "title": "29 December round-up: Vooruit rejects Bart De Wever’s proposal, the UN Security Council holds an emergency meeting, and the post of Prime Minister becomes available to Alberto Núñez Feijóo in Spain",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-2-vooruitrejette",
+      "title": "Vooruit rejette la nouvelle proposition de budget de Bart De Wever et la juge déséquilibrée",
+      "summary": "",
+      "category": "Budget 2027",
+      "timestamp": "2026-12-29T11:11:32Z",
+      "url": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPMllIYWx5cjlUclRSOXhieGE4RDY2MHZ5bHBKeU1LRnhGMmM0eEY0djNUaXRBNXFpN0tycGkwRlhpdnlJUi1OdnE2LXBKd2hKeDhtZ3V4YzhJS2cyYVYtX3JUblN2dU4tanBCczhoYVh3OFIwTFppUXVZMHp6d3NQbzRtWUxicXRfTGREcS14bElveDVzNWVoVC1yMk92V0x3RC1wZWpRalNicWZYSThKdmNyWVYxZThUMzlPTXVfU1htOVFsUUVr?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Vooruit verwerpt het nieuwe begrotingsvoorstel van Bart De Wever en noemt het onevenwichtig",
+          "summary": ""
+        },
+        "de": {
+          "title": "Vooruit lehnt den neuen Haushaltsvorschlag von Bart De Wever ab und hält ihn für unausgewogen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Vooruit rejects Bart De Wever’s new budget proposal and considers it unbalanced",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-3-chutedugouvern",
+      "title": "Chute du gouvernement : Bart De Wever soumet une nouvelle proposition à Vooruit",
+      "summary": "",
+      "category": "Coalition Arizona",
+      "timestamp": "2026-12-28T20:42:41Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQVl9WenY1OUYyTmdHZENJTUtFZGt4cUdlbDNwN1MyNFVWa0pqMXRZaGt1dFFfRHpJOVlWLWM0SmhSQVZBVmFDU0g3Ym9ieW5BRDAzX1NSTzUxOTgtcWF6N1NNVEJJWDhtLUE3bWZHM2pndld1TU1Ybkowb05Gb0FCbHNKdGtpN21wOTU2cjhSZF9NQ2t4amFkU1pfOTNGNExJNDdMUk8tNFp3TWR6VHgtMlFqQmY?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Val van de regering: Bart De Wever dient een nieuw voorstel in bij Vooruit",
+          "summary": ""
+        },
+        "de": {
+          "title": "Sturz der Regierung: Bart De Wever unterbreitet Vooruit einen neuen Vorschlag",
+          "summary": ""
+        },
+        "en": {
+          "title": "Government collapse: Bart De Wever submits a new proposal to Vooruit",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-4-causesdelimpas",
+      "title": "Causes de l'impasse politique, prochaines élections : un discours de Noël du Roi aux multiples interprétations",
+      "summary": "",
+      "category": "Palais Royal",
+      "timestamp": "2026-12-24T16:21:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdU05UFlqWFpDZTB5ME5vT0lnbzBkY2tQZmlhVnRwWTJrdV9DbjVlYUUyaVNmdEtFMjZxUFU3NkZHYzA3UEdhekViUFNnX0hNRXItRGoyVkhja3RjVEdOQ0lXbjl2amxFRHNPZmp2eEtmN3NNSXVjSThYTm9ySUsyZXhGNkpkd1V1QkRXZDZobUFQZFRtNXExS1N2REduNVROM3dkWkliYUJjRlBGdE9FVVNZUTdTaGpFRDY2Mmx4OW56WVpmR1JENGFfT2JZYTRySGJDa3F6eFhlWXlt?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Oorzaken van de politieke impasse, komende verkiezingen: een kersttoespraak van de koning die op verschillende manieren kan worden geïnterpreteerd",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ursachen der politischen Pattsituation, bevorstehende Wahlen: Eine Weihnachtsansprache des Königs, die viel Raum für Interpretationen lässt",
+          "summary": ""
+        },
+        "en": {
+          "title": "Causes of the political deadlock, upcoming elections: a Christmas speech by the King open to multiple interpretations",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-5-cetecheccollec",
+      "title": "'Cet échec collectif aurait pu être évité' : dans son discours de Noël, le Roi ne ménage pas les partis au pouvoir au fédéral",
+      "summary": "",
+      "category": "Palais Royal",
+      "timestamp": "2026-12-24T12:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLUZYbkZ6QUljb0I4OGJuUWZTY1J3d09fMHEwNTBmTWExZ1JWMHB1SzBaWGNkdl9idTZmR3g2X3dhVElrQkxEdHBnNE5BY0YzVm5oYnQ5S2xTM2NLUWozNzV2Zm0zREd0dE5LRWRnd09GZVJvYm5rbFo3M0tYaHFXcVN1cUFrQzlHZlpIYjc0VGd2VjhfcERFRnhOSUVqUkM4aUYzSmllY2pmQ2VyVWJqaW5VVjVrT2Y0RzFGYThNZTR2Y1dKWkVjM1FLdWhjS2NKWXBmbWpDU3QxeUdFOXh2dU85VlFfWjdn?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "'Deze collectieve mislukking had voorkomen kunnen worden': in zijn kersttoespraak spaart de koning de regeringspartijen op federaal niveau niet",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Dieses kollektive Versagen hätte vermieden werden können“: In seiner Weihnachtsansprache nimmt der König kein Blatt vor den Mund gegenüber den Parteien, die auf Bundesebene an der Macht sind",
+          "summary": ""
+        },
+        "en": {
+          "title": "'This collective failure could have been avoided': in his Christmas address, the King did not hold back in his criticism of the parties in power at federal level",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-6-affairescouran",
+      "title": "Affaires courantes : le contrat de gestion de bpost prolongé en 2027",
+      "summary": "",
+      "category": "Affaires courantes",
+      "timestamp": "2026-12-23T20:27:00Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0t5R2lmWG9nLV9TazZyWU9FbldBb2tHWG5veDBkTFd2dGZUU3lsZG1FZENIRU92ZmN5TUV5YWY0ajhqWktScE4wWHVSbThWWDFJbVg5WXN2LUlfeEo2WWNhbWpVVlNZeldMWURwNDBEc2hld2twejlOQS16bUJybWpVempfamhsNG1lZkNtRmRnLUlobVIyNV85ekhmaWd4VWNXRlJ3?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Dagelijkse gang van zaken: het beheercontract van bpost verlengd tot 2027",
+          "summary": ""
+        },
+        "de": {
+          "title": "Laufende Angelegenheiten: Der Verwaltungsvertrag mit bpost wurde bis 2027 verlängert",
+          "summary": ""
+        },
+        "en": {
+          "title": "Day-to-day business: bpost’s management contract extended until 2027",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-7-chutedugouvern",
+      "title": "Chute du gouvernement fédéral : le MR privilégie toujours la relance de l’Arizona",
+      "summary": "",
+      "category": "Coalition Arizona",
+      "timestamp": "2026-12-23T07:35:00Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzIwUXZybTJhSDZsNzVfZ04zaU1xUkQtRXlKeUJUb3hmWDFESDZqMlUwZmdHd0cyRm83Wk8xZGdVeGxydE9RekpQN1FnZG95TFIwT0dFY3Y1OW05eDJnWjZJN1dpbEZqeUFUeWxkaVk1RTdkWFJtMFlsa2VMYU5haG5IdkFwbnI5OVJnd1JBczVpVnZDLWF3UDNQdXJybUJjXzYzcVJkb253eXA4SDBabw?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Val van de federale regering: de MR blijft prioriteit geven aan het herstel van Arizona",
+          "summary": ""
+        },
+        "de": {
+          "title": "Sturz der Bundesregierung: Die MR setzt weiterhin auf den Wiederaufschwung in Arizona",
+          "summary": ""
+        },
+        "en": {
+          "title": "Fall of the federal government: the MR still prioritises Arizona’s recovery",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-8-larevuedepress",
+      "title": "La revue de presse : pouvoir d’achat en chute libre, la faute à l’Arizona ?",
+      "summary": "",
+      "category": "Coalition Arizona",
+      "timestamp": "2026-12-22T08:27:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkhwNVhQVUtoOS1vTm5HeDloaVJ6SUNTX21uVkVIU25NZmNfOW9lb2hCWjRZZkJ2R1ZZMWJuNFVMLWlfQk9HVlFxcFg2V2N0UlREUWdibFo2ZVY2Q3c1eG5yRzZiSklRbHhiS21jamNZUDNyLUlCZ2VuVEVGd1lGTmVSTWFJakhkZmdHSDhaenhLS2VaUHIzT2dLZm1IM2JFUDJSa25yc3BhcmM?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Persoverzicht: koopkracht in vrije val – is Arizona hier debet aan?",
+          "summary": ""
+        },
+        "de": {
+          "title": "Presseschau: Kaufkraft im freien Fall – ist Arizona schuld?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Press round-up: purchasing power in freefall – is Arizona to blame?",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-9-utilisationdar",
+      "title": "Utilisation d'armes 'à létalité réduite' par la police : le ministre de l'Intérieur en affaires courantes donne son feu vert pour un projet pilote",
+      "summary": "",
+      "category": "Affaires courantes",
+      "timestamp": "2026-12-22T06:10:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRF9hYlVLUkp5RDBON2lURzY0UnRZbmYxYm01bFJoNndEZFRVZ0FrbVR4OVlPYkxRUkx6U2JIMlJWdzlyQ0JadHJWa0t5UktJNS01Q0ZObjBTRlpiSjNwWllSclBzTWNLTE5nZ0dlYVZSdjRhMVhOUmJ5NkExU0JrX244c3V6U1VaNmJmb1BlRmRCY29IR1dwRTFyelBiNGM0WlpnYVpWQ29qVHd1MXRoQjVFU3lKeTc2ZmNqS1dVMXktbGx0QkpPeEZ2VzdZallGQVhVOW1ILUROLVlaU0tsRQ?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Gebruik van ‘minder dodelijke’ wapens door de politie: de minister van Binnenlandse Zaken (belast met de lopende zaken) geeft groen licht voor een proefproject",
+          "summary": ""
+        },
+        "de": {
+          "title": "Einsatz von Waffen mit „geringerer Tödlichkeit“ durch die Polizei: Der amtierende Innenminister gibt grünes Licht für ein Pilotprojekt",
+          "summary": ""
+        },
+        "en": {
+          "title": "Use of ‘less-lethal’ weapons by the police: the Minister for Home Affairs (acting) gives the go-ahead for a pilot scheme",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-10-achatdef35maxi",
+      "title": "Achat de F-35 : Maxime Prévot juge inopportun une décision en affaires courantes, Francken maintient",
+      "summary": "",
+      "category": "Affaires courantes",
+      "timestamp": "2026-12-21T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWE5UV8xM1ZrMWdvNlI3eE9zUHpSZlNMaUNuU0RRWExTVkpyalQ4RVVZNjVKU29tR3dBTTdnYXd3RTFJUFVBdE5pVHVna0VjSjFvc1Z3S1paNjFLYVcwOVhub1hWekF1Qlhid1EybmcxUElSTTlRSmJCUFpnajJpNXl0QTRIR1lwNzNVUFg5YzFGT09iV2d6RkhUcG9WVWJaYVFWckpfWnc2OEZFRWFwTjk0UHR5dw?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Aankoop van F-35’s: Maxime Prévot vindt een besluit in het kader van de lopende zaken ongepast, Francken houdt voet bij stuk",
+          "summary": ""
+        },
+        "de": {
+          "title": "Kauf der F-35: Maxime Prévot hält eine Entscheidung im Rahmen der laufenden Geschäfte für unangebracht, Francken bleibt dabei",
+          "summary": ""
+        },
+        "en": {
+          "title": "F-35 purchase: Maxime Prévot considers a decision on routine business to be ill-timed; Francken stands by his position",
+          "summary": ""
+        }
+      }
+    }
+  ],
+  "nl": [
+    {
+      "id": "nl-live-1-doorstartvanar",
+      "title": "Doorstart van Arizona of vervroegde verkiezingen? \"We gaan naar verkiezingen, de vraag is alleen wanneer\"",
+      "summary": "Hoe moet het verder na het 'nee' van Vooruit tegen het laatste begrotingsvoorstel van premier Bart De Wever (N-VA)? Volgens verschillende betrouwbare bronnen valt er voor Nieuwjaar geen doorbraak meer te verwachten. Intussen lijken de opties voor de premier stilaan op te raken. Welke scenario's liggen nog op tafel?",
+      "category": "Verkiezingen",
+      "timestamp": "2026-12-30T13:48:03Z",
+      "url": "https://vrtnws.be/p.oLqWKaYko",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Un nouveau départ pour l'Arizona ou des élections anticipées ? « Nous allons vers des élections, la seule question est de savoir quand. »",
+          "summary": "Quelle sera la suite après le « non » de Vooruit à la dernière proposition budgétaire du Premier ministre Bart De Wever (N-VA) ? Selon plusieurs sources fiables, il ne faut plus s'attendre à une percée avant le Nouvel An. Entre-temps, le Premier ministre semble peu à peu à court d'options. Quels scénarios restent encore envisageables ?"
+        },
+        "de": {
+          "title": "Neustart in Arizona oder vorgezogene Wahlen? „Es wird Wahlen geben, die Frage ist nur, wann.“",
+          "summary": "Wie geht es nun weiter, nachdem „Vooruit“ den jüngsten Haushaltsvorschlag von Ministerpräsident Bart De Wever (N-VA) abgelehnt hat? Laut verschiedenen zuverlässigen Quellen ist vor Neujahr kein Durchbruch mehr zu erwarten. Inzwischen scheinen dem Ministerpräsidenten allmählich die Optionen auszugehen. Welche Szenarien stehen noch zur Debatte?"
+        },
+        "en": {
+          "title": "A fresh start for Arizona or early elections? “We’re heading for an election; the only question is when”",
+          "summary": "What happens next following Vooruit’s ‘no’ to Prime Minister Bart De Wever’s (N-VA) latest budget proposal? According to various reliable sources, no breakthrough is expected before the New Year. Meanwhile, the Prime Minister’s options appear to be gradually running out. What scenarios are still on the table?"
+        }
+      }
+    },
+    {
+      "id": "nl-live-2-vooruitzegtnee",
+      "title": "VIDEO Vooruit zegt nee tegen voorstel De Wever: \"Het spel van zwartepieten komt weer op gang\"",
+      "summary": "",
+      "category": "Arizona-coalitie",
+      "timestamp": "2026-12-29T12:24:05Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkc1X09KWjBPWWVkbzM3Tlp4bUVrYzkzeklVRUd4Wk5qbTUyNkRVVi1PRzB5NEo3Z0FoX3B6aFE1bEljVDhjbTItZmhHVXZBeGgwZ2hhRndrWEk5d2RiMjJkVURLTUZ6N041YWJiUWljM1RnWG5SWVlDSkpXZkpLRjU2OXNFZlRmcVVIejNnVDNUQktpN2pPUlJtMURwbWhMc3g5dlVoemh5b09JNERLSll4UQ?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "VIDÉO : Vooruit rejette la proposition de De Wever : « Le jeu du bouc émissaire recommence »",
+          "summary": ""
+        },
+        "de": {
+          "title": "VIDEO: „Vooruit“ lehnt De Wevers Vorschlag ab: „Das Schwarze-Peter-Spiel geht wieder los“",
+          "summary": ""
+        },
+        "en": {
+          "title": "VIDEO Vooruit rejects De Wever’s proposal: “The blame game is starting up again”",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-3-vooruitwijstni",
+      "title": "Vooruit wijst nieuw begrotingsvoorstel De Wever af: \"Licht in Wetstraat 16 is stilaan aan het doven\"",
+      "summary": "",
+      "category": "Begroting 2027",
+      "timestamp": "2026-12-29T09:12:24Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHNoWG50SVA5TTRSNnl2UmlGczU3dm5jNjctYUUtb21IaWpXUU4tVDBFWnBaMEhrc0hCRGpLTTlKVUdLLVI5Skt5Yy04ZlpSTHFfU1llNjFucjZFZjQxYV9NdUpLc08xenRjVy10LUJLMmlqNXp2VEYxeTc1MDRXdVo3aDE0dC1PaFc2XzV2MEZNRXpLcDVkNENONA?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Vooruit rejette la nouvelle proposition de budget de De Wever : « La lumière au 16 de la Wetstraat s'éteint peu à peu »",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Vooruit“ lehnt De Wevers neuen Haushaltsentwurf ab: „Das Licht in der Wetstraat 16 erlischt langsam“",
+          "summary": ""
+        },
+        "en": {
+          "title": "Vooruit rejects De Wever’s new budget proposal: “The light at 16 Wetstraat is gradually fading”",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-4-kersttoespraak",
+      "title": "Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier",
+      "summary": "",
+      "category": "Koninklijk Paleis",
+      "timestamp": "2026-12-24T14:34:34Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzFIX0Izd09qTGhrRlpuNVZGV2JwSU1HYmRsNUI1UUpsQ1VKQVJwcFdIeU9EN3g4bFgyUUgwbWtfcmZhdEsyUWlUb01QUXVHYnBZT3B6X2ZDWDdpSndpQjQyUXlva0hBSmlPTEFDVWQtZHRTNHZVd1R1dEVSQlhoX1RaTTRGTGdhRGVHaEthRUhYSV9iSXV1SFVXUTB1Y0VicnBBQXZBVkg?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le discours de Noël : une gifle pour la classe politique ? Deux observateurs de la Wetstraat reviennent sur la similitude avec le discours du Premier ministre",
+          "summary": ""
+        },
+        "de": {
+          "title": "Weihnachtsansprache als Standpauke für die Politik? Zwei „Wetstraatwatcher“ über die Übereinstimmung mit dem Diskurs des Ministerpräsidenten",
+          "summary": ""
+        },
+        "en": {
+          "title": "Is the Christmas address a dressing-down for the political establishment? Two Wetstraatwatchers on the similarities with the Prime Minister’s speech",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-5-koningfiliphar",
+      "title": "VIDEO Koning Filip hard voor politieke stilstand in kersttoespraak",
+      "summary": "",
+      "category": "Koninklijk Paleis",
+      "timestamp": "2026-12-24T12:05:34Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnBpQ09ZRk9ycGFxY3RNTjhpWGg5b0V0UkhJUV82NmVadzAtYUROR0RrSnhReEFjSThQQ2owN2t4N0FFc213VTBzSmp3TGM2ZFVEcTJ0MVNRUnhSV3k2VmF1dTFXSERvemt3TUM3YnNaSmV1WTlYNzNPUnE4MXBGSVFpTzEyVUM2U01oWg?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "VIDÉO : Le roi Philippe dénonce fermement l'impasse politique dans son discours de Noël",
+          "summary": ""
+        },
+        "de": {
+          "title": "VIDEO: König Philippe kritisiert in seiner Weihnachtsansprache den politischen Stillstand scharf",
+          "summary": ""
+        },
+        "en": {
+          "title": "VIDEO: King Philippe takes a hard line on the political deadlock in his Christmas address",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-6-bekijkhierdeja",
+      "title": "VIDEO Bekijk hier de jaarlijkse kersttoespraak van koning Filip",
+      "summary": "",
+      "category": "Koninklijk Paleis",
+      "timestamp": "2026-12-24T11:59:52Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVlpcW1JS0Z2WG1tTHlsMjBtbl9JU0lOR3MyaG5pN3NzT1ZGclZHSlNjekpVLXRNSkthdkNMQ192anR5NFN5V29wU1FlczJqc0gzanA0NlE5a2RVeGhQV0c5cUQ5c3AwcDg5eWp6OWJ4YTlFNDlEVXJTTXBzZExMRDRWa1hYeWZON1Q5WDFhdG8teTRXMVRiVGU1SHYweFUyOFByVk1LVEwwc3VQWEVJ?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "VIDÉO : Découvrez ici le discours annuel de Noël du roi Philippe",
+          "summary": ""
+        },
+        "de": {
+          "title": "VIDEO Sehen Sie sich hier die jährliche Weihnachtsansprache von König Philippe an",
+          "summary": ""
+        },
+        "en": {
+          "title": "VIDEO Watch King Philippe’s annual Christmas address here",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-7-belangrijkesom",
+      "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
+      "summary": "",
+      "category": "Federale politiek",
+      "timestamp": "2026-12-23T10:25:24Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVU5admlubTFxU2steGhnX1lXaHBGMmc5SUtNc1V1RGFOWjhVdGR5SDRqb3BNS2NMT19PbW51Ujk1bjQzVjlJRjR4UTdoSWp3R2dTUVB6VkZOYjk0cUtuZF9fUENzXzhVUUNHRkRtNVd1dm9DelcxQVlGVlREQWVaUVU0dXpPOURGQ1NaYU9HYnlZUFY3RVlJenVjTkFTRjg?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Une somme importante pour les travaux du tunnel : le gouvernement fédéral approuve une enveloppe de 286 millions pour Bruxelles",
+          "summary": ""
+        },
+        "de": {
+          "title": "Bedeutende Summe für Tunnelbauarbeiten: Bundesregierung bewilligt 286 Millionen für Brüssel",
+          "summary": ""
+        },
+        "en": {
+          "title": "Major funding for tunnel works: federal government approves 286 million for Brussels",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-8-vervroegdeverk",
+      "title": "Vervroegde verkiezingen lijken dichterbij, maar wanneer kunnen die dan plaatsvinden?",
+      "summary": "",
+      "category": "Verkiezingen",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2lnaWp2UTFwNVNLSjZTZ2VKcTFWSHJ3dmsxbU1KTl9EbWNtUjdGQUtRZGFNdHdHYXJIdlBZSUNQZXVxOEhnYV8zZ3JnS2NjSzVLbERSd0ZJM3R1MGtvVjVnTnE0b2RrTHlDa3cwS1ZjMVNpT2YtODJfajdaSXpjRHk4c3FaZWxrcm1vbVVRZlJma1RqSXpjaktmZlo0VzZDaENiUVV3?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Des élections anticipées semblent se profiler, mais quand pourraient-elles avoir lieu ?",
+          "summary": ""
+        },
+        "de": {
+          "title": "Vorzeitige Wahlen scheinen näher zu rücken, aber wann könnten sie stattfinden?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Early elections seem to be drawing nearer, but when might they take place?",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-9-150talmensenbe",
+      "title": "150-tal mensen betoogt tegen Arizona-regering aan Zuidstation in Brussel, enkele arrestaties",
+      "summary": "",
+      "category": "Arizona-coalitie",
+      "timestamp": "2026-12-19T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnd2RXNnZpZW9acTFZUEZnYk5hTTQzN3o0Y0xvbXlrTW95aHpoeG82X1ZyMXRpY1JBQ2ZnMmY4eHNaZ1o1dlhzM2o3STh5aVlIeUFZSHVZZUx5TTg4M3RfeG5td09nc1JERWpkTDNHZE5XNTRHeEJ6dQ?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Environ 150 personnes manifestent contre le gouvernement de l'Arizona à la gare du Midi à Bruxelles ; quelques arrestations ont eu lieu",
+          "summary": ""
+        },
+        "de": {
+          "title": "Rund 150 Menschen demonstrieren am Südbahnhof in Brüssel gegen die Regierung von Arizona; es kam zu einigen Festnahmen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Around 150 people protest against the Arizona government at Brussels South Station; several arrests",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-10-vooruitencdvwe",
+      "title": "Vooruit en CD&V weigeren in lopende zaken groen licht voor aankoop 11 extra F-35's",
+      "summary": "",
+      "category": "Lopende zaken",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IRVdZQzFZZ0ppbU1DRVFRVFBCdWlpTFFQNDJaTmlUX29yOUhVNk1mTHFPSmNacE13RkdTWlVPYVRvdTBRXzNuX2ZTTWR2VFBoZnl6OHpfZi16dXpkY01va3gyejF6SWhOeGszaVNYUm9WZw?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le Vooruit et le CD&V refusent de donner leur feu vert à l'achat de 11 F-35 supplémentaires dans le cadre des dossiers en cours",
+          "summary": ""
+        },
+        "de": {
+          "title": "Vooruit und CD&V verweigern in laufenden Verfahren die Genehmigung für den Kauf von 11 weiteren F-35",
+          "summary": ""
+        },
+        "en": {
+          "title": "Vooruit and CD&V refuse to give the go-ahead for the purchase of 11 additional F-35s in ongoing cases",
+          "summary": ""
+        }
+      }
+    }
+  ],
+  "en": [
+    {
+      "id": "en-live-1-vooruitrejects",
+      "title": "Vooruit rejects De Wever's latest budget proposal aimed at reviving coalition",
+      "summary": "",
+      "category": "Budget & Spending",
+      "timestamp": "2026-12-29T11:55:57Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMk1YczlCbWR6ZEdSWk5fQl90THhta0hjalBVcTlDbzFIU1E1OHJZX0RWNDR0MnhvTlBwVkdpQmJNVFVxMFVFVHhfbHk4VG9DMnFIbjlEdHBZbHd4SWdtb2swSTRwN0V6cWpDN3dFUWxPclFsbWw4eC1qM21Xa2p4dl9tQW9UWER4U1lJZVRCSmV4SjNGZkFKbXRuclktN0FHay1KZkxHZ1hsWUZSSUlnVg?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Vooruit rejette la dernière proposition budgétaire de De Wever visant à relancer la coalition",
+          "summary": ""
+        },
+        "nl": {
+          "title": "Vooruit verwerpt het nieuwste begrotingsvoorstel van De Wever, dat tot doel heeft de coalitie nieuw leven in te blazen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Vooruit lehnt De Wevers jüngsten Haushaltsvorschlag zur Wiederbelebung der Koalition ab",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-2-belgiankingcal",
+      "title": "Belgian King calls government fall ‘collective failure’ in Christmas speech",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-24T14:53:40Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNbV9mcHA2SDNyR0kyQUVqeEcxZGNMTFVCdVljOWk2aHdZUlZTdDVjOWU3d0ZzS0wtQkhXa0FZYVhxbk81STRzMkdUUkEzMU5mZHpfZE5QdVhQZHppa1NpUzRLX0Q3WmpPalN1MExXZ3Byc25BY1I1ZkdNM3Uxc0k1VjEzVnNEN0VFdE5pSURLTW9obTRIZjdPWFR5Wk1TWGpsUW8yRFRzUDk0T1RvdEExSA?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le roi des Belges qualifie la chute du gouvernement d’« échec collectif » dans son discours de Noël",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Belgische koning noemt de val van de regering in zijn kersttoespraak een ‘collectieve mislukking’",
+          "summary": ""
+        },
+        "de": {
+          "title": "Der belgische König bezeichnet den Sturz der Regierung in seiner Weihnachtsansprache als „kollektives Versagen“",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-3-federalgovernm",
+      "title": "Federal government releases €286 million for Brussels public works",
+      "summary": "",
+      "category": "Budget & Spending",
+      "timestamp": "2026-12-24T01:02:58Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTV9DRGd1ckl1akRCTnZYUUlEUWJ6YVB0a2RwVXRpbzZmYnBkcndCVTQ1OFVxSHBhUG1tZ3FUS1BmOE9rM1c0bFdFaXdSd3NPZHY4YjBqTUJzbWpZNGpGV25lN29nS1FONk9TbzVHdlY0ZEV2VTVSeGVjU184aFZ1QTlkSnhyVEIwdzJxVm5mWEFXZFhLOVkySGRqU25JaE80ZDJOVUplNA?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le gouvernement fédéral débloque 286 millions d'euros pour les travaux publics à Bruxelles",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De federale regering maakt 286 miljoen euro vrij voor openbare werken in Brussel",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Bundesregierung stellt 286 Millionen Euro für öffentliche Bauvorhaben in Brüssel bereit",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-4-federalgovernm",
+      "title": "Federal government approves security funding for European summits in Brussels",
+      "summary": "",
+      "category": "Budget & Spending",
+      "timestamp": "2026-12-23T17:27:23Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFo4dWVnNHhsZk44Wm13NC04QUJqVWJkOHhJcmw1Tm51WDFuazFmNnpLM0JReXN2dEhHdWpHbUE2ZkY5dHY3SkRVc0gzQWw0WUtOeDBtSkdfdHJMT08yQ1JEdVpobGRvRDF4UEdlU2hjRXVqRVZpQ1lnSExoOGxCSW1vcU1paTlDQktVcmVtYWlTVWE4dEhicGRWNEdoMW9nend6cElJM0RvSGQwQ0p2MEJMQkw4Zw?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le gouvernement fédéral approuve le financement des mesures de sécurité pour les sommets européens à Bruxelles",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De federale regering keurt veiligheidsfinanciering goed voor Europese topontmoetingen in Brussel",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Bundesregierung genehmigt Sicherheitsmittel für die EU-Gipfeltreffen in Brüssel",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-5-belgiangovernm",
+      "title": "Belgian government wants to give intelligence services powers to disrupt threats",
+      "summary": "",
+      "category": "Federal Politics",
+      "timestamp": "2026-12-23T12:29:27Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSEtXQUtzM2dmRWtMS01QZndGZF82LTBNN0FQVE1RWGYtLW4xMzZ1Y3NrVXBRXzRDTmRaanhqMEdrdDNNM2lULTdzNzZCdW5RUjVvQWNxdkd1MXlKcFBRSGs3Y1AxajBMXzdfVWdKbE9QMjYya2FET1lGQktKMXdWbVIwdFI4a0E0UlJuQ21xVVdjRmRZeTdGUFF4LVAxR2dOdXFzbVhqNjh5aFVMcXVXdlUzU2FlcWFGb1E?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le gouvernement belge souhaite doter les services de renseignement de pouvoirs leur permettant de neutraliser les menaces",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Belgische regering wil de inlichtingendiensten bevoegdheden toekennen om dreigingen te verijdelen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die belgische Regierung will den Geheimdiensten Befugnisse zur Abwehr von Bedrohungen einräumen",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-6-francophonepar",
+      "title": "Francophone parties reject De Wever's path to Belgian elections",
+      "summary": "",
+      "category": "Elections",
+      "timestamp": "2026-12-23T12:29:25Z",
+      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGVmSHhoTWlSZGVYLUgtNTdYZXJxVVVtLWR2SzNxVGFmVU54REtBR3FuWHdtQzlyZ3JYS1J5MFpZTUI5c09UdURES0U5djJ0Zm5iNmcxeEI4b1Rvb1o3Y1U0VEY0am80Z1k1UXB4MkZNRC1CckplOUo0UVRYU2JJMFFwOS1rTENOS05CYnpWdmJKcUphMGFIcWR6S2xjU2ZJanc?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Les partis francophones rejettent la stratégie de De Wever en vue des élections belges",
+          "summary": ""
+        },
+        "nl": {
+          "title": "Franstalige partijen verwerpen De Wevers aanpak in de aanloop naar de Belgische verkiezingen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Französischsprachige Parteien lehnen De Wevers Kurs im Vorfeld der belgischen Wahlen ab",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-7-buyingnewf35sd",
+      "title": "Buying new F-35s deemed inappropriate for caretaker government",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-21T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMinAFBVV95cUxNYmFWNmltRlFZQ1hLOUY3Q3B0Q3hrdmNwZU1FOFk4TVRGVll0bVNSWnhSanB0c0pxRWd2d3RaeGZwekdKLUVHenJqZVFhaGNCX2NiWGlWM28tSU9mcXFuSzNDNVBzZU1raUhhcmN6UVpsU0IwUzZ3amRvTTlQbm5qaDJCNGtaOTVDV0VrT3o2eFRMajd5ZXZGbzNKUTg?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "L'achat de nouveaux F-35 jugé inapproprié pour un gouvernement d'intérim",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De aankoop van nieuwe F-35’s wordt als ongepast beschouwd voor een interim-regering",
+          "summary": ""
+        },
+        "de": {
+          "title": "Der Kauf neuer F-35-Flugzeuge wird für eine Übergangsregierung als unangemessen erachtet",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-8-governmentexpe",
+      "title": "Government experts meet on Monday to explore early elections",
+      "summary": "",
+      "category": "Elections",
+      "timestamp": "2026-12-20T18:26:49Z",
+      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFhmZm5LSk9RWWVNNEF1bDg4TjBvZTdaTkkwSXVKWVZwY3JFZ3dCQlF2M3ozdXFkNVZYeXFBVnJkd0xrZGo4UlROaVYzMTA5MUZVLW94S1V3QUVjTzJzMHh1bnI3QjVFMXp6UjZoSzBLN2lNVFhVWVlPWXJ2emp4dG9ob2JoS01mc0NfRkVfNF9XaUpFUmYtRDBmbU1zVUlSeFhmN0Y3RVhzUQ?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Des experts du gouvernement se réunissent lundi pour étudier la possibilité d'élections anticipées",
+          "summary": ""
+        },
+        "nl": {
+          "title": "Overheidsdeskundigen komen maandag bijeen om de mogelijkheid van vervroegde verkiezingen te bespreken",
+          "summary": ""
+        },
+        "de": {
+          "title": "Regierungsexperten treffen sich am Montag, um die Möglichkeit vorgezogener Wahlen zu erörtern",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-9-dewevertomakef",
+      "title": "De Wever to make first Parliamentary appearance since resigning as PM",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-16T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlRLRGlHSUlwV2lqRXZweDhqZWFvRUkwQXF0Y3pwWjFBZ2JRZ19tZUEtY0h5WTNVbnN1VmZkZkJ1MVRCaGw1cVJSVEZqbWJ5WmNodXNaVGFfeTFKNGF2bF9PQ0FiZklSV3VYNG8xRzFQQzAyekNNQjBhT0cyVHE0YTRSQnZseTVrMVlSR09hLUlMWWFDdjl6MGZTZERXNldCWkxHTWl0X28wQkU?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "De Wever fera sa première apparition au Parlement depuis sa démission du poste de Premier ministre",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Wever verschijnt voor het eerst in het parlement sinds zijn aftreden als premier",
+          "summary": ""
+        },
+        "de": {
+          "title": "De Wever tritt zum ersten Mal seit seinem Rücktritt als Ministerpräsident vor dem Parlament auf",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-impactofbelgia",
+      "title": "Impact of Belgian government collapse cascades to Brussels' road tunnels",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-16T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXRjWXJYU0xRSlNLRjJhTmFYd3JRSkhqLXFxTWY5SVB3MW5TeUl0dkE3OU51QWFIaVhjRm9YZ1o3RHBkaG9KTXQyWEJrTklCZ0JSYVlzUmdLdW9ibGRYYzZpaXMwRVVFbEFuYzNsdFNLVV9VYURQT3gzbmxGNEtqU3VwSGl3dW5VT2RKa3FhUy1JT0xUYnBYZEtSWTFqLUVYN1B3bzFqR0VhU3pQd1E?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Les répercussions de la chute du gouvernement belge se font sentir dans les tunnels routiers de Bruxelles",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De gevolgen van de val van de Belgische regering hebben een domino-effect op de wegtunnels in Brussel",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Auswirkungen des Zusammenbruchs der belgischen Regierung wirken sich auch auf die Brüsseler Straßentunnel aus",
+          "summary": ""
+        }
+      }
+    }
+  ],
+  "palace": [
+    {
+      "id": "palace-2026-12-24",
+      "tag": "Christmas Address",
+      "title": "Traditional Christmas & New Year’s Address",
+      "text": "In his Christmas address broadcast from the Royal Palace of Brussels, HM King Philippe referred to the federal political impasse as a 'collective failure' and urged party leaders to put the general interest above partisan divides.",
+      "timestamp": "2026-12-24T13:00:00+01:00",
+      "url": "https://www.monarchie.be/en/monarchy/speeches",
+      "source": "@MonarchieBe • monarchie.be",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Discours de Noël",
+          "title": "Traditionnel discours de Noël et de Nouvel An",
+          "text": "Dans son discours de Noël prononcé depuis le Palais royal de Bruxelles, S.M. le Roi Philippe a qualifié l’impasse politique fédérale d’« échec collectif » et exhorté les dirigeants politiques à placer l’intérêt général au-dessus des clivages partisans."
+        },
+        "nl": {
+          "tag": "Kersttoespraak",
+          "title": "Traditionele kerst- en nieuwjaarstoespraak",
+          "text": "In zijn kersttoespraak vanuit het Koninklijk Paleis te Brussel noemde koning Filip de federale politieke impasse een ‘collectief falen’ en riep hij de partijleiders op het algemeen belang boven partijbelangen te plaatsen."
+        },
+        "de": {
+          "tag": "Weihnachtsansprache",
+          "title": "Traditionelle Weihnachts- und Neujahrsansprache",
+          "text": "In seiner Weihnachtsansprache aus dem Königlichen Palast zu Brüssel bezeichnete König Philippe die föderale politische Blockade als „kollektives Versagen“ und forderte die Parteiführungen auf, das Gemeinwohl über Parteiinteressen zu stellen."
+        }
+      }
+    },
+    {
+      "id": "palace-2026-12-12",
+      "tag": "Resignation Accepted",
+      "title": "Audience with Prime Minister Bart De Wever — Caretaker Mandate",
+      "text": "On Saturday 12 December 2026 at 15:00 CET, His Majesty the King accepted the resignation of Prime Minister Bart De Wever’s Federal Government and charged it with handling current affairs (affaires courantes / lopende zaken / laufende Geschäfte).",
+      "timestamp": "2026-12-12T15:00:00+01:00",
+      "url": "https://x.com/MonarchieBe",
+      "source": "@MonarchieBe • Royal Palace",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Démission acceptée",
+          "title": "Audience du Premier ministre Bart De Wever — Affaires courantes",
+          "text": "Le samedi 12 décembre 2026 à 15h00 CET, Sa Majesté le Roi a accepté la démission du gouvernement fédéral dirigé par le Premier ministre Bart De Wever et l’a chargé de l’expédition des affaires courantes."
+        },
+        "nl": {
+          "tag": "Ontslag aanvaard",
+          "title": "Audiëntie van premier Bart De Wever — Lopende zaken",
+          "text": "Op zaterdag 12 december 2026 om 15:00 CET heeft Zijne Majesteit de Koning het ontslag van de federale regering onder leiding van premier Bart De Wever aanvaard en haar belast met het afhandelen van de lopende zaken."
+        },
+        "de": {
+          "tag": "Rücktritt angenommen",
+          "title": "Audienz von Premierminister Bart De Wever — Laufende Geschäfte",
+          "text": "Am Samstag, 12. Dezember 2026 um 15:00 Uhr MEZ nahm Seine Majestät der König den Rücktritt der Föderalregierung unter Premierminister Bart De Wever an und betraute sie mit der Führung der laufenden Geschäfte."
+        }
+      }
+    },
+    {
+      "id": "palace-2026-11-16",
+      "tag": "Royal Audience",
+      "title": "King grants additional time for federal budget negotiations",
+      "text": "Following Prime Minister Bart De Wever’s report at the Royal Palace of Brussels, HM the King maintained his decision on the government’s resignation in abeyance and granted the coalition additional time to seek a budget agreement.",
+      "timestamp": "2026-11-16T18:00:00+01:00",
+      "url": "https://x.com/MonarchieBe",
+      "source": "@MonarchieBe • Royal Palace",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Audience royale",
+          "title": "Le Roi accorde un délai supplémentaire pour les négociations budgétaires",
+          "text": "À la suite du rapport du Premier ministre Bart De Wever au Palais royal de Bruxelles, S.M. le Roi a maintenu sa décision sur la démission du gouvernement en suspens et accordé à la coalition un délai supplémentaire pour trouver un accord budgétaire."
+        },
+        "nl": {
+          "tag": "Koninklijke audiëntie",
+          "title": "Koning verleent extra tijd voor federale begrotingsonderhandelingen",
+          "text": "Na het verslag van premier Bart De Wever op het Koninklijk Paleis te Brussel hield koning Filip zijn beslissing over het ontslag van de regering in beraad en gaf hij de coalitie extra tijd om een begrotingsakkoord te bereiken."
+        },
+        "de": {
+          "tag": "Königliche Audienz",
+          "title": "König gewährt zusätzliche Zeit für föderale Haushaltsverhandlungen",
+          "text": "Nach dem Bericht von Premierminister Bart De Wever im Königlichen Palast zu Brüssel hielt König Philippe seine Entscheidung über den Rücktritt weiter in der Schwebe und räumte der Koalition zusätzliche Zeit für eine Haushaltseinigung ein."
+        }
+      }
+    },
+    {
+      "id": "palace-2026-11-06",
+      "tag": "Royal Consultations",
+      "title": "Resignation held in abeyance pending coalition consultations",
+      "text": "After bilateral consultations with the coalition party presidents at the Royal Palace of Brussels, HM the King kept his decision on the resignation offer in abeyance.",
+      "timestamp": "2026-11-06T19:00:00+01:00",
+      "url": "https://x.com/MonarchieBe",
+      "source": "@MonarchieBe • Royal Palace",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Consultations royales",
+          "title": "Démission tenue en suspens pendant les consultations de la coalition",
+          "text": "Après des consultations bilatérales avec les présidents des partis de la coalition au Palais royal de Bruxelles, S.M. le Roi a tenu en suspens sa décision sur l’offre de démission."
+        },
+        "nl": {
+          "tag": "Koninklijke consultaties",
+          "title": "Ontslag in beraad gehouden tijdens consultaties met coalitiepartijen",
+          "text": "Na bilaterale consultaties met de voorzitters van de coalitiepartijen op het Koninklijk Paleis te Brussel hield koning Filip zijn beslissing over het ontslagaanbod in beraad."
+        },
+        "de": {
+          "tag": "Königliche Konsultationen",
+          "title": "Rücktritt während Koalitionskonsultationen in der Schwebe gehalten",
+          "text": "Nach bilateralen Konsultationen mit den Vorsitzenden der Koalitionsparteien im Königlichen Palast zu Brüssel hielt König Philippe seine Entscheidung über das Rücktrittsgesuch in der Schwebe."
+        }
+      }
+    },
+    {
+      "id": "palace-2026-11-02",
+      "tag": "Official Communiqué",
+      "title": "Prime Minister tenders initial resignation of the Federal Government",
+      "text": "Prime Minister Bart De Wever was received in audience by HM the King at the Royal Palace of Brussels and tendered the resignation of the Federal Government. The King reserved his decision.",
+      "timestamp": "2026-11-02T15:35:00+01:00",
+      "url": "https://x.com/MonarchieBe",
+      "source": "@MonarchieBe • Royal Palace",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Communiqué officiel",
+          "title": "Le Premier ministre présente une première démission du gouvernement fédéral",
+          "text": "Le Premier ministre Bart De Wever a été reçu en audience par S.M. le Roi au Palais royal de Bruxelles et a présenté la démission du gouvernement fédéral. Le Roi a tenu sa décision en suspens."
+        },
+        "nl": {
+          "tag": "Officieel communiqué",
+          "title": "Premier biedt eerste ontslag van de federale regering aan",
+          "text": "Premier Bart De Wever werd in audiëntie ontvangen door koning Filip op het Koninklijk Paleis te Brussel en bood het ontslag van de federale regering aan. De Koning hield zijn beslissing in beraad."
+        },
+        "de": {
+          "tag": "Offizielle Mitteilung",
+          "title": "Premierminister bietet erstmals Rücktritt der Föderalregierung an",
+          "text": "Premierminister Bart De Wever wurde von König Philippe im Königlichen Palast zu Brüssel in Audienz empfangen und bot den Rücktritt der Föderalregierung an. Der König behielt sich seine Entscheidung vor."
+        }
+      }
+    }
+  ]
+}

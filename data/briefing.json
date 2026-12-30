@@ -1,0 +1,268 @@
+{
+  "schemaVersion": 1,
+  "updatedAt": "2026-12-30T15:00:00+01:00",
+  "caretakerActive": true,
+  "caretakerStartIso": "2026-12-12T15:00:00+01:00",
+  "lastReviewedSources": [
+    "https://www.rtbf.be/en-continu",
+    "https://www.vrt.be/vrtnws/nl/rubrieken/binnenland/politiek/",
+    "https://www.brusselstimes.com/belgium/politics",
+    "https://www.monarchie.be/en/monarchy/speeches"
+  ],
+  "milestones": [
+    {
+      "id": "ms-1",
+      "isActive": false,
+      "date": {
+        "en": "2 Nov 2026",
+        "fr": "2 nov. 2026",
+        "nl": "2 nov 2026",
+        "de": "2. Nov. 2026"
+      },
+      "text": {
+        "en": "PM Bart De Wever first tenders the government’s resignation amid the €10B 2027 budget impasse; HM King Philippe holds his decision in abeyance.",
+        "fr": "Bart De Wever présente une première fois la démission du gouvernement sur l’impasse budgétaire de 10 milliards € ; le Roi Philippe la tient en suspens.",
+        "nl": "Premier Bart De Wever biedt een eerste keer het ontslag aan na de begrotingsimpasse van 10 miljard €; koning Filip houdt zijn beslissing in beraad.",
+        "de": "Premierminister Bart De Wever bietet im Streit um die 10-Mrd.-€-Haushaltskonsolidierung erstmals seinen Rücktritt an; König Philippe hält die Entscheidung offen."
+      }
+    },
+    {
+      "id": "ms-2",
+      "isActive": false,
+      "date": {
+        "en": "6 Nov – 11 Dec 2026",
+        "fr": "6 nov. – 11 déc. 2026",
+        "nl": "6 nov – 11 dec 2026",
+        "de": "6. Nov. – 11. Dez. 2026"
+      },
+      "text": {
+        "en": "Royal Palace consultations and extended negotiations among the five Arizona coalition parties fail to bridge disputes over taxes, healthcare, and indexation.",
+        "fr": "Les consultations au Palais royal et les négociations prolongées de la coalition Arizona ne lèvent pas les blocages fiscaux, sociaux et de soins de santé.",
+        "nl": "Consultaties op het Paleis en verlengde onderhandelingen binnen de vijf Arizona-partijen slagen er niet in de knopen over fiscaliteit, zorg en index te ontwarren.",
+        "de": "Konsultationen im Palast und verlängerte Verhandlungen der fünf Arizona-Parteien lösen die Blockaden bei Steuern, Gesundheit und Indexierung nicht."
+      }
+    },
+    {
+      "id": "ms-3",
+      "isActive": true,
+      "date": {
+        "en": "12 Dec 2026 • 15:00 CET",
+        "fr": "12 déc. 2026 • 15:00 CET",
+        "nl": "12 dec 2026 • 15:00 CET",
+        "de": "12. Dez. 2026 • 15:00 MEZ"
+      },
+      "text": {
+        "en": "King Philippe accepts the Federal Government’s resignation and charges it with caretaker duties (affaires courantes / lopende zaken).",
+        "fr": "Le Roi Philippe accepte la démission du gouvernement fédéral et le charge d’expédier les affaires courantes.",
+        "nl": "Koning Filip aanvaardt het ontslag van de federale regering en belast haar met het afhandelen van de lopende zaken.",
+        "de": "König Philippe nimmt den Rücktritt der Föderalregierung an und betraut sie mit der Führung der laufenden Geschäfte."
+      }
+    },
+    {
+      "id": "ms-4",
+      "isActive": false,
+      "date": {
+        "en": "24 – 30 Dec 2026",
+        "fr": "24 – 30 déc. 2026",
+        "nl": "24 – 30 dec 2026",
+        "de": "24. – 30. Dez. 2026"
+      },
+      "text": {
+        "en": "In his Christmas address, the King calls the collapse a “collective failure.” Vooruit rejects a late-December De Wever proposal as snap-election talk intensifies.",
+        "fr": "Dans son discours de Noël, le Roi évoque un « échec collectif ». Vooruit rejette une nouvelle proposition de Bart De Wever tandis que l’hypothèse d’élections anticipées grandit.",
+        "nl": "In zijn kersttoespraak noemt de Koning de val een “collectief falen”. Vooruit wijst een nieuw voorstel van De Wever af terwijl het debat over vervroegde verkiezingen aanzwelt.",
+        "de": "In seiner Weihnachtsansprache bezeichnet der König die Krise als „kollektives Versagen“. Vooruit lehnt Ende Dezember einen neuen Vorschlag De Wevers ab; Rufe nach Neuwahlen werden lauter."
+      }
+    }
+  ],
+  "cards": [
+    {
+      "id": "card-1",
+      "icon": "coalition",
+      "title": {
+        "en": "1. Coalition Breakdown & €10B Impasse",
+        "fr": "1. Chute de la coalition & impasse des 10 milliards €",
+        "nl": "1. Val van de coalitie & begrotingsimpasse (€10 mld)",
+        "de": "1. Koalitionsbruch & 10-Mrd.-€-Blockade"
+      },
+      "body": {
+        "en": "The five-party Arizona coalition (N-VA, MR, Les Engagés, Vooruit, CD&V) collapsed over the €10 billion multi-year federal consolidation required to meet EU fiscal rules. With late-December relaunch talks stalled, parties remain split between rebuilding a parliamentary majority or calling early federal elections.",
+        "fr": "La coalition Arizona (N-VA, MR, Les Engagés, Vooruit, CD&V) a chuté sur la trajectoire budgétaire pluriannuelle de 10 milliards € imposée par les règles européennes. Les tentatives de relance fin décembre restant bloquées, les partis hésitent entre nouvelle majorité et élections anticipées.",
+        "nl": "De vijfpartijencoalitie Arizona (N-VA, MR, Les Engagés, Vooruit, CD&V) viel over de meerjarenbegroting van 10 miljard euro in het kader van de Europese begrotingsregels. Nu pogingen tot doorstart vastzitten, blijft de Kamer verdeeld tussen een nieuwe meerderheid en vervroegde verkiezingen.",
+        "de": "Die Arizona-Koalition (N-VA, MR, Les Engagés, Vooruit, CD&V) scheiterte an der mehrjährigen 10-Milliarden-€-Konsolidierung gemäß den EU-Fiskalregeln. Da ein Neustart Ende Dezember blockiert blieb, stehen eine neue Mehrheit oder vorgezogene Wahlen im Raum."
+      },
+      "meta": "N-VA • MR • Les Engagés • Vooruit • cd&v (81/150)"
+    },
+    {
+      "id": "card-2",
+      "icon": "crown",
+      "title": {
+        "en": "2. Royal Mandate & Next Constitutional Steps",
+        "fr": "2. Rôle du Palais & scénarios constitutionnels",
+        "nl": "2. Koninklijke rol & grondwettelijke pistes",
+        "de": "2. Rolle des Königs & Verfassungsoptionen"
+      },
+      "body": {
+        "en": "Having accepted the resignation on 12 December 2026 at 15:00 CET, HM King Philippe oversees institutional continuity under Article 96. Possible constitutional paths include appointing a royal informateur/formateur to test a new coalition within the current Chamber, or parliamentary dissolution leading to snap elections.",
+        "fr": "Après avoir accepté la démission le 12 décembre 2026 à 15h00, S.M. le Roi Philippe veille à la continuité de l’État (article 96). Les pistes incluent la désignation d’un informateur/formateur royal au sein de la Chambre actuelle ou une dissolution ouvrant la voie à un scrutin anticipé.",
+        "nl": "Sinds de aanvaarding van het ontslag op 12 december 2026 om 15:00 uur waakt koning Filip over de continuïteit van het bestuur (artikel 96). Mogelijke pistes zijn de aanstelling van een koninklijke informateur/formateur of een ontbinding van de Kamer met nieuwe verkiezingen.",
+        "de": "Nach der Annahme des Rücktritts am 12. Dezember 2026 um 15:00 Uhr MEZ wahrt König Philippe die staatliche Kontinuität (Artikel 96). Mögliche Schritte sind die Ernennung eines königlichen Informateurs/Formateurs oder eine Parlamentsauflösung mit Neuwahlen."
+      },
+      "meta": "Art. 96 Constitution • Royal Palace of Brussels"
+    },
+    {
+      "id": "card-3",
+      "icon": "shield",
+      "title": {
+        "en": "3. What Caretaker Capacity Means (Art. 96)",
+        "fr": "3. Ce qu’impliquent les affaires courantes (Art. 96)",
+        "nl": "3. Wat betekenen lopende zaken? (Art. 96)",
+        "de": "3. Bedeutung der laufenden Geschäfte (Art. 96)"
+      },
+      "body": {
+        "en": "In caretaker capacity (affaires courantes / lopende zaken / laufende Geschäfte), outgoing ministers handle routine administration, public-service continuity, and urgent EU duties. New structural laws and major multi-billion commitments (such as new defense procurements) are frozen, while 2027 spending runs on monthly provisional twelfths.",
+        "fr": "En affaires courantes, les ministres démissionnaires assurent la gestion quotidienne, la continuité des services publics et les urgences européennes. Les nouvelles réformes structurelles et grands engagements (comme de nouveaux achats de défense) sont gelés ; le budget 2027 repose sur les douzièmes provisoires.",
+        "nl": "In lopende zaken verzekeren ontslagnemende ministers het dagelijks bestuur, openbare diensten en dringende Europese verplichtingen. Nieuwe structurele wetgeving en grote miljardenbeslissingen (zoals extra defensie-aankopen) liggen stil, en 2027 draait op voorlopige twaalfden.",
+        "de": "In den laufenden Geschäften führen die geschäftsführenden Minister die Tagesverwaltung, öffentliche Dienste und dringende EU-Pflichten fort. Neue Strukturgesetze und Großprojekte (etwa Verteidigungsbeschaffungen) ruhen; 2027 wird über monatliche vorläufige Zwölftel finanziert."
+      },
+      "meta": "Affaires courantes • Lopende zaken • Laufende Geschäfte"
+    }
+  ],
+  "palace": [
+    {
+      "id": "palace-2026-12-24",
+      "tag": "Christmas Address",
+      "title": "Traditional Christmas & New Year’s Address",
+      "text": "In his Christmas address broadcast from the Royal Palace of Brussels, HM King Philippe referred to the federal political impasse as a “collective failure” and urged party leaders to put the general interest above partisan divides.",
+      "timestamp": "2026-12-24T13:00:00+01:00",
+      "url": "https://www.monarchie.be/en/monarchy/speeches",
+      "source": "@MonarchieBe • monarchie.be",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Discours de Noël",
+          "title": "Traditionnel discours de Noël et de Nouvel An",
+          "text": "Dans son discours de Noël prononcé depuis le Palais royal de Bruxelles, S.M. le Roi Philippe a qualifié l’impasse politique fédérale d’« échec collectif » et exhorté les dirigeants politiques à placer l’intérêt général au-dessus des clivages partisans."
+        },
+        "nl": {
+          "tag": "Kersttoespraak",
+          "title": "Traditionele kerst- en nieuwjaarstoespraak",
+          "text": "In zijn kersttoespraak vanuit het Koninklijk Paleis te Brussel noemde koning Filip de federale politieke impasse een ‘collectief falen’ en riep hij de partijleiders op het algemeen belang boven partijbelangen te plaatsen."
+        },
+        "de": {
+          "tag": "Weihnachtsansprache",
+          "title": "Traditionelle Weihnachts- und Neujahrsansprache",
+          "text": "In seiner Weihnachtsansprache aus dem Königlichen Palast zu Brüssel bezeichnete König Philippe die föderale politische Blockade als „kollektives Versagen“ und forderte die Parteiführungen auf, das Gemeinwohl über Parteiinteressen zu stellen."
+        }
+      }
+    },
+    {
+      "id": "palace-2026-12-12",
+      "tag": "Resignation Accepted",
+      "title": "Audience with Prime Minister Bart De Wever — Caretaker Mandate",
+      "text": "On Saturday 12 December 2026 at 15:00 CET, His Majesty the King accepted the resignation of Prime Minister Bart De Wever’s Federal Government and charged it with handling current affairs (affaires courantes / lopende zaken / laufende Geschäfte).",
+      "timestamp": "2026-12-12T15:00:00+01:00",
+      "url": "https://x.com/MonarchieBe",
+      "source": "@MonarchieBe • Royal Palace",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Démission acceptée",
+          "title": "Audience du Premier ministre Bart De Wever — Affaires courantes",
+          "text": "Le samedi 12 décembre 2026 à 15h00 CET, Sa Majesté le Roi a accepté la démission du gouvernement fédéral dirigé par le Premier ministre Bart De Wever et l’a chargé de l’expédition des affaires courantes."
+        },
+        "nl": {
+          "tag": "Ontslag aanvaard",
+          "title": "Audiëntie van premier Bart De Wever — Lopende zaken",
+          "text": "Op zaterdag 12 december 2026 om 15:00 CET heeft Zijne Majesteit de Koning het ontslag van de federale regering onder leiding van premier Bart De Wever aanvaard en haar belast met het afhandelen van de lopende zaken."
+        },
+        "de": {
+          "tag": "Rücktritt angenommen",
+          "title": "Audienz von Premierminister Bart De Wever — Laufende Geschäfte",
+          "text": "Am Samstag, 12. Dezember 2026 um 15:00 Uhr MEZ nahm Seine Majestät der König den Rücktritt der Föderalregierung unter Premierminister Bart De Wever an und betraute sie mit der Führung der laufenden Geschäfte."
+        }
+      }
+    },
+    {
+      "id": "palace-2026-11-16",
+      "tag": "Royal Audience",
+      "title": "King grants additional time for federal budget negotiations",
+      "text": "Following Prime Minister Bart De Wever’s report at the Royal Palace of Brussels, HM the King maintained his decision on the government’s resignation in abeyance and granted the coalition additional time to seek a budget agreement.",
+      "timestamp": "2026-11-16T18:00:00+01:00",
+      "url": "https://x.com/MonarchieBe",
+      "source": "@MonarchieBe • Royal Palace",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Audience royale",
+          "title": "Le Roi accorde un délai supplémentaire pour les négociations budgétaires",
+          "text": "À la suite du rapport du Premier ministre Bart De Wever au Palais royal de Bruxelles, S.M. le Roi a maintenu sa décision sur la démission du gouvernement en suspens et accordé à la coalition un délai supplémentaire pour trouver un accord budgétaire."
+        },
+        "nl": {
+          "tag": "Koninklijke audiëntie",
+          "title": "Koning verleent extra tijd voor federale begrotingsonderhandelingen",
+          "text": "Na het verslag van premier Bart De Wever op het Koninklijk Paleis te Brussel hield koning Filip zijn beslissing over het ontslag van de regering in beraad en gaf hij de coalitie extra tijd om een begrotingsakkoord te bereiken."
+        },
+        "de": {
+          "tag": "Königliche Audienz",
+          "title": "König gewährt zusätzliche Zeit für föderale Haushaltsverhandlungen",
+          "text": "Nach dem Bericht von Premierminister Bart De Wever im Königlichen Palast zu Brüssel hielt König Philippe seine Entscheidung über den Rücktritt weiter in der Schwebe und räumte der Koalition zusätzliche Zeit für eine Haushaltseinigung ein."
+        }
+      }
+    },
+    {
+      "id": "palace-2026-11-06",
+      "tag": "Royal Consultations",
+      "title": "Resignation held in abeyance pending coalition consultations",
+      "text": "After bilateral consultations with the coalition party presidents at the Royal Palace of Brussels, HM the King kept his decision on the resignation offer in abeyance.",
+      "timestamp": "2026-11-06T19:00:00+01:00",
+      "url": "https://x.com/MonarchieBe",
+      "source": "@MonarchieBe • Royal Palace",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Consultations royales",
+          "title": "Démission tenue en suspens pendant les consultations de la coalition",
+          "text": "Après des consultations bilatérales avec les présidents des partis de la coalition au Palais royal de Bruxelles, S.M. le Roi a tenu en suspens sa décision sur l’offre de démission."
+        },
+        "nl": {
+          "tag": "Koninklijke consultaties",
+          "title": "Ontslag in beraad gehouden tijdens consultaties met coalitiepartijen",
+          "text": "Na bilaterale consultaties met de voorzitters van de coalitiepartijen op het Koninklijk Paleis te Brussel hield koning Filip zijn beslissing over het ontslagaanbod in beraad."
+        },
+        "de": {
+          "tag": "Königliche Konsultationen",
+          "title": "Rücktritt während Koalitionskonsultationen in der Schwebe gehalten",
+          "text": "Nach bilateralen Konsultationen mit den Vorsitzenden der Koalitionsparteien im Königlichen Palast zu Brüssel hielt König Philippe seine Entscheidung über das Rücktrittsgesuch in der Schwebe."
+        }
+      }
+    },
+    {
+      "id": "palace-2026-11-02",
+      "tag": "Official Communiqué",
+      "title": "Prime Minister tenders initial resignation of the Federal Government",
+      "text": "Prime Minister Bart De Wever was received in audience by HM the King at the Royal Palace of Brussels and tendered the resignation of the Federal Government. The King reserved his decision.",
+      "timestamp": "2026-11-02T15:35:00+01:00",
+      "url": "https://x.com/MonarchieBe",
+      "source": "@MonarchieBe • Royal Palace",
+      "isOfficialMilestone": true,
+      "translations": {
+        "fr": {
+          "tag": "Communiqué officiel",
+          "title": "Le Premier ministre présente une première démission du gouvernement fédéral",
+          "text": "Le Premier ministre Bart De Wever a été reçu en audience par S.M. le Roi au Palais royal de Bruxelles et a présenté la démission du gouvernement fédéral. Le Roi a tenu sa décision en suspens."
+        },
+        "nl": {
+          "tag": "Officieel communiqué",
+          "title": "Premier biedt eerste ontslag van de federale regering aan",
+          "text": "Premier Bart De Wever werd in audiëntie ontvangen door koning Filip op het Koninklijk Paleis te Brussel en bood het ontslag van de federale regering aan. De Koning hield zijn beslissing in beraad."
+        },
+        "de": {
+          "tag": "Offizielle Mitteilung",
+          "title": "Premierminister bietet erstmals Rücktritt der Föderalregierung an",
+          "text": "Premierminister Bart De Wever wurde von König Philippe im Königlichen Palast zu Brüssel in Audienz empfangen und bot den Rücktritt der Föderalregierung an. Der König behielt sich seine Entscheidung vor."
+        }
+      }
+    }
+  ]
+}
