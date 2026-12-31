@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T19:45:31.570759Z",
+  "fetchedAt": "2026-12-31T20:00:46.427585Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -670,7 +670,31 @@
       }
     },
     {
-      "id": "en-live-8-deweveropensdo",
+      "id": "en-live-8-flemishfarrigh",
+      "title": "Flemish far-right leader backs his party for early elections",
+      "summary": "",
+      "category": "Elections",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVN0eUtoTkE2NWMyTVBELWs5TjBkZjdIMmdQUUJtN3dtWHYyNFRuRmV4dEZlMTZxQjJWWkVaaUp4M1FOekI2dFlsRnhsWGFIRGp4dlFwWUNlS1NMSjBNam5mclQwNXVreDdoRkdVZC1mRi1vdjk5LVZ0M18wQXFYQTlmaXp3VF9nSFVpLUplb0l3Mkx5dTU1THdvdFBoRjg?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le chef de file de l'extrême droite flamande soutient son parti en faveur d'élections anticipées",
+          "summary": ""
+        },
+        "nl": {
+          "title": "Vlaamse extreemrechtse leider steunt zijn partij voor vervroegde verkiezingen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-9-deweveropensdo",
       "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
@@ -694,7 +718,7 @@
       }
     },
     {
-      "id": "en-live-9-governmentcoll",
+      "id": "en-live-10-governmentcoll",
       "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
       "summary": "",
       "category": "Caretaker Gov",
@@ -713,30 +737,6 @@
         },
         "de": {
           "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-10-dewevertomakef",
-      "title": "De Wever to make first Parliamentary appearance since resigning as PM",
-      "summary": "",
-      "category": "Caretaker Gov",
-      "timestamp": "2026-12-16T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlRLRGlHSUlwV2lqRXZweDhqZWFvRUkwQXF0Y3pwWjFBZ2JRZ19tZUEtY0h5WTNVbnN1VmZkZkJ1MVRCaGw1cVJSVEZqbWJ5WmNodXNaVGFfeTFKNGF2bF9PQ0FiZklSV3VYNG8xRzFQQzAyekNNQjBhT0cyVHE0YTRSQnZseTVrMVlSR09hLUlMWWFDdjl6MGZTZERXNldCWkxHTWl0X28wQkU?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "De Wever fera sa première apparition au Parlement depuis sa démission du poste de Premier ministre",
-          "summary": ""
-        },
-        "nl": {
-          "title": "De Wever verschijnt voor het eerst in het parlement sinds zijn aftreden als premier",
-          "summary": ""
-        },
-        "de": {
-          "title": "De Wever tritt zum ersten Mal seit seinem Rücktritt als Ministerpräsident vor dem Parlament auf",
           "summary": ""
         }
       }
