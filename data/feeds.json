@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T01:15:51.419694Z",
+  "fetchedAt": "2026-12-31T07:58:44.352228Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
     "enabled": true,
-    "translatedNew": 3,
-    "cacheHits": 90,
+    "translatedNew": 12,
+    "cacheHits": 81,
     "error": null
   },
   "status": {
@@ -162,31 +162,7 @@
       }
     },
     {
-      "id": "fr-live-7-chutedugouvern",
-      "title": "Chute du gouvernement fédéral : le MR privilégie toujours la relance de l’Arizona",
-      "summary": "",
-      "category": "Coalition Arizona",
-      "timestamp": "2026-12-23T07:35:00Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzIwUXZybTJhSDZsNzVfZ04zaU1xUkQtRXlKeUJUb3hmWDFESDZqMlUwZmdHd0cyRm83Wk8xZGdVeGxydE9RekpQN1FnZG95TFIwT0dFY3Y1OW05eDJnWjZJN1dpbEZqeUFUeWxkaVk1RTdkWFJtMFlsa2VMYU5haG5IdkFwbnI5OVJnd1JBczVpVnZDLWF3UDNQdXJybUJjXzYzcVJkb253eXA4SDBabw?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "Val van de federale regering: de MR blijft prioriteit geven aan het herstel van Arizona",
-          "summary": ""
-        },
-        "de": {
-          "title": "Sturz der Bundesregierung: Die MR setzt weiterhin auf den Wiederaufschwung in Arizona",
-          "summary": ""
-        },
-        "en": {
-          "title": "Fall of the federal government: the MR still prioritises Arizona’s recovery",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-8-larevuedepress",
+      "id": "fr-live-7-larevuedepress",
       "title": "La revue de presse : pouvoir d’achat en chute libre, la faute à l’Arizona ?",
       "summary": "",
       "category": "Coalition Arizona",
@@ -205,6 +181,30 @@
         },
         "en": {
           "title": "Press round-up: purchasing power in freefall – is Arizona to blame?",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-8-chutedugouvern",
+      "title": "Chute du gouvernement fédéral : le MR privilégie toujours la relance de l’Arizona",
+      "summary": "",
+      "category": "Coalition Arizona",
+      "timestamp": "2026-12-22T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzIwUXZybTJhSDZsNzVfZ04zaU1xUkQtRXlKeUJUb3hmWDFESDZqMlUwZmdHd0cyRm83Wk8xZGdVeGxydE9RekpQN1FnZG95TFIwT0dFY3Y1OW05eDJnWjZJN1dpbEZqeUFUeWxkaVk1RTdkWFJtMFlsa2VMYU5haG5IdkFwbnI5OVJnd1JBczVpVnZDLWF3UDNQdXJybUJjXzYzcVJkb253eXA4SDBabw?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Val van de federale regering: de MR blijft prioriteit geven aan het herstel van Arizona",
+          "summary": ""
+        },
+        "de": {
+          "title": "Sturz der Bundesregierung: Die MR setzt weiterhin auf den Wiederaufschwung in Arizona",
+          "summary": ""
+        },
+        "en": {
+          "title": "Fall of the federal government: the MR still prioritises Arizona’s recovery",
           "summary": ""
         }
       }
@@ -260,31 +260,55 @@
   ],
   "nl": [
     {
-      "id": "nl-live-1-doorstartvanar",
+      "id": "nl-live-1-ministersverli",
+      "title": "Ministers Verlinden, Francken en Matz willen leegstaande legerkazernes tijdelijk als gevangenis inzetten",
+      "summary": "De ontslagnemende federale regering wil enkele leegstaande legerkazernes tijdelijk ombouwen tot gevangenissen om zo de overbevolking in de Belgische gevangenissen aan te pakken. Dat schrijft Sudinfo en wordt bevestigd aan VRT NWS. Defensie heeft al 3 mogelijke locaties voorgesteld, die de Regie der Gebouwen intussen heeft onderzocht. Om welke kazernes het gaat, is nog niet duidelijk.",
+      "category": "Lopende zaken",
+      "timestamp": "2026-12-31T07:49:51Z",
+      "url": "https://vrtnws.be/p.Wkjw0QmbB",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Les ministres Verlinden, Francken et Matz souhaitent utiliser temporairement des casernes militaires inoccupées comme prisons",
+          "summary": "Le gouvernement fédéral sortant souhaite transformer temporairement certaines casernes militaires inoccupées en prisons afin de remédier à la surpopulation carcérale en Belgique. C'est ce qu'indique Sudinfo, et cette information a été confirmée à VRT NWS. Le ministère de la Défense a déjà proposé trois sites potentiels, que la Régie des Bâtiments a entre-temps examinés. On ne sait pas encore exactement de quelles casernes il s'agit."
+        },
+        "de": {
+          "title": "Die Minister Verlinden, Francken und Matz wollen leerstehende Kasernen vorübergehend als Gefängnisse nutzen",
+          "summary": "Die scheidende Bundesregierung will einige leerstehende Kasernen vorübergehend zu Gefängnissen umbauen, um so die Überbelegung in den belgischen Gefängnissen zu bekämpfen. Das berichtet Sudinfo, und VRT NWS hat diese Information bestätigt. Das Verteidigungsministerium hat bereits drei mögliche Standorte vorgeschlagen, die die Gebäudeverwaltung inzwischen geprüft hat. Um welche Kasernen es sich handelt, ist noch nicht klar."
+        },
+        "en": {
+          "title": "Ministers Verlinden, Francken and Matz want to use disused army barracks as temporary prisons",
+          "summary": "The outgoing federal government wants to temporarily convert a number of disused army barracks into prisons in order to tackle overcrowding in Belgian prisons. This is reported by Sudinfo and has been confirmed to VRT NWS. The Ministry of Defence has already proposed three possible locations, which the Buildings Agency has since assessed. It is not yet clear which barracks are involved."
+        }
+      }
+    },
+    {
+      "id": "nl-live-2-doorstartvanar",
       "title": "Doorstart van Arizona of vervroegde verkiezingen? \"We gaan naar verkiezingen, de vraag is alleen wanneer\"",
-      "summary": "Hoe moet het verder na het 'nee' van Vooruit tegen het laatste begrotingsvoorstel van premier Bart De Wever (N-VA)? Volgens verschillende betrouwbare bronnen valt er voor Nieuwjaar geen doorbraak meer te verwachten. Intussen lijken de opties voor de premier stilaan op te raken. Welke scenario's liggen nog op tafel?",
+      "summary": "",
       "category": "Verkiezingen",
       "timestamp": "2026-12-30T13:48:03Z",
-      "url": "https://vrtnws.be/p.oLqWKaYko",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPazNqN0lERUlyMmxrUUtSemZyZy1YMjNIOWs2bGRHQjFhWGtYYWlSeEJaV2haZmJfcDlwbm5KTmRwYnNPZnJYNVp4Z2ZSZDdCbG0zYjJPNUtJLUpXaWJKTXhRXzdEWC1rUWV0RzdVbHBKU1BzZjVrNzI4eVU3NEU2NHk5em8wbHJoMzAwVk5FZW5samM?oc=5",
       "source": "VRT NWS",
       "isLive": true,
       "translations": {
         "fr": {
           "title": "Un nouveau départ pour l'Arizona ou des élections anticipées ? « Nous allons vers des élections, la seule question est de savoir quand. »",
-          "summary": "Quelle sera la suite après le « non » de Vooruit à la dernière proposition budgétaire du Premier ministre Bart De Wever (N-VA) ? Selon plusieurs sources fiables, il ne faut plus s'attendre à une percée avant le Nouvel An. Entre-temps, le Premier ministre semble peu à peu à court d'options. Quels scénarios restent encore envisageables ?"
+          "summary": ""
         },
         "de": {
           "title": "Neustart in Arizona oder vorgezogene Wahlen? „Es wird Wahlen geben, die Frage ist nur, wann.“",
-          "summary": "Wie geht es nun weiter, nachdem „Vooruit“ den jüngsten Haushaltsvorschlag von Ministerpräsident Bart De Wever (N-VA) abgelehnt hat? Laut verschiedenen zuverlässigen Quellen ist vor Neujahr kein Durchbruch mehr zu erwarten. Inzwischen scheinen dem Ministerpräsidenten allmählich die Optionen auszugehen. Welche Szenarien stehen noch zur Debatte?"
+          "summary": ""
         },
         "en": {
           "title": "A fresh start for Arizona or early elections? “We’re heading for an election; the only question is when”",
-          "summary": "What happens next following Vooruit’s ‘no’ to Prime Minister Bart De Wever’s (N-VA) latest budget proposal? According to various reliable sources, no breakthrough is expected before the New Year. Meanwhile, the Prime Minister’s options appear to be gradually running out. What scenarios are still on the table?"
+          "summary": ""
         }
       }
     },
     {
-      "id": "nl-live-2-vooruitzegtnee",
+      "id": "nl-live-3-vooruitzegtnee",
       "title": "VIDEO Vooruit zegt nee tegen voorstel De Wever: \"Het spel van zwartepieten komt weer op gang\"",
       "summary": "",
       "category": "Arizona-coalitie",
@@ -308,7 +332,7 @@
       }
     },
     {
-      "id": "nl-live-3-vooruitwijstni",
+      "id": "nl-live-4-vooruitwijstni",
       "title": "Vooruit wijst nieuw begrotingsvoorstel De Wever af: \"Licht in Wetstraat 16 is stilaan aan het doven\"",
       "summary": "",
       "category": "Begroting 2027",
@@ -332,7 +356,7 @@
       }
     },
     {
-      "id": "nl-live-4-kersttoespraak",
+      "id": "nl-live-5-kersttoespraak",
       "title": "Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -356,7 +380,7 @@
       }
     },
     {
-      "id": "nl-live-5-koningfiliphar",
+      "id": "nl-live-6-koningfiliphar",
       "title": "VIDEO Koning Filip hard voor politieke stilstand in kersttoespraak",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -380,7 +404,7 @@
       }
     },
     {
-      "id": "nl-live-6-bekijkhierdeja",
+      "id": "nl-live-7-bekijkhierdeja",
       "title": "VIDEO Bekijk hier de jaarlijkse kersttoespraak van koning Filip",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -404,7 +428,7 @@
       }
     },
     {
-      "id": "nl-live-7-belangrijkesom",
+      "id": "nl-live-8-belangrijkesom",
       "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
       "summary": "",
       "category": "Federale politiek",
@@ -428,7 +452,7 @@
       }
     },
     {
-      "id": "nl-live-8-vervroegdeverk",
+      "id": "nl-live-9-vervroegdeverk",
       "title": "Vervroegde verkiezingen lijken dichterbij, maar wanneer kunnen die dan plaatsvinden?",
       "summary": "",
       "category": "Verkiezingen",
@@ -452,7 +476,7 @@
       }
     },
     {
-      "id": "nl-live-9-150talmensenbe",
+      "id": "nl-live-10-150talmensenbe",
       "title": "150-tal mensen betoogt tegen Arizona-regering aan Zuidstation in Brussel, enkele arrestaties",
       "summary": "",
       "category": "Arizona-coalitie",
@@ -474,30 +498,6 @@
           "summary": ""
         }
       }
-    },
-    {
-      "id": "nl-live-10-vooruitencdvwe",
-      "title": "Vooruit en CD&V weigeren in lopende zaken groen licht voor aankoop 11 extra F-35's",
-      "summary": "",
-      "category": "Lopende zaken",
-      "timestamp": "2026-12-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IRVdZQzFZZ0ppbU1DRVFRVFBCdWlpTFFQNDJaTmlUX29yOUhVNk1mTHFPSmNacE13RkdTWlVPYVRvdTBRXzNuX2ZTTWR2VFBoZnl6OHpfZi16dXpkY01va3gyejF6SWhOeGszaVNYUm9WZw?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Le Vooruit et le CD&V refusent de donner leur feu vert à l'achat de 11 F-35 supplémentaires dans le cadre des dossiers en cours",
-          "summary": ""
-        },
-        "de": {
-          "title": "Vooruit und CD&V verweigern in laufenden Verfahren die Genehmigung für den Kauf von 11 weiteren F-35",
-          "summary": ""
-        },
-        "en": {
-          "title": "Vooruit and CD&V refuse to give the go-ahead for the purchase of 11 additional F-35s in ongoing cases",
-          "summary": ""
-        }
-      }
     }
   ],
   "en": [
@@ -506,8 +506,8 @@
       "title": "Vooruit rejects De Wever's latest budget proposal aimed at reviving coalition",
       "summary": "",
       "category": "Budget & Spending",
-      "timestamp": "2026-12-29T12:26:05Z",
-      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDRuMjZ5UkJBcGJHTm1NVmJxVldwbnVwS2R2TFVKVUp2ZFVSMzBXQ2NCajNrQmlzeEZBN2dXYW1hbVVoOUppVFZUYUloUE04TzRhY0E4bEg0ME45dzRnX1gwMHB1WWF5aU9pd29kaFh3elVFb3BWYTgyNnVpNUtBRFdUZVZ2UXVHUDR4eUo5cHlFUTBKd0RJWkM2VGJtTUNGSmFYbmFuaUNDd2V1NDNvLVZR?oc=5",
+      "timestamp": "2026-12-29T11:55:57Z",
+      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMk1YczlCbWR6ZEdSWk5fQl90THhta0hjalBVcTlDbzFIU1E1OHJZX0RWNDR0MnhvTlBwVkdpQmJNVFVxMFVFVHhfbHk4VG9DMnFIbjlEdHBZbHd4SWdtb2swSTRwN0V6cWpDN3dFUWxPclFsbWw4eC1qM21Xa2p4dl9tQW9UWER4U1lJZVRCSmV4SjNGZkFKbXRuclktN0FHay1KZkxHZ1hsWUZSSUlnVg?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
@@ -670,49 +670,49 @@
       }
     },
     {
-      "id": "en-live-8-governmentexpe",
-      "title": "Government experts meet on Monday to explore early elections",
+      "id": "en-live-8-farleftpartyma",
+      "title": "Far-left party makes significant gains in Wallonia after government collapse",
       "summary": "",
-      "category": "Elections",
-      "timestamp": "2026-12-20T18:26:49Z",
-      "url": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNZFhmZm5LSk9RWWVNNEF1bDg4TjBvZTdaTkkwSXVKWVZwY3JFZ3dCQlF2M3ozdXFkNVZYeXFBVnJkd0xrZGo4UlROaVYzMTA5MUZVLW94S1V3QUVjTzJzMHh1bnI3QjVFMXp6UjZoSzBLN2lNVFhVWVlPWXJ2emp4dG9ob2JoS01mc0NfRkVfNF9XaUpFUmYtRDBmbU1zVUlSeFhmN0Y3RVhzUQ?oc=5",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTdXVEpkZ3pHZ0tmNjVrSGplMkVqTGNWamhicXpZT0hNTHZQMTB3RDhIdEJhYWRtTEQtcVVUUGwzWVRoWE5XV1c3T1h3WlBvQnJTa0cxZGs3cFNmeTl5cDdHM09HVm9lR25tdDFFeWU2WDVwczNkb3dNMWFjdUNTOW05c254bjhUYk9LcE55ek1fRFI4VEFMcElVaGl6aWtWYW1ZdjFGMk9vU0w0bHJlNDlndGw?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Des experts du gouvernement se réunissent lundi pour étudier la possibilité d'élections anticipées",
+          "title": "Un parti d'extrême gauche enregistre des gains importants en Wallonie après la chute du gouvernement",
           "summary": ""
         },
         "nl": {
-          "title": "Overheidsdeskundigen komen maandag bijeen om de mogelijkheid van vervroegde verkiezingen te bespreken",
+          "title": "Extreemlinkse partij boekt aanzienlijke winst in Wallonië na het vallen van de regering",
           "summary": ""
         },
         "de": {
-          "title": "Regierungsexperten treffen sich am Montag, um die Möglichkeit vorgezogener Wahlen zu erörtern",
+          "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
           "summary": ""
         }
       }
     },
     {
-      "id": "en-live-9-flemishfarrigh",
-      "title": "Flemish far-right leader backs his party for early elections",
+      "id": "en-live-9-deweveropensdo",
+      "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
-      "timestamp": "2026-12-20T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVN0eUtoTkE2NWMyTVBELWs5TjBkZjdIMmdQUUJtN3dtWHYyNFRuRmV4dEZlMTZxQjJWWkVaaUp4M1FOekI2dFlsRnhsWGFIRGp4dlFwWUNlS1NMSjBNam5mclQwNXVreDdoRkdVZC1mRi1vdjk5LVZ0M18wQXFYQTlmaXp3VF9nSFVpLUplb0l3Mkx5dTU1THdvdFBoRjg?oc=5",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjNMRjNZUnhpWFJXLXNtWWd0NG5HcEVKYzVHQzNRMXp1S1dseVgwemtHNkoyTUdiTm9WSnE5V0JRMUhuVzBTUlVfREpKVmZxenh3dmJsNG1iTGJ1clBFa1p4MVdBZW1DX0NCMS0zYVdKcTRLdWlzdlo1UHItYnZLRFY4WGcyUm1WWWYyakJvUk10dng4OWNFeVFpdkt5bFdEYTVScXU0NjJINlZnekE?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Le chef de file de l'extrême droite flamande soutient son parti en faveur d'élections anticipées",
+          "title": "De Wever laisse entrevoir la possibilité d'élections : « En fin de compte, c'est au peuple qu'il reviendra de se prononcer »",
           "summary": ""
         },
         "nl": {
-          "title": "Vlaamse extreemrechtse leider steunt zijn partij voor vervroegde verkiezingen",
+          "title": "De Wever zet de deur open voor verkiezingen: 'Uiteindelijk is het aan het volk om zich uit te spreken'",
           "summary": ""
         },
         "de": {
-          "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
+          "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
           "summary": ""
         }
       }
