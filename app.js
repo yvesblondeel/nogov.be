@@ -120,6 +120,26 @@
     return `${pad(p.hour)}:${pad(p.minute)} ${getBrusselsTzLabel(date, uiLang)}`;
   }
 
+  function formatBrusselsDateTimeShort(date, locale, uiLang) {
+    const p = getBrusselsParts(date);
+    const pad = (n) => String(n).padStart(2, '0');
+    const timePart = `${pad(p.hour)}:${pad(p.minute)} ${getBrusselsTzLabel(date, uiLang)}`;
+    try {
+      const datePart = new Intl.DateTimeFormat(locale || 'en-GB', {
+        day: 'numeric',
+        month: 'short',
+        timeZone: BRUSSELS_TZ
+      }).format(date);
+      return {
+        desktop: `${datePart}, ${timePart}`,
+        mobile: `${pad(p.day)}/${pad(p.month)} ${timePart}`
+      };
+    } catch {
+      const compact = `${pad(p.day)}/${pad(p.month)} ${timePart}`;
+      return { desktop: compact, mobile: compact };
+    }
+  }
+
   function formatBrusselsIsoLabel(date, uiLang) {
     const p = getBrusselsParts(date);
     const pad = (n) => String(n).padStart(2, '0');
@@ -1976,9 +1996,15 @@
       return;
     }
     const syncDate = new Date(state.lastSyncIso);
-    const timeStr = Number.isNaN(syncDate.getTime()) ? '—' : formatBrusselsTimeShort(syncDate, state.uiLang);
-    setText('syncUpdatedTime', timeStr);
-    setText('syncUpdatedMobile', timeStr);
+    if (Number.isNaN(syncDate.getTime())) {
+      setText('syncUpdatedTime', '—');
+      setText('syncUpdatedMobile', '—');
+      return;
+    }
+    const t = UI_TRANSLATIONS[state.uiLang] || UI_TRANSLATIONS.en;
+    const formatted = formatBrusselsDateTimeShort(syncDate, t.locale, state.uiLang);
+    setText('syncUpdatedTime', formatted.desktop);
+    setText('syncUpdatedMobile', formatted.mobile);
   }
 
   let snackbarTimeout = null;
