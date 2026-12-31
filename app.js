@@ -197,18 +197,18 @@
       briefingUpdatedPrefix: 'Updated',
       briefingCollapse: 'Collapse',
       briefingExpand: 'Expand',
-      ms1Date: '2 Nov 2026',
+      ms1Date: '24 – 30 Dec 2026',
       ms1Text:
-        'PM Bart De Wever first tenders the government’s resignation amid the €10B 2027 budget impasse; HM King Philippe holds his decision in abeyance.',
-      ms2Date: '6 Nov – 11 Dec 2026',
-      ms2Text:
-        'Royal Palace consultations and extended negotiations among the five Arizona coalition parties fail to bridge disputes over taxes, healthcare, and indexation.',
-      ms3Date: '12 Dec 2026 • 15:00 CET',
-      ms3Text:
-        'King Philippe accepts the Federal Government’s resignation and charges it with caretaker duties (affaires courantes / lopende zaken).',
-      ms4Date: '24 – 30 Dec 2026',
-      ms4Text:
         'In his Christmas address, the King calls the collapse a “collective failure.” Vooruit rejects a late-December De Wever proposal as snap-election talk intensifies.',
+      ms2Date: '12 Dec 2026 • 15:00 CET',
+      ms2Text:
+        'King Philippe accepts the Federal Government’s resignation and charges it with caretaker duties (affaires courantes / lopende zaken).',
+      ms3Date: '6 Nov – 11 Dec 2026',
+      ms3Text:
+        'Royal Palace consultations and extended negotiations among the five Arizona coalition parties fail to bridge disputes over taxes, healthcare, and indexation.',
+      ms4Date: '2 Nov 2026',
+      ms4Text:
+        'PM Bart De Wever first tenders the government’s resignation amid the €10B 2027 budget impasse; HM King Philippe holds his decision in abeyance.',
       briefCard1Title: '1. Coalition Breakdown & €10B Impasse',
       briefCard1Body:
         'The five-party Arizona coalition (N-VA, MR, Les Engagés, Vooruit, CD&V) collapsed over the €10 billion multi-year federal consolidation required to meet EU fiscal rules. With late-December relaunch talks stalled, parties remain split between rebuilding a parliamentary majority or calling early federal elections.',
@@ -309,18 +309,18 @@
       briefingUpdatedPrefix: 'Mis à jour',
       briefingCollapse: 'Réduire',
       briefingExpand: 'Afficher',
-      ms1Date: '2 nov. 2026',
+      ms1Date: '24 – 30 déc. 2026',
       ms1Text:
-        'Bart De Wever présente une première fois la démission du gouvernement sur l’impasse budgétaire de 10 milliards € ; le Roi Philippe la tient en suspens.',
-      ms2Date: '6 nov. – 11 déc. 2026',
-      ms2Text:
-        'Les consultations au Palais royal et les négociations prolongées de la coalition Arizona ne lèvent pas les blocages fiscaux, sociaux et de soins de santé.',
-      ms3Date: '12 déc. 2026 • 15:00 CET',
-      ms3Text:
-        'Le Roi Philippe accepte la démission du gouvernement fédéral et le charge d’expédier les affaires courantes.',
-      ms4Date: '24 – 30 déc. 2026',
-      ms4Text:
         'Dans son discours de Noël, le Roi évoque un « échec collectif ». Vooruit rejette une nouvelle proposition de Bart De Wever tandis que l’hypothèse d’élections anticipées grandit.',
+      ms2Date: '12 déc. 2026 • 15:00 CET',
+      ms2Text:
+        'Le Roi Philippe accepte la démission du gouvernement fédéral et le charge d’expédier les affaires courantes.',
+      ms3Date: '6 nov. – 11 déc. 2026',
+      ms3Text:
+        'Les consultations au Palais royal et les négociations prolongées de la coalition Arizona ne lèvent pas les blocages fiscaux, sociaux et de soins de santé.',
+      ms4Date: '2 nov. 2026',
+      ms4Text:
+        'Bart De Wever présente une première fois la démission du gouvernement sur l’impasse budgétaire de 10 milliards € ; le Roi Philippe la tient en suspens.',
       briefCard1Title: '1. Chute de la coalition & impasse des 10 milliards €',
       briefCard1Body:
         'La coalition Arizona (N-VA, MR, Les Engagés, Vooruit, CD&V) a chuté sur la trajectoire budgétaire pluriannuelle de 10 milliards € imposée par les règles européennes. Les tentatives de relance fin décembre restant bloquées, les partis hésitent entre nouvelle majorité et élections anticipées.',
@@ -421,18 +421,18 @@
       briefingUpdatedPrefix: 'Bijgewerkt',
       briefingCollapse: 'Inklappen',
       briefingExpand: 'Uitklappen',
-      ms1Date: '2 nov 2026',
+      ms1Date: '24 – 30 dec 2026',
       ms1Text:
-        'Premier Bart De Wever biedt een eerste keer het ontslag aan na de begrotingsimpasse van 10 miljard €; koning Filip houdt zijn beslissing in beraad.',
-      ms2Date: '6 nov – 11 dec 2026',
-      ms2Text:
-        'Consultaties op het Paleis en verlengde onderhandelingen binnen de vijf Arizona-partijen slagen er niet in de knopen over fiscaliteit, zorg en index te ontwarren.',
-      ms3Date: '12 dec 2026 • 15:00 CET',
-      ms3Text:
-        'Koning Filip aanvaardt het ontslag van de federale regering en belast haar met het afhandelen van de lopende zaken.',
-      ms4Date: '24 – 30 dec 2026',
-      ms4Text:
         'In zijn kersttoespraak noemt de Koning de val een “collectief falen”. Vooruit wijst een nieuw voorstel van De Wever af terwijl het debat over vervroegde verkiezingen aanzwelt.',
+      ms2Date: '12 dec 2026 • 15:00 CET',
+      ms2Text:
+        'Koning Filip aanvaardt het ontslag van de federale regering en belast haar met het afhandelen van de lopende zaken.',
+      ms3Date: '6 nov – 11 dec 2026',
+      ms3Text:
+        'Consultaties op het Paleis en verlengde onderhandelingen binnen de vijf Arizona-partijen slagen er niet in de knopen over fiscaliteit, zorg en index te ontwarren.',
+      ms4Date: '2 nov 2026',
+      ms4Text:
+        'Premier Bart De Wever biedt een eerste keer het ontslag aan na de begrotingsimpasse van 10 miljard €; koning Filip houdt zijn beslissing in beraad.',
       briefCard1Title: '1. Val van de coalitie & begrotingsimpasse (€10 mld)',
       briefCard1Body:
         'De vijfpartijencoalitie Arizona (N-VA, MR, Les Engagés, Vooruit, CD&V) viel over de meerjarenbegroting van 10 miljard euro in het kader van de Europese begrotingsregels. Nu pogingen tot doorstart vastzitten, blijft de Kamer verdeeld tussen een nieuwe meerderheid en vervroegde verkiezingen.',
@@ -533,18 +533,18 @@
       briefingUpdatedPrefix: 'Aktualisiert',
       briefingCollapse: 'Einklappen',
       briefingExpand: 'Ausklappen',
-      ms1Date: '2. Nov. 2026',
+      ms1Date: '24. – 30. Dez. 2026',
       ms1Text:
-        'Premierminister Bart De Wever bietet im Streit um die 10-Mrd.-€-Haushaltskonsolidierung erstmals seinen Rücktritt an; König Philippe hält die Entscheidung offen.',
-      ms2Date: '6. Nov. – 11. Dez. 2026',
-      ms2Text:
-        'Konsultationen im Palast und verlängerte Verhandlungen der fünf Arizona-Parteien lösen die Blockaden bei Steuern, Gesundheit und Indexierung nicht.',
-      ms3Date: '12. Dez. 2026 • 15:00 MEZ',
-      ms3Text:
-        'König Philippe nimmt den Rücktritt der Föderalregierung an und betraut sie mit der Führung der laufenden Geschäfte.',
-      ms4Date: '24. – 30. Dez. 2026',
-      ms4Text:
         'In seiner Weihnachtsansprache bezeichnet der König die Krise als „kollektives Versagen“. Vooruit lehnt Ende Dezember einen neuen Vorschlag De Wevers ab; Rufe nach Neuwahlen werden lauter.',
+      ms2Date: '12. Dez. 2026 • 15:00 MEZ',
+      ms2Text:
+        'König Philippe nimmt den Rücktritt der Föderalregierung an und betraut sie mit der Führung der laufenden Geschäfte.',
+      ms3Date: '6. Nov. – 11. Dez. 2026',
+      ms3Text:
+        'Konsultationen im Palast und verlängerte Verhandlungen der fünf Arizona-Parteien lösen die Blockaden bei Steuern, Gesundheit und Indexierung nicht.',
+      ms4Date: '2. Nov. 2026',
+      ms4Text:
+        'Premierminister Bart De Wever bietet im Streit um die 10-Mrd.-€-Haushaltskonsolidierung erstmals seinen Rücktritt an; König Philippe hält die Entscheidung offen.',
       briefCard1Title: '1. Koalitionsbruch & 10-Mrd.-€-Blockade',
       briefCard1Body:
         'Die Arizona-Koalition (N-VA, MR, Les Engagés, Vooruit, CD&V) scheiterte an der mehrjährigen 10-Milliarden-€-Konsolidierung gemäß den EU-Fiskalregeln. Da ein Neustart Ende Dezember blockiert blieb, stehen eine neue Mehrheit oder vorgezogene Wahlen im Raum.',

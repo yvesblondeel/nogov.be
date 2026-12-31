@@ -11,35 +11,19 @@
   ],
   "milestones": [
     {
-      "id": "ms-1",
+      "id": "ms-4",
       "isActive": false,
       "date": {
-        "en": "2 Nov 2026",
-        "fr": "2 nov. 2026",
-        "nl": "2 nov 2026",
-        "de": "2. Nov. 2026"
+        "en": "24 – 30 Dec 2026",
+        "fr": "24 – 30 déc. 2026",
+        "nl": "24 – 30 dec 2026",
+        "de": "24. – 30. Dez. 2026"
       },
       "text": {
-        "en": "PM Bart De Wever first tenders the government’s resignation amid the €10B 2027 budget impasse; HM King Philippe holds his decision in abeyance.",
-        "fr": "Bart De Wever présente une première fois la démission du gouvernement sur l’impasse budgétaire de 10 milliards € ; le Roi Philippe la tient en suspens.",
-        "nl": "Premier Bart De Wever biedt een eerste keer het ontslag aan na de begrotingsimpasse van 10 miljard €; koning Filip houdt zijn beslissing in beraad.",
-        "de": "Premierminister Bart De Wever bietet im Streit um die 10-Mrd.-€-Haushaltskonsolidierung erstmals seinen Rücktritt an; König Philippe hält die Entscheidung offen."
-      }
-    },
-    {
-      "id": "ms-2",
-      "isActive": false,
-      "date": {
-        "en": "6 Nov – 11 Dec 2026",
-        "fr": "6 nov. – 11 déc. 2026",
-        "nl": "6 nov – 11 dec 2026",
-        "de": "6. Nov. – 11. Dez. 2026"
-      },
-      "text": {
-        "en": "Royal Palace consultations and extended negotiations among the five Arizona coalition parties fail to bridge disputes over taxes, healthcare, and indexation.",
-        "fr": "Les consultations au Palais royal et les négociations prolongées de la coalition Arizona ne lèvent pas les blocages fiscaux, sociaux et de soins de santé.",
-        "nl": "Consultaties op het Paleis en verlengde onderhandelingen binnen de vijf Arizona-partijen slagen er niet in de knopen over fiscaliteit, zorg en index te ontwarren.",
-        "de": "Konsultationen im Palast und verlängerte Verhandlungen der fünf Arizona-Parteien lösen die Blockaden bei Steuern, Gesundheit und Indexierung nicht."
+        "en": "In his Christmas address, the King calls the collapse a “collective failure.” Vooruit rejects a late-December De Wever proposal as snap-election talk intensifies.",
+        "fr": "Dans son discours de Noël, le Roi évoque un « échec collectif ». Vooruit rejette une nouvelle proposition de Bart De Wever tandis que l’hypothèse d’élections anticipées grandit.",
+        "nl": "In zijn kersttoespraak noemt de Koning de val een “collectief falen”. Vooruit wijst een nieuw voorstel van De Wever af terwijl het debat over vervroegde verkiezingen aanzwelt.",
+        "de": "In seiner Weihnachtsansprache bezeichnet der König die Krise als „kollektives Versagen“. Vooruit lehnt Ende Dezember einen neuen Vorschlag De Wevers ab; Rufe nach Neuwahlen werden lauter."
       }
     },
     {
@@ -59,19 +43,35 @@
       }
     },
     {
-      "id": "ms-4",
+      "id": "ms-2",
       "isActive": false,
       "date": {
-        "en": "24 – 30 Dec 2026",
-        "fr": "24 – 30 déc. 2026",
-        "nl": "24 – 30 dec 2026",
-        "de": "24. – 30. Dez. 2026"
+        "en": "6 Nov – 11 Dec 2026",
+        "fr": "6 nov. – 11 déc. 2026",
+        "nl": "6 nov – 11 dec 2026",
+        "de": "6. Nov. – 11. Dez. 2026"
       },
       "text": {
-        "en": "In his Christmas address, the King calls the collapse a “collective failure.” Vooruit rejects a late-December De Wever proposal as snap-election talk intensifies.",
-        "fr": "Dans son discours de Noël, le Roi évoque un « échec collectif ». Vooruit rejette une nouvelle proposition de Bart De Wever tandis que l’hypothèse d’élections anticipées grandit.",
-        "nl": "In zijn kersttoespraak noemt de Koning de val een “collectief falen”. Vooruit wijst een nieuw voorstel van De Wever af terwijl het debat over vervroegde verkiezingen aanzwelt.",
-        "de": "In seiner Weihnachtsansprache bezeichnet der König die Krise als „kollektives Versagen“. Vooruit lehnt Ende Dezember einen neuen Vorschlag De Wevers ab; Rufe nach Neuwahlen werden lauter."
+        "en": "Royal Palace consultations and extended negotiations among the five Arizona coalition parties fail to bridge disputes over taxes, healthcare, and indexation.",
+        "fr": "Les consultations au Palais royal et les négociations prolongées de la coalition Arizona ne lèvent pas les blocages fiscaux, sociaux et de soins de santé.",
+        "nl": "Consultaties op het Paleis en verlengde onderhandelingen binnen de vijf Arizona-partijen slagen er niet in de knopen over fiscaliteit, zorg en index te ontwarren.",
+        "de": "Konsultationen im Palast und verlängerte Verhandlungen der fünf Arizona-Parteien lösen die Blockaden bei Steuern, Gesundheit und Indexierung nicht."
+      }
+    },
+    {
+      "id": "ms-1",
+      "isActive": false,
+      "date": {
+        "en": "2 Nov 2026",
+        "fr": "2 nov. 2026",
+        "nl": "2 nov 2026",
+        "de": "2. Nov. 2026"
+      },
+      "text": {
+        "en": "PM Bart De Wever first tenders the government’s resignation amid the €10B 2027 budget impasse; HM King Philippe holds his decision in abeyance.",
+        "fr": "Bart De Wever présente une première fois la démission du gouvernement sur l’impasse budgétaire de 10 milliards € ; le Roi Philippe la tient en suspens.",
+        "nl": "Premier Bart De Wever biedt een eerste keer het ontslag aan na de begrotingsimpasse van 10 miljard €; koning Filip houdt zijn beslissing in beraad.",
+        "de": "Premierminister Bart De Wever bietet im Streit um die 10-Mrd.-€-Haushaltskonsolidierung erstmals seinen Rücktritt an; König Philippe hält die Entscheidung offen."
       }
     }
   ],

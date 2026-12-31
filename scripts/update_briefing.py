@@ -85,9 +85,9 @@ BRIEFING_PROPOSAL_SCHEMA = {
         "milestones_en": {
             "type": "array",
             "description": (
-                "Full ordered list of 4 to 6 chronological crisis milestones in English. "
-                "Preserve unchanged milestones verbatim. Keep the 12 Dec 2026 caretaker milestone "
-                "marked isActive=true unless a new government has been sworn in."
+                "Full reverse-chronological list (NEWEST FIRST, oldest last) of 4 to 6 crisis "
+                "milestones in English. Preserve unchanged milestones verbatim. Keep the 12 Dec 2026 "
+                "caretaker milestone marked isActive=true unless a new government has been sworn in."
             ),
             "items": {
                 "type": "object",
@@ -171,7 +171,7 @@ STRICT EDITORIAL RULES:
 3. FACTUAL ACCURACY & NEUTRALITY: Never speculate, invent dates, or exaggerate. Use calm, institutional, factual English.
 4. PRESERVE UNCHANGED ITEMS VERBATIM: Keep any unchanged milestone or card text word-for-word identical to the current English text so existing curated FR/NL/DE translations are preserved.
 5. COMPACT FORMAT:
-   - Keep milestones_en to 4–6 concise chronological entries (1–2 sentences each). Keep the 12 Dec 2026 resignation milestone present and active unless a new government has taken office.
+   - Keep milestones_en in REVERSE-CHRONOLOGICAL order (newest development FIRST, oldest last) with 4–6 concise entries (1–2 sentences each). Keep the 12 Dec 2026 resignation milestone present and active unless a new government has taken office.
    - Keep cards_en to exactly 3 cards (1: Coalition/Political Status, 2: Royal Mandate & Constitutional Steps, 3: Caretaker Capacity Art. 96), each 2–3 concise sentences.
 6. STRICT PALACE SEPARATION: Only add an item to new_palace_communiques if it is a verified official announcement, audience communiqué, or speech from the Belgian Royal Palace (monarchie.be / @MonarchieBe). Never add journalist commentary or party press releases there.
 7. CITATIONS: Populate source_urls with real, verified URLs from the provided feeds or Google Search."""
