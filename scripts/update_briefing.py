@@ -40,6 +40,7 @@ FEEDS_PATH = ROOT_DIR / "data" / "feeds.json"
 ENV_FILE_PATH = ROOT_DIR / ".env"
 BRUSSELS_TZ = ZoneInfo("Europe/Brussels")
 DEFAULT_GEMINI_MODEL = "gemini-helium"
+FALLBACK_GEMINI_MODELS = ("gemini-helium", "gemini-4-hydrogen", "gemini-3.5-flash-lite")
 VALID_ICONS = ("coalition", "crown", "shield")
 
 
@@ -290,10 +291,10 @@ def build_prompt(current_briefing: dict, feeds: dict) -> str:
         f"{json.dumps(compact_current, ensure_ascii=False, indent=2)}\n\n"
         f"=== LATEST VERIFIED BELGIAN MEDIA HEADLINES (data/feeds.json) ===\n"
         f"{json.dumps(digest, ensure_ascii=False, indent=2)}\n\n"
-        "Task: Evaluate whether any verified, concrete new institutional or political development "
-        "in Belgium has occurred since the current briefing's updatedAt timestamp. Use Google Search "
-        "if needed to cross-check facts or confirm official Belgian Royal Palace (monarchie.be / "
-        "@MonarchieBe) communiqués. Return strictly the JSON object matching the schema."
+        "Task: Evaluate strictly from the verified Belgian media articles above whether any concrete, "
+        "material new institutional or political development in Belgium has occurred since the "
+        "current briefing's updatedAt timestamp. Only cite source URLs present in the provided "
+        "articles or current briefing. Return strictly the JSON object matching the schema."
     )
 
 
@@ -528,8 +529,8 @@ def call_gemini_for_proposal(
     model: str,
     current_briefing: dict,
     feeds: dict,
-    enable_search: bool = True,
-) -> dict:
+    enable_search: bool = False,
+) -> tuple:
     try:
         from google import genai
     except ImportError as exc:
@@ -538,25 +539,47 @@ def call_gemini_for_proposal(
         ) from exc
 
     client = genai.Client(api_key=api_key)
-    kwargs = {
-        "model": model,
-        "system_instruction": SYSTEM_INSTRUCTION,
-        "input": build_prompt(current_briefing, feeds),
-        "store": False,
-        "response_format": {
-            "type": "text",
-            "mime_type": "application/json",
-            "schema": BRIEFING_PROPOSAL_SCHEMA,
-        },
-    }
-    if enable_search:
-        kwargs["tools"] = [{"type": "google_search"}]
+    prompt_text = build_prompt(current_briefing, feeds)
 
-    interaction = client.interactions.create(**kwargs)
-    raw_text = (interaction.output_text or "").strip()
-    if not raw_text:
-        raise RuntimeError("Gemini returned an empty response.")
-    return json.loads(raw_text)
+    # Try requested model first, then Free-Tier-eligible fallbacks on 429 / quota errors
+    candidates = [model] + [m for m in FALLBACK_GEMINI_MODELS if m != model]
+    last_exc = None
+
+    for candidate in candidates:
+        kwargs = {
+            "model": candidate,
+            "system_instruction": SYSTEM_INSTRUCTION,
+            "input": prompt_text,
+            "store": False,
+            "response_format": {
+                "type": "text",
+                "mime_type": "application/json",
+                "schema": BRIEFING_PROPOSAL_SCHEMA,
+            },
+        }
+        if enable_search:
+            kwargs["tools"] = [{"type": "google_search"}]
+
+        try:
+            print(f"Calling Gemini model '{candidate}' (google_search={enable_search})...")
+            interaction = client.interactions.create(**kwargs)
+            raw_text = (interaction.output_text or "").strip()
+            if not raw_text:
+                raise RuntimeError(f"Gemini model '{candidate}' returned an empty response.")
+            return json.loads(raw_text), candidate
+        except Exception as exc:
+            last_exc = exc
+            err_str = str(exc)
+            is_quota = "429" in err_str or "RateLimitError" in type(exc).__name__ or "quota" in err_str.lower()
+            if is_quota and candidate != candidates[-1]:
+                print(
+                    f"Model '{candidate}' hit quota/rate limit (429); trying fallback model...",
+                    file=sys.stderr,
+                )
+                continue
+            raise
+
+    raise RuntimeError(f"All Gemini models failed. Last error: {last_exc}")
 
 
 def main() -> int:
@@ -564,7 +587,11 @@ def main() -> int:
     parser.add_argument("--validate", action="store_true", help="Validate data/briefing.json offline and exit.")
     parser.add_argument("--dry-run", action="store_true", help="Evaluate with Gemini without writing data/briefing.json.")
     parser.add_argument("--refresh-feeds", action="store_true", help="Refresh data/feeds.json before checking.")
-    parser.add_argument("--no-search", action="store_true", help="Disable Gemini Google Search grounding.")
+    parser.add_argument(
+        "--with-search",
+        action="store_true",
+        help="Enable Gemini Google Search grounding (requires Paid Tier / billed AI Studio project).",
+    )
     parser.add_argument("--pr-body-out", type=str, default="", help="Write Markdown PR body to this file path.")
     parser.add_argument("--pr-title-out", type=str, default="", help="Write PR title string to this file path.")
     args = parser.parse_args()
@@ -608,13 +635,14 @@ def main() -> int:
     model_name = (os.environ.get("GEMINI_MODEL") or DEFAULT_GEMINI_MODEL).strip() or DEFAULT_GEMINI_MODEL
     deepl_key = load_env_key("DEEPL_API_KEY")
 
-    proposal = call_gemini_for_proposal(
+    proposal, used_model = call_gemini_for_proposal(
         api_key=gemini_key,
         model=model_name,
         current_briefing=current_briefing,
         feeds=feeds,
-        enable_search=not args.no_search,
+        enable_search=args.with_search,
     )
+    model_name = used_model
 
     changed = bool(proposal.get("changed"))
     summary = (proposal.get("reviewer_summary") or "").strip()

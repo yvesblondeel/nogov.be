@@ -937,7 +937,7 @@
       gtBtn.setAttribute('aria-label', t.globalTranslateTitle);
     }
 
-    updateCounterDisplay();
+    updateCounterDisplay(true);
     updateFeedStatusBadges();
     renderArticleColumn('frArticlesList', state.frArticles, 'fr', state.frFilterQuery);
     renderArticleColumn('nlArticlesList', state.nlArticles, 'nl', state.nlFilterQuery);
@@ -1059,8 +1059,18 @@
   /* ------------------------------------------------------------------------
      7. UNIFIED LIVE COUNTER ENGINE (DAYS • HOURS • MINUTES, NO SECONDS)
         Anchored strictly to Saturday, 12 Dec 2026 at 15:00 CET (Belgian Time)
+        Only writes DOM nodes when their underlying value actually changes so
+        external full-page translators (e.g. Google Translate) never flicker.
      ------------------------------------------------------------------------ */
-  function updateCounterDisplay() {
+  const lastCounterState = {
+    uiLang: null,
+    brusselsClock: null,
+    wholeDays: null,
+    remHours: null,
+    remMinutes: null
+  };
+
+  function updateCounterDisplay(forceStaticText = false) {
     const t = UI_TRANSLATIONS[state.uiLang] || UI_TRANSLATIONS.en;
     const now = new Date();
     const start = new Date(CARETAKER_START_ISO);
@@ -1074,27 +1084,46 @@
 
     state.currentDays = wholeDays;
 
-    const brusselsClockEl = document.getElementById('brusselsClockBadge');
-    if (brusselsClockEl) {
-      brusselsClockEl.textContent = formatBrusselsTimeShort(now, state.uiLang);
-      const dstLabel = isBrusselsSummerTime(now) ? t.summerTimeTag : t.winterTimeTag;
-      brusselsClockEl.title = `Europe/Brussels • ${dstLabel} (${getBrusselsTzLabel(now, state.uiLang)})`;
+    const langChanged = forceStaticText || lastCounterState.uiLang !== state.uiLang;
+    if (langChanged) {
+      setText('targetDateHumanLabel', formatDateHuman(start, t.locale, state.uiLang));
+      setText('referenceTimestampLabel', formatBrusselsIsoLabel(start, state.uiLang));
+      lastCounterState.uiLang = state.uiLang;
     }
 
-    setText('targetDateHumanLabel', formatDateHuman(start, t.locale, state.uiLang));
-    setText('referenceTimestampLabel', formatBrusselsIsoLabel(start, state.uiLang));
+    const brusselsClockStr = formatBrusselsTimeShort(now, state.uiLang);
+    if (langChanged || lastCounterState.brusselsClock !== brusselsClockStr) {
+      const brusselsClockEl = document.getElementById('brusselsClockBadge');
+      if (brusselsClockEl) {
+        brusselsClockEl.textContent = brusselsClockStr;
+        const dstLabel = isBrusselsSummerTime(now) ? t.summerTimeTag : t.winterTimeTag;
+        brusselsClockEl.title = `Europe/Brussels • ${dstLabel} (${getBrusselsTzLabel(now, state.uiLang)})`;
+      }
+      lastCounterState.brusselsClock = brusselsClockStr;
+    }
 
-    setText('daysCounterValue', String(wholeDays));
-    setText('daysUnitLabel', wholeDays === 1 ? t.daySingular : t.dayPlural);
-    setText('clockHours', String(remHours).padStart(2, '0'));
-    setText('clockMinutes', String(remMinutes).padStart(2, '0'));
+    if (langChanged || lastCounterState.wholeDays !== wholeDays) {
+      setText('daysCounterValue', String(wholeDays));
+      setText('daysUnitLabel', wholeDays === 1 ? t.daySingular : t.dayPlural);
 
-    const b541 = document.getElementById('benchBar541');
-    const b494 = document.getElementById('benchBar494');
-    const b236 = document.getElementById('benchBar236');
-    if (b541) b541.style.width = Math.min(100, Math.max(1.5, (wholeDays / 541) * 100)) + '%';
-    if (b494) b494.style.width = Math.min(100, Math.max(1.5, (wholeDays / 494) * 100)) + '%';
-    if (b236) b236.style.width = Math.min(100, Math.max(1.5, (wholeDays / 236) * 100)) + '%';
+      const b541 = document.getElementById('benchBar541');
+      const b494 = document.getElementById('benchBar494');
+      const b236 = document.getElementById('benchBar236');
+      if (b541) b541.style.width = Math.min(100, Math.max(1.5, (wholeDays / 541) * 100)) + '%';
+      if (b494) b494.style.width = Math.min(100, Math.max(1.5, (wholeDays / 494) * 100)) + '%';
+      if (b236) b236.style.width = Math.min(100, Math.max(1.5, (wholeDays / 236) * 100)) + '%';
+      lastCounterState.wholeDays = wholeDays;
+    }
+
+    if (langChanged || lastCounterState.remHours !== remHours) {
+      setText('clockHours', String(remHours).padStart(2, '0'));
+      lastCounterState.remHours = remHours;
+    }
+
+    if (langChanged || lastCounterState.remMinutes !== remMinutes) {
+      setText('clockMinutes', String(remMinutes).padStart(2, '0'));
+      lastCounterState.remMinutes = remMinutes;
+    }
   }
 
   /* ------------------------------------------------------------------------
@@ -2015,7 +2044,7 @@
     renderMonarchyCommuniques();
     updateFeedStatusBadges();
 
-    updateCounterDisplay();
+    updateCounterDisplay(true);
     updateSyncCountdownUI();
 
     setInterval(() => {
