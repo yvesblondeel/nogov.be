@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T16:11:14.878613Z",
+  "fetchedAt": "2026-12-31T16:40:25.342145Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
     "enabled": true,
-    "translatedNew": 6,
-    "cacheHits": 87,
+    "translatedNew": 0,
+    "cacheHits": 93,
     "error": null
   },
   "status": {
@@ -551,6 +551,30 @@
     },
     {
       "id": "en-live-3-federalgovernm",
+      "title": "Federal government approves security funding for European summits in Brussels",
+      "summary": "",
+      "category": "Budget & Spending",
+      "timestamp": "2026-12-24T02:19:58Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFo4dWVnNHhsZk44Wm13NC04QUJqVWJkOHhJcmw1Tm51WDFuazFmNnpLM0JReXN2dEhHdWpHbUE2ZkY5dHY3SkRVc0gzQWw0WUtOeDBtSkdfdHJMT08yQ1JEdVpobGRvRDF4UEdlU2hjRXVqRVZpQ1lnSExoOGxCSW1vcU1paTlDQktVcmVtYWlTVWE4dEhicGRWNEdoMW9nend6cElJM0RvSGQwQ0p2MEJMQkw4Zw?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le gouvernement fédéral approuve le financement des mesures de sécurité pour les sommets européens à Bruxelles",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De federale regering keurt veiligheidsfinanciering goed voor Europese topontmoetingen in Brussel",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Bundesregierung genehmigt Sicherheitsmittel für die EU-Gipfeltreffen in Brüssel",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-4-federalgovernm",
       "title": "Federal government releases €286 million for Brussels public works",
       "summary": "",
       "category": "Budget & Spending",
@@ -569,30 +593,6 @@
         },
         "de": {
           "title": "Die Bundesregierung stellt 286 Millionen Euro für öffentliche Bauvorhaben in Brüssel bereit",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-4-federalgovernm",
-      "title": "Federal government approves security funding for European summits in Brussels",
-      "summary": "",
-      "category": "Budget & Spending",
-      "timestamp": "2026-12-23T17:27:23Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFo4dWVnNHhsZk44Wm13NC04QUJqVWJkOHhJcmw1Tm51WDFuazFmNnpLM0JReXN2dEhHdWpHbUE2ZkY5dHY3SkRVc0gzQWw0WUtOeDBtSkdfdHJMT08yQ1JEdVpobGRvRDF4UEdlU2hjRXVqRVZpQ1lnSExoOGxCSW1vcU1paTlDQktVcmVtYWlTVWE4dEhicGRWNEdoMW9nend6cElJM0RvSGQwQ0p2MEJMQkw4Zw?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Le gouvernement fédéral approuve le financement des mesures de sécurité pour les sommets européens à Bruxelles",
-          "summary": ""
-        },
-        "nl": {
-          "title": "De federale regering keurt veiligheidsfinanciering goed voor Europese topontmoetingen in Brussel",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Bundesregierung genehmigt Sicherheitsmittel für die EU-Gipfeltreffen in Brüssel",
           "summary": ""
         }
       }
