@@ -2127,16 +2127,34 @@
       return `${loc.origin}${loc.pathname}`;
     }
 
+    if (IS_EXTERNALLY_TRANSLATED && select) {
+      try {
+        const curTl = new URLSearchParams(window.location.search).get('_x_tr_tl');
+        if (curTl && Array.from(select.options).some((opt) => opt.value === curTl)) {
+          select.value = curTl;
+        }
+      } catch {
+        // Ignore query parse issues
+      }
+    }
+
     goBtn?.addEventListener('click', () => {
       const targetLang = select?.value || 'es';
+      setOpen(false);
+      if (IS_EXTERNALLY_TRANSLATED) {
+        try {
+          const nextUrl = new URL(window.location.href);
+          nextUrl.searchParams.set('_x_tr_sl', 'en');
+          nextUrl.searchParams.set('_x_tr_tl', targetLang);
+          window.location.assign(nextUrl.toString());
+          return;
+        } catch {
+          // Fall through to standard redirect
+        }
+      }
       const targetUrl = getUntranslatedSiteUrl();
       const translateUrl = `https://translate.google.com/translate?sl=en&tl=${encodeURIComponent(targetLang)}&u=${encodeURIComponent(targetUrl)}`;
-      setOpen(false);
-      if (host.endsWith('.translate.goog')) {
-        window.location.href = translateUrl;
-      } else {
-        window.open(translateUrl, '_blank', 'noopener,noreferrer');
-      }
+      window.open(translateUrl, '_blank', 'noopener,noreferrer');
     });
   }
 
