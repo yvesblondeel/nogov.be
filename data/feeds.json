@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-30T23:25:43.156828Z",
+  "fetchedAt": "2026-12-31T01:15:51.419694Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
     "enabled": true,
-    "translatedNew": 0,
-    "cacheHits": 93,
+    "translatedNew": 3,
+    "cacheHits": 90,
     "error": null
   },
   "status": {
@@ -506,8 +506,8 @@
       "title": "Vooruit rejects De Wever's latest budget proposal aimed at reviving coalition",
       "summary": "",
       "category": "Budget & Spending",
-      "timestamp": "2026-12-29T11:55:57Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMk1YczlCbWR6ZEdSWk5fQl90THhta0hjalBVcTlDbzFIU1E1OHJZX0RWNDR0MnhvTlBwVkdpQmJNVFVxMFVFVHhfbHk4VG9DMnFIbjlEdHBZbHd4SWdtb2swSTRwN0V6cWpDN3dFUWxPclFsbWw4eC1qM21Xa2p4dl9tQW9UWER4U1lJZVRCSmV4SjNGZkFKbXRuclktN0FHay1KZkxHZ1hsWUZSSUlnVg?oc=5",
+      "timestamp": "2026-12-29T12:26:05Z",
+      "url": "https://news.google.com/rss/articles/CBMisgFBVV95cUxNcDRuMjZ5UkJBcGJHTm1NVmJxVldwbnVwS2R2TFVKVUp2ZFVSMzBXQ2NCajNrQmlzeEZBN2dXYW1hbVVoOUppVFZUYUloUE04TzRhY0E4bEg0ME45dzRnX1gwMHB1WWF5aU9pd29kaFh3elVFb3BWYTgyNnVpNUtBRFdUZVZ2UXVHUDR4eUo5cHlFUTBKd0RJWkM2VGJtTUNGSmFYbmFuaUNDd2V1NDNvLVZR?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
@@ -694,49 +694,49 @@
       }
     },
     {
-      "id": "en-live-9-dewevertomakef",
-      "title": "De Wever to make first Parliamentary appearance since resigning as PM",
+      "id": "en-live-9-flemishfarrigh",
+      "title": "Flemish far-right leader backs his party for early elections",
       "summary": "",
-      "category": "Caretaker Gov",
-      "timestamp": "2026-12-16T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlRLRGlHSUlwV2lqRXZweDhqZWFvRUkwQXF0Y3pwWjFBZ2JRZ19tZUEtY0h5WTNVbnN1VmZkZkJ1MVRCaGw1cVJSVEZqbWJ5WmNodXNaVGFfeTFKNGF2bF9PQ0FiZklSV3VYNG8xRzFQQzAyekNNQjBhT0cyVHE0YTRSQnZseTVrMVlSR09hLUlMWWFDdjl6MGZTZERXNldCWkxHTWl0X28wQkU?oc=5",
+      "category": "Elections",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVN0eUtoTkE2NWMyTVBELWs5TjBkZjdIMmdQUUJtN3dtWHYyNFRuRmV4dEZlMTZxQjJWWkVaaUp4M1FOekI2dFlsRnhsWGFIRGp4dlFwWUNlS1NMSjBNam5mclQwNXVreDdoRkdVZC1mRi1vdjk5LVZ0M18wQXFYQTlmaXp3VF9nSFVpLUplb0l3Mkx5dTU1THdvdFBoRjg?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "De Wever fera sa première apparition au Parlement depuis sa démission du poste de Premier ministre",
+          "title": "Le chef de file de l'extrême droite flamande soutient son parti en faveur d'élections anticipées",
           "summary": ""
         },
         "nl": {
-          "title": "De Wever verschijnt voor het eerst in het parlement sinds zijn aftreden als premier",
+          "title": "Vlaamse extreemrechtse leider steunt zijn partij voor vervroegde verkiezingen",
           "summary": ""
         },
         "de": {
-          "title": "De Wever tritt zum ersten Mal seit seinem Rücktritt als Ministerpräsident vor dem Parlament auf",
+          "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
           "summary": ""
         }
       }
     },
     {
-      "id": "en-live-10-impactofbelgia",
-      "title": "Impact of Belgian government collapse cascades to Brussels' road tunnels",
+      "id": "en-live-10-governmentcoll",
+      "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
       "summary": "",
       "category": "Caretaker Gov",
-      "timestamp": "2026-12-16T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNUXRjWXJYU0xRSlNLRjJhTmFYd3JRSkhqLXFxTWY5SVB3MW5TeUl0dkE3OU51QWFIaVhjRm9YZ1o3RHBkaG9KTXQyWEJrTklCZ0JSYVlzUmdLdW9ibGRYYzZpaXMwRVVFbEFuYzNsdFNLVV9VYURQT3gzbmxGNEtqU3VwSGl3dW5VT2RKa3FhUy1JT0xUYnBYZEtSWTFqLUVYN1B3bzFqR0VhU3pQd1E?oc=5",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjhObjNVM3Y4VEk5WXF0ajNKZElKOFVSZDBUNHlwYWFmWkplYklZYXYzR0FGRzZnOHNfaDF6cHJCa25JWFR4TzlpbHZRU3dLcE9NcjBRY3FkeW5PZTZtR3AydGJxam1JcFhPS25NbDJwYndfWmh3N05BQVNVa2pOMUljdmZnRDltQ092ZXpQM0FWeXFoMDZNdTIwNlNkN181OVdWTENjSG1GakZiQlE?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Les répercussions de la chute du gouvernement belge se font sentir dans les tunnels routiers de Bruxelles",
+          "title": "La chute du gouvernement pourrait retarder l'adoption des lois belges relatives aux droits des travailleurs et des consommateurs",
           "summary": ""
         },
         "nl": {
-          "title": "De gevolgen van de val van de Belgische regering hebben een domino-effect op de wegtunnels in Brussel",
+          "title": "De val van de regering zou de Belgische wetgeving inzake werknemers- en consumentenrechten kunnen vertragen",
           "summary": ""
         },
         "de": {
-          "title": "Die Auswirkungen des Zusammenbruchs der belgischen Regierung wirken sich auch auf die Brüsseler Straßentunnel aus",
+          "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
           "summary": ""
         }
       }
@@ -747,7 +747,7 @@
       "id": "palace-2026-12-24",
       "tag": "Christmas Address",
       "title": "Traditional Christmas & New Year’s Address",
-      "text": "In his Christmas address broadcast from the Royal Palace of Brussels, HM King Philippe referred to the federal political impasse as a 'collective failure' and urged party leaders to put the general interest above partisan divides.",
+      "text": "In his Christmas address broadcast from the Royal Palace of Brussels, HM King Philippe referred to the federal political impasse as a “collective failure” and urged party leaders to put the general interest above partisan divides.",
       "timestamp": "2026-12-24T13:00:00+01:00",
       "url": "https://www.monarchie.be/en/monarchy/speeches",
       "source": "@MonarchieBe • monarchie.be",
