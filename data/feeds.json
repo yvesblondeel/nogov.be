@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T22:45:32.300203Z",
+  "fetchedAt": "2026-12-31T23:00:59.312034Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -12,9 +12,9 @@
     "frLive": true,
     "nlLive": true,
     "enLive": true,
-    "frSourcesOk": 4,
+    "frSourcesOk": 3,
     "nlSourcesOk": 5,
-    "enSourcesOk": 4
+    "enSourcesOk": 2
   },
   "fr": [
     {
@@ -502,31 +502,7 @@
   ],
   "en": [
     {
-      "id": "en-live-1-ministerfranck",
-      "title": "Minister Francken visits military personnel in the Brussels Metro",
-      "summary": "",
-      "category": "Federal Politics",
-      "timestamp": "2026-12-31T21:23:25Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVkloeFJMbVg3MXhnZ3U2V29MMEtoRkFpOXYwcDlEbDkyTUU0clI2V2FYS2l6ODkyMmQyUzlrelFnVk9kS001VlZxaHQybHk1dV9BeDNFXzhYZzNmVnpyMUFONHJPU3RBTzlScW5hOFVaTWN5RkFpUDBsT1FMYndjVkg5Rm1jemViVmRPT2lPdHlmT1V4VXU5NURtQ2N4TTZfZ1BrVUE5aTRETlBkU21YaQ?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Le ministre Francken rend visite aux militaires dans le métro de Bruxelles",
-          "summary": ""
-        },
-        "nl": {
-          "title": "Minister Francken bezoekt militairen in de Brusselse metro",
-          "summary": ""
-        },
-        "de": {
-          "title": "Minister Francken besucht Militärangehörige in der Brüsseler U-Bahn",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-2-vooruitrejects",
+      "id": "en-live-1-vooruitrejects",
       "title": "Vooruit rejects De Wever's latest budget proposal aimed at reviving coalition",
       "summary": "",
       "category": "Budget & Spending",
@@ -550,7 +526,7 @@
       }
     },
     {
-      "id": "en-live-3-belgiankingcal",
+      "id": "en-live-2-belgiankingcal",
       "title": "Belgian King calls government fall ‘collective failure’ in Christmas speech",
       "summary": "",
       "category": "Caretaker Gov",
@@ -574,7 +550,7 @@
       }
     },
     {
-      "id": "en-live-4-federalgovernm",
+      "id": "en-live-3-federalgovernm",
       "title": "Federal government approves security funding for European summits in Brussels",
       "summary": "",
       "category": "Budget & Spending",
@@ -598,7 +574,7 @@
       }
     },
     {
-      "id": "en-live-5-federalgovernm",
+      "id": "en-live-4-federalgovernm",
       "title": "Federal government releases €286 million for Brussels public works",
       "summary": "",
       "category": "Budget & Spending",
@@ -622,7 +598,7 @@
       }
     },
     {
-      "id": "en-live-6-belgiangovernm",
+      "id": "en-live-5-belgiangovernm",
       "title": "Belgian government wants to give intelligence services powers to disrupt threats",
       "summary": "",
       "category": "Federal Politics",
@@ -646,7 +622,7 @@
       }
     },
     {
-      "id": "en-live-7-francophonepar",
+      "id": "en-live-6-francophonepar",
       "title": "Francophone parties reject De Wever's path to Belgian elections",
       "summary": "",
       "category": "Elections",
@@ -670,7 +646,7 @@
       }
     },
     {
-      "id": "en-live-8-buyingnewf35sd",
+      "id": "en-live-7-buyingnewf35sd",
       "title": "Buying new F-35s deemed inappropriate for caretaker government",
       "summary": "",
       "category": "Caretaker Gov",
@@ -694,7 +670,7 @@
       }
     },
     {
-      "id": "en-live-9-deweveropensdo",
+      "id": "en-live-8-deweveropensdo",
       "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
@@ -718,7 +694,7 @@
       }
     },
     {
-      "id": "en-live-10-governmentcoll",
+      "id": "en-live-9-governmentcoll",
       "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
       "summary": "",
       "category": "Caretaker Gov",
@@ -737,6 +713,30 @@
         },
         "de": {
           "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-dewevertomakef",
+      "title": "De Wever to make first Parliamentary appearance since resigning as PM",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-16T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlRLRGlHSUlwV2lqRXZweDhqZWFvRUkwQXF0Y3pwWjFBZ2JRZ19tZUEtY0h5WTNVbnN1VmZkZkJ1MVRCaGw1cVJSVEZqbWJ5WmNodXNaVGFfeTFKNGF2bF9PQ0FiZklSV3VYNG8xRzFQQzAyekNNQjBhT0cyVHE0YTRSQnZseTVrMVlSR09hLUlMWWFDdjl6MGZTZERXNldCWkxHTWl0X28wQkU?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "De Wever fera sa première apparition au Parlement depuis sa démission du poste de Premier ministre",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Wever verschijnt voor het eerst in het parlement sinds zijn aftreden als premier",
+          "summary": ""
+        },
+        "de": {
+          "title": "De Wever tritt zum ersten Mal seit seinem Rücktritt als Ministerpräsident vor dem Parlament auf",
           "summary": ""
         }
       }
