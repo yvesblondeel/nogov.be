@@ -49,8 +49,8 @@
     nlFilterQuery: '',
     enFilterQuery: '',
     colLang: {
-      fr: 'orig',
-      nl: 'orig',
+      fr: IS_EXTERNALLY_TRANSLATED ? 'en' : 'orig',
+      nl: IS_EXTERNALLY_TRANSLATED ? 'en' : 'orig',
       en: 'orig',
       palace: 'orig'
     },
@@ -1361,7 +1361,7 @@
     const t = UI_TRANSLATIONS[state.uiLang] || UI_TRANSLATIONS.en;
     const targetLang = state.colLang[articleLang] || 'orig';
     const isTranslating = targetLang !== 'orig' && targetLang !== articleLang;
-    container.setAttribute('lang', isTranslating ? targetLang : articleLang);
+    container.setAttribute('lang', IS_EXTERNALLY_TRANSLATED ? 'en' : isTranslating ? targetLang : articleLang);
 
     let list = articles.slice(0, MAX_ARTICLES_PER_COLUMN);
     const q = (filterQuery || '').trim().toLowerCase();
@@ -1446,7 +1446,7 @@
                 </a>
               </h3>
 
-              ${showOrigRef ? `<p class="wire-orig-ref" lang="${articleLang}">${articleLang.toUpperCase()}: ${escapeHtml(article.title)}</p>` : ''}
+              ${showOrigRef ? `<p class="wire-orig-ref notranslate" translate="no" lang="${articleLang}">${articleLang.toUpperCase()}: ${escapeHtml(article.title)}</p>` : ''}
 
               ${hasSummary ? `<p class="article-summary">${escapeHtml(displaySummary)}</p>` : ''}
 
@@ -1512,7 +1512,7 @@
                 <span class="article-time tabular-nums">${escapeHtml(dateLabel)}</span>
               </div>
               ${displayTitle ? `<h3 class="palace-title">${escapeHtml(displayTitle)}</h3>` : ''}
-              ${showOrigRef ? `<p class="wire-orig-ref" lang="en">EN: ${escapeHtml(post.title)}</p>` : ''}
+              ${showOrigRef ? `<p class="wire-orig-ref notranslate" translate="no" lang="en">EN: ${escapeHtml(post.title)}</p>` : ''}
               <p class="palace-text">${escapeHtml(displayText)}</p>
               <div class="palace-footer-row">
                 <span class="palace-source">${escapeHtml(post.source || '@MonarchieBe • EN')}</span>
@@ -1941,6 +1941,10 @@
         }
       }
 
+      if (state.frArticles.length === 0) state.frArticles = [...OFFLINE_FR_SNAPSHOT];
+      if (state.nlArticles.length === 0) state.nlArticles = [...OFFLINE_NL_SNAPSHOT];
+      if (state.enArticles.length === 0) state.enArticles = [...OFFLINE_EN_SNAPSHOT];
+
       renderArticleColumn('frArticlesList', state.frArticles, 'fr', state.frFilterQuery);
       renderArticleColumn('nlArticlesList', state.nlArticles, 'nl', state.nlFilterQuery);
       renderArticleColumn('enArticlesList', state.enArticles, 'en', state.enFilterQuery);
@@ -2100,12 +2104,15 @@
         Array.isArray(cached.palace) && cached.palace.length > 0 ? cached.palace : [...OFFICIAL_PALACE_MILESTONES];
       state.lastSyncIso = cached.fetchedAt || new Date(cached.savedAt).toISOString();
       state.feedMode = { fr: 'cached', nl: 'cached', en: 'cached' };
-    } else {
+    } else if (!IS_EXTERNALLY_TRANSLATED) {
       state.frArticles = [...OFFLINE_FR_SNAPSHOT];
       state.nlArticles = [...OFFLINE_NL_SNAPSHOT];
       state.enArticles = [...OFFLINE_EN_SNAPSHOT];
       state.palaceItems = [...OFFICIAL_PALACE_MILESTONES];
       state.feedMode = { fr: 'offline', nl: 'offline', en: 'offline' };
+    } else {
+      state.palaceItems = [...OFFICIAL_PALACE_MILESTONES];
+      state.feedMode = { fr: 'loading', nl: 'loading', en: 'loading' };
     }
 
     document.documentElement.setAttribute('data-theme', 'light');
@@ -2124,9 +2131,15 @@
     bindShareControls();
     bindGlobalTranslatePopover();
 
-    renderArticleColumn('frArticlesList', state.frArticles, 'fr', state.frFilterQuery);
-    renderArticleColumn('nlArticlesList', state.nlArticles, 'nl', state.nlFilterQuery);
-    renderArticleColumn('enArticlesList', state.enArticles, 'en', state.enFilterQuery);
+    if (state.frArticles.length > 0) {
+      renderArticleColumn('frArticlesList', state.frArticles, 'fr', state.frFilterQuery);
+    }
+    if (state.nlArticles.length > 0) {
+      renderArticleColumn('nlArticlesList', state.nlArticles, 'nl', state.nlFilterQuery);
+    }
+    if (state.enArticles.length > 0) {
+      renderArticleColumn('enArticlesList', state.enArticles, 'en', state.enFilterQuery);
+    }
     renderMonarchyCommuniques();
     updateFeedStatusBadges();
 
@@ -2192,6 +2205,11 @@
     selectBindings.forEach(([selectId, colKey, rerender]) => {
       const sel = document.getElementById(selectId);
       if (!sel) return;
+      if (state.colLang[colKey] && state.colLang[colKey] !== 'orig') {
+        sel.value = state.colLang[colKey];
+        const wrap = sel.closest('.translate-select-wrap');
+        if (wrap) wrap.classList.add('is-translated');
+      }
       sel.addEventListener('change', () => {
         state.colLang[colKey] = sel.value || 'orig';
         const wrap = sel.closest('.translate-select-wrap');
