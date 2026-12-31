@@ -1984,12 +1984,27 @@
       }
     });
 
+    function getUntranslatedSiteUrl() {
+      const loc = window.location;
+      if (isLocal) return CANONICAL_SHARE_URL;
+      if (host.endsWith('.translate.goog')) {
+        const rawSub = host.slice(0, -'.translate.goog'.length);
+        const origHost = rawSub.replace(/--/g, '\u0000').replace(/-/g, '.').replace(/\u0000/g, '-');
+        return `https://${origHost}${loc.pathname}`;
+      }
+      return `${loc.origin}${loc.pathname}`;
+    }
+
     goBtn?.addEventListener('click', () => {
       const targetLang = select?.value || 'es';
-      const targetUrl = isLocal ? CANONICAL_SHARE_URL : window.location.href;
+      const targetUrl = getUntranslatedSiteUrl();
       const translateUrl = `https://translate.google.com/translate?sl=en&tl=${encodeURIComponent(targetLang)}&u=${encodeURIComponent(targetUrl)}`;
       setOpen(false);
-      window.open(translateUrl, '_blank', 'noopener,noreferrer');
+      if (host.endsWith('.translate.goog')) {
+        window.location.href = translateUrl;
+      } else {
+        window.open(translateUrl, '_blank', 'noopener,noreferrer');
+      }
     });
   }
 
