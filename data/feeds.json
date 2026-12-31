@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2026-12-31T18:00:46.691338Z",
+  "fetchedAt": "2026-12-31T18:15:28.317036Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -694,7 +694,31 @@
       }
     },
     {
-      "id": "en-live-9-deweveropensdo",
+      "id": "en-live-9-flemishfarrigh",
+      "title": "Flemish far-right leader backs his party for early elections",
+      "summary": "",
+      "category": "Elections",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVN0eUtoTkE2NWMyTVBELWs5TjBkZjdIMmdQUUJtN3dtWHYyNFRuRmV4dEZlMTZxQjJWWkVaaUp4M1FOekI2dFlsRnhsWGFIRGp4dlFwWUNlS1NMSjBNam5mclQwNXVreDdoRkdVZC1mRi1vdjk5LVZ0M18wQXFYQTlmaXp3VF9nSFVpLUplb0l3Mkx5dTU1THdvdFBoRjg?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le chef de file de l'extrême droite flamande soutient son parti en faveur d'élections anticipées",
+          "summary": ""
+        },
+        "nl": {
+          "title": "Vlaamse extreemrechtse leider steunt zijn partij voor vervroegde verkiezingen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-deweveropensdo",
       "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
@@ -713,30 +737,6 @@
         },
         "de": {
           "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-10-governmentcoll",
-      "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
-      "summary": "",
-      "category": "Caretaker Gov",
-      "timestamp": "2026-12-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjhObjNVM3Y4VEk5WXF0ajNKZElKOFVSZDBUNHlwYWFmWkplYklZYXYzR0FGRzZnOHNfaDF6cHJCa25JWFR4TzlpbHZRU3dLcE9NcjBRY3FkeW5PZTZtR3AydGJxam1JcFhPS25NbDJwYndfWmh3N05BQVNVa2pOMUljdmZnRDltQ092ZXpQM0FWeXFoMDZNdTIwNlNkN181OVdWTENjSG1GakZiQlE?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "La chute du gouvernement pourrait retarder l'adoption des lois belges relatives aux droits des travailleurs et des consommateurs",
-          "summary": ""
-        },
-        "nl": {
-          "title": "De val van de regering zou de Belgische wetgeving inzake werknemers- en consumentenrechten kunnen vertragen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
           "summary": ""
         }
       }
