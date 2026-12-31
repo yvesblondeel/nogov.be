@@ -32,9 +32,11 @@
 
   const savedLang = localStorage.getItem(STORAGE_KEYS.lang);
   const validLangs = ['fr', 'nl', 'de', 'en'];
+  const IS_EXTERNALLY_TRANSLATED =
+    typeof window !== 'undefined' && (window.location.hostname || '').toLowerCase().endsWith('.translate.goog');
 
   const state = {
-    uiLang: validLangs.includes(savedLang) ? savedLang : 'en',
+    uiLang: IS_EXTERNALLY_TRANSLATED ? 'en' : validLangs.includes(savedLang) ? savedLang : 'en',
     syncRemaining: SYNC_INTERVAL_SECONDS,
     isSyncing: false,
     currentDays: 0,
@@ -962,10 +964,29 @@
     }
   }
 
-  function renderBriefingSection() {
+  let lastBriefingRenderKey = '';
+
+  function renderBriefingSection(forceRender = false) {
     const t = UI_TRANSLATIONS[state.uiLang] || UI_TRANSLATIONS.en;
     const lang = state.uiLang || 'en';
     const data = state.briefingData;
+
+    const briefingBodyEl = document.getElementById('briefingBody');
+    const staticUpdatedAt = briefingBodyEl?.getAttribute('data-briefing-updated') || '';
+
+    // When Google Translate (translate.goog) has already server-translated the static English HTML,
+    // keep those translated DOM nodes intact unless briefing.json is genuinely newer or user switches UI lang.
+    if (IS_EXTERNALLY_TRANSLATED && !forceRender && lang === 'en') {
+      if (!data || !data.updatedAt || data.updatedAt === staticUpdatedAt) {
+        return;
+      }
+    }
+
+    const renderKey = `${lang}|${data?.updatedAt || 'static'}`;
+    if (!forceRender && renderKey === lastBriefingRenderKey) {
+      return;
+    }
+    lastBriefingRenderKey = renderKey;
 
     const updatedLabel = data?.updatedAt ? formatBriefingUpdatedDate(data.updatedAt, t.locale) : '';
     setText(
@@ -1086,7 +1107,10 @@
 
     const langChanged = forceStaticText || lastCounterState.uiLang !== state.uiLang;
     if (langChanged) {
-      setText('targetDateHumanLabel', formatDateHuman(start, t.locale, state.uiLang));
+      // Preserve Google Translate's server-translated static English date label on initial load
+      if (!(IS_EXTERNALLY_TRANSLATED && lastCounterState.uiLang === null && state.uiLang === 'en')) {
+        setText('targetDateHumanLabel', formatDateHuman(start, t.locale, state.uiLang));
+      }
       setText('referenceTimestampLabel', formatBrusselsIsoLabel(start, state.uiLang));
       lastCounterState.uiLang = state.uiLang;
     }
@@ -1104,7 +1128,9 @@
 
     if (langChanged || lastCounterState.wholeDays !== wholeDays) {
       setText('daysCounterValue', String(wholeDays));
-      setText('daysUnitLabel', wholeDays === 1 ? t.daySingular : t.dayPlural);
+      if (!(IS_EXTERNALLY_TRANSLATED && lastCounterState.wholeDays === null && state.uiLang === 'en' && wholeDays !== 1)) {
+        setText('daysUnitLabel', wholeDays === 1 ? t.daySingular : t.dayPlural);
+      }
 
       const b541 = document.getElementById('benchBar541');
       const b494 = document.getElementById('benchBar494');
@@ -1304,7 +1330,9 @@
     }
   }
 
-  function renderArticleColumn(containerId, articles, articleLang, filterQuery) {
+  const lastColumnRenderKeys = { fr: '', nl: '', en: '', palace: '' };
+
+  function renderArticleColumn(containerId, articles, articleLang, filterQuery, forceRender = false) {
     const container = document.getElementById(containerId);
     if (!container) return;
 
@@ -1315,6 +1343,11 @@
 
     let list = articles.slice(0, MAX_ARTICLES_PER_COLUMN);
     const q = (filterQuery || '').trim().toLowerCase();
+    const renderSig = `${state.uiLang}|${targetLang}|${q}|${list.map((a) => `${a.id}:${a.timestamp}`).join(',')}`;
+    if (!forceRender && lastColumnRenderKeys[articleLang] === renderSig) {
+      return;
+    }
+    lastColumnRenderKeys[articleLang] = renderSig;
     if (q) {
       list = list.filter((art) => {
         const tr = isTranslating ? art.translations?.[targetLang] : null;
@@ -1408,7 +1441,7 @@
         .join('');
   }
 
-  function renderMonarchyCommuniques() {
+  function renderMonarchyCommuniques(forceRender = false) {
     const container = document.getElementById('monarchyCommuniquesView');
     if (!container) return;
 
@@ -1421,6 +1454,12 @@
       ? state.palaceItems
       : OFFICIAL_PALACE_MILESTONES
     ).slice(0, MAX_PALACE_ITEMS);
+
+    const renderSig = `${state.uiLang}|${targetLang}|${list.map((p) => `${p.id}:${p.timestamp}`).join(',')}`;
+    if (!forceRender && lastColumnRenderKeys.palace === renderSig) {
+      return;
+    }
+    lastColumnRenderKeys.palace = renderSig;
 
     let bannerHtml = '';
     if (isTranslating) {
@@ -2049,7 +2088,17 @@
 
     document.documentElement.setAttribute('data-theme', 'light');
     applyMobileFeedTab(state.mobileActiveCol);
-    applyUiLanguage();
+    if (IS_EXTERNALLY_TRANSLATED) {
+      // Preserve Google Translate's server-translated static English UI on initial load
+      document.querySelectorAll('.lang-btn').forEach((btn) => {
+        const active = btn.getAttribute('data-lang-choice') === state.uiLang;
+        btn.style.backgroundColor = active ? 'var(--md-sys-color-primary)' : 'transparent';
+        btn.style.color = active ? 'var(--md-sys-color-on-primary)' : 'var(--md-sys-color-on-surface-variant)';
+        btn.setAttribute('aria-pressed', String(active));
+      });
+    } else {
+      applyUiLanguage();
+    }
     bindShareControls();
     bindGlobalTranslatePopover();
 
@@ -2084,6 +2133,7 @@
             applyMobileFeedTab(chosenLang);
           }
           applyUiLanguage();
+          renderBriefingSection(true);
         }
       });
     });
