@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2026-12-31T07:58:44.352228Z",
+  "fetchedAt": "2026-12-31T16:11:14.878613Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
     "enabled": true,
-    "translatedNew": 12,
-    "cacheHits": 81,
+    "translatedNew": 6,
+    "cacheHits": 87,
     "error": null
   },
   "status": {
@@ -162,31 +162,7 @@
       }
     },
     {
-      "id": "fr-live-7-larevuedepress",
-      "title": "La revue de presse : pouvoir d’achat en chute libre, la faute à l’Arizona ?",
-      "summary": "",
-      "category": "Coalition Arizona",
-      "timestamp": "2026-12-22T08:27:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkhwNVhQVUtoOS1vTm5HeDloaVJ6SUNTX21uVkVIU25NZmNfOW9lb2hCWjRZZkJ2R1ZZMWJuNFVMLWlfQk9HVlFxcFg2V2N0UlREUWdibFo2ZVY2Q3c1eG5yRzZiSklRbHhiS21jamNZUDNyLUlCZ2VuVEVGd1lGTmVSTWFJakhkZmdHSDhaenhLS2VaUHIzT2dLZm1IM2JFUDJSa25yc3BhcmM?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "Persoverzicht: koopkracht in vrije val – is Arizona hier debet aan?",
-          "summary": ""
-        },
-        "de": {
-          "title": "Presseschau: Kaufkraft im freien Fall – ist Arizona schuld?",
-          "summary": ""
-        },
-        "en": {
-          "title": "Press round-up: purchasing power in freefall – is Arizona to blame?",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-8-chutedugouvern",
+      "id": "fr-live-7-chutedugouvern",
       "title": "Chute du gouvernement fédéral : le MR privilégie toujours la relance de l’Arizona",
       "summary": "",
       "category": "Coalition Arizona",
@@ -205,6 +181,30 @@
         },
         "en": {
           "title": "Fall of the federal government: the MR still prioritises Arizona’s recovery",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-8-larevuedepress",
+      "title": "La revue de presse : pouvoir d’achat en chute libre, la faute à l’Arizona ?",
+      "summary": "",
+      "category": "Coalition Arizona",
+      "timestamp": "2026-12-22T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkhwNVhQVUtoOS1vTm5HeDloaVJ6SUNTX21uVkVIU25NZmNfOW9lb2hCWjRZZkJ2R1ZZMWJuNFVMLWlfQk9HVlFxcFg2V2N0UlREUWdibFo2ZVY2Q3c1eG5yRzZiSklRbHhiS21jamNZUDNyLUlCZ2VuVEVGd1lGTmVSTWFJakhkZmdHSDhaenhLS2VaUHIzT2dLZm1IM2JFUDJSa25yc3BhcmM?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Persoverzicht: koopkracht in vrije val – is Arizona hier debet aan?",
+          "summary": ""
+        },
+        "de": {
+          "title": "Presseschau: Kaufkraft im freien Fall – ist Arizona schuld?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Press round-up: purchasing power in freefall – is Arizona to blame?",
           "summary": ""
         }
       }
@@ -260,26 +260,26 @@
   ],
   "nl": [
     {
-      "id": "nl-live-1-ministersverli",
-      "title": "Ministers Verlinden, Francken en Matz willen leegstaande legerkazernes tijdelijk als gevangenis inzetten",
-      "summary": "De ontslagnemende federale regering wil enkele leegstaande legerkazernes tijdelijk ombouwen tot gevangenissen om zo de overbevolking in de Belgische gevangenissen aan te pakken. Dat schrijft Sudinfo en wordt bevestigd aan VRT NWS. Defensie heeft al 3 mogelijke locaties voorgesteld, die de Regie der Gebouwen intussen heeft onderzocht. Om welke kazernes het gaat, is nog niet duidelijk.",
-      "category": "Lopende zaken",
-      "timestamp": "2026-12-31T07:49:51Z",
-      "url": "https://vrtnws.be/p.Wkjw0QmbB",
+      "id": "nl-live-1-vsambassadeurb",
+      "title": "VS-ambassadeur Bill White bereid om toegang voor Belgen tot de VS te versoepelen",
+      "summary": "De Amerikaanse ambassadeur Bill White wil dat België kan toetreden tot het Global Entry-programma van de Verenigde Staten. In een bericht op sociale media lijkt hij dat voorstel wel te koppelen aan de lange wachttijden voor reizigers van buiten de Europese Unie. Minister van Buitenlandse Zaken Maxime Prévot (Les Engagés) verwelkomt het Amerikaanse voorstel, maar stelt voorwaarden op het vlak van veiligheid en bescherming van persoonsgegevens.",
+      "category": "Arizona-coalitie",
+      "timestamp": "2026-12-31T15:49:20Z",
+      "url": "https://vrtnws.be/p.RaJwx16Ld",
       "source": "VRT NWS",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Les ministres Verlinden, Francken et Matz souhaitent utiliser temporairement des casernes militaires inoccupées comme prisons",
-          "summary": "Le gouvernement fédéral sortant souhaite transformer temporairement certaines casernes militaires inoccupées en prisons afin de remédier à la surpopulation carcérale en Belgique. C'est ce qu'indique Sudinfo, et cette information a été confirmée à VRT NWS. Le ministère de la Défense a déjà proposé trois sites potentiels, que la Régie des Bâtiments a entre-temps examinés. On ne sait pas encore exactement de quelles casernes il s'agit."
+          "title": "L'ambassadeur américain Bill White est prêt à assouplir les conditions d'entrée des Belges aux États-Unis",
+          "summary": "L'ambassadeur américain Bill White souhaite que la Belgique puisse adhérer au programme Global Entry des États-Unis. Dans un message publié sur les réseaux sociaux, il semble toutefois lier cette proposition aux longs délais d'attente pour les voyageurs provenant de pays hors de l'Union européenne. Le ministre des Affaires étrangères, Maxime Prévot (Les Engagés), salue la proposition américaine, mais pose des conditions en matière de sécurité et de protection des données à caractère personnel."
         },
         "de": {
-          "title": "Die Minister Verlinden, Francken und Matz wollen leerstehende Kasernen vorübergehend als Gefängnisse nutzen",
-          "summary": "Die scheidende Bundesregierung will einige leerstehende Kasernen vorübergehend zu Gefängnissen umbauen, um so die Überbelegung in den belgischen Gefängnissen zu bekämpfen. Das berichtet Sudinfo, und VRT NWS hat diese Information bestätigt. Das Verteidigungsministerium hat bereits drei mögliche Standorte vorgeschlagen, die die Gebäudeverwaltung inzwischen geprüft hat. Um welche Kasernen es sich handelt, ist noch nicht klar."
+          "title": "US-Botschafter Bill White bereit, die Einreisebestimmungen für Belgier in die USA zu lockern",
+          "summary": "Der US-Botschafter Bill White möchte, dass Belgien dem „Global Entry“-Programm der Vereinigten Staaten beitreten kann. In einem Beitrag in den sozialen Medien scheint er diesen Vorschlag mit den langen Wartezeiten für Reisende aus Ländern außerhalb der Europäischen Union in Verbindung zu bringen. Außenminister Maxime Prévot (Les Engagés) begrüßt den amerikanischen Vorschlag, knüpft jedoch Bedingungen in Bezug auf Sicherheit und Datenschutz daran."
         },
         "en": {
-          "title": "Ministers Verlinden, Francken and Matz want to use disused army barracks as temporary prisons",
-          "summary": "The outgoing federal government wants to temporarily convert a number of disused army barracks into prisons in order to tackle overcrowding in Belgian prisons. This is reported by Sudinfo and has been confirmed to VRT NWS. The Ministry of Defence has already proposed three possible locations, which the Buildings Agency has since assessed. It is not yet clear which barracks are involved."
+          "title": "US Ambassador Bill White is prepared to ease entry restrictions for Belgians travelling to the US",
+          "summary": "The US Ambassador, Bill White, wants Belgium to be able to join the United States’ Global Entry programme. In a social media post, he appears to link this proposal to the long waiting times faced by travellers from outside the European Union. Foreign Minister Maxime Prévot (Les Engagés) welcomes the US proposal, but has set conditions relating to security and the protection of personal data."
         }
       }
     },
@@ -670,31 +670,7 @@
       }
     },
     {
-      "id": "en-live-8-farleftpartyma",
-      "title": "Far-left party makes significant gains in Wallonia after government collapse",
-      "summary": "",
-      "category": "Caretaker Gov",
-      "timestamp": "2026-12-20T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTdXVEpkZ3pHZ0tmNjVrSGplMkVqTGNWamhicXpZT0hNTHZQMTB3RDhIdEJhYWRtTEQtcVVUUGwzWVRoWE5XV1c3T1h3WlBvQnJTa0cxZGs3cFNmeTl5cDdHM09HVm9lR25tdDFFeWU2WDVwczNkb3dNMWFjdUNTOW05c254bjhUYk9LcE55ek1fRFI4VEFMcElVaGl6aWtWYW1ZdjFGMk9vU0w0bHJlNDlndGw?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Un parti d'extrême gauche enregistre des gains importants en Wallonie après la chute du gouvernement",
-          "summary": ""
-        },
-        "nl": {
-          "title": "Extreemlinkse partij boekt aanzienlijke winst in Wallonië na het vallen van de regering",
-          "summary": ""
-        },
-        "de": {
-          "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-9-deweveropensdo",
+      "id": "en-live-8-deweveropensdo",
       "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
@@ -718,7 +694,7 @@
       }
     },
     {
-      "id": "en-live-10-governmentcoll",
+      "id": "en-live-9-governmentcoll",
       "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
       "summary": "",
       "category": "Caretaker Gov",
@@ -737,6 +713,30 @@
         },
         "de": {
           "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-dewevertomakef",
+      "title": "De Wever to make first Parliamentary appearance since resigning as PM",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-16T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlRLRGlHSUlwV2lqRXZweDhqZWFvRUkwQXF0Y3pwWjFBZ2JRZ19tZUEtY0h5WTNVbnN1VmZkZkJ1MVRCaGw1cVJSVEZqbWJ5WmNodXNaVGFfeTFKNGF2bF9PQ0FiZklSV3VYNG8xRzFQQzAyekNNQjBhT0cyVHE0YTRSQnZseTVrMVlSR09hLUlMWWFDdjl6MGZTZERXNldCWkxHTWl0X28wQkU?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "De Wever fera sa première apparition au Parlement depuis sa démission du poste de Premier ministre",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Wever verschijnt voor het eerst in het parlement sinds zijn aftreden als premier",
+          "summary": ""
+        },
+        "de": {
+          "title": "De Wever tritt zum ersten Mal seit seinem Rücktritt als Ministerpräsident vor dem Parlament auf",
           "summary": ""
         }
       }
