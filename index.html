@@ -140,25 +140,18 @@
           </div>
         </div>
 
-        <!-- Live Polling Status Pill -->
-        <div class="sync-pill">
+        <!-- Feed Status Pill (shows latest Brussels refresh time; auto-refreshes ~every 15 min) -->
+        <div id="syncPill" class="sync-pill" title="Feeds refresh automatically ~every 15 min · Click to check now">
           <span class="status-dot-wrap dot-emerald" aria-hidden="true">
-            <span class="status-dot-ping"></span>
             <span class="status-dot-core"></span>
           </span>
           <span class="sync-label-desktop">
-            <span id="liveSyncLabel">Live sync</span>
-            <span style="opacity:.55">•</span>
-            <span id="syncCountdownText" class="sync-countdown tabular-nums notranslate" translate="no">120s</span>
+            <span id="liveSyncLabel">Updated</span>
+            <span id="syncUpdatedTime" class="sync-countdown tabular-nums notranslate" translate="no">—</span>
           </span>
-          <span id="syncCountdownMobile" class="sync-label-mobile tabular-nums notranslate" translate="no">120s</span>
+          <span id="syncUpdatedMobile" class="sync-label-mobile tabular-nums notranslate" translate="no">—</span>
 
-          <button id="manualRefreshBtn" type="button" class="refresh-btn m3-state-layer" aria-label="Refresh feeds now">
-            <svg class="sync-ring" viewBox="0 0 28 28" aria-hidden="true">
-              <circle cx="14" cy="14" r="11" fill="none" stroke="var(--md-sys-color-outline-variant)" stroke-width="2" opacity="0.45"></circle>
-              <circle id="syncProgressCircle" cx="14" cy="14" r="11" fill="none" stroke="var(--md-sys-color-primary)" stroke-width="2.2"
-                      stroke-dasharray="69.115" stroke-dashoffset="0" stroke-linecap="round"></circle>
-            </svg>
+          <button id="manualRefreshBtn" type="button" class="refresh-btn m3-state-layer" aria-label="Check for new feeds now" title="Check for new feeds now">
             <span id="refreshIcon" class="icon icon-md" aria-hidden="true">
               <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
                 <path d="M21 12a9 9 0 1 1-2.64-6.36"/>
@@ -689,6 +682,10 @@
           <div class="benchmark-track">
             <div id="benchBar541" class="benchmark-bar" style="width: 3.3%;"></div>
           </div>
+          <div class="benchmark-progress">
+            <span id="bench1ProgressPrefix">Progress toward record:</span>
+            <strong id="bench1ProgressValue" class="tabular-nums notranslate" translate="no">18 / 541 (3.3%)</strong>
+          </div>
           <p id="bench1Desc" class="benchmark-desc">Leterme II caretaker to Di Rupo I</p>
         </div>
 
@@ -700,6 +697,10 @@
           <div class="benchmark-track">
             <div id="benchBar494" class="benchmark-bar" style="width: 3.6%;"></div>
           </div>
+          <div class="benchmark-progress">
+            <span id="bench2ProgressPrefix">Progress toward record:</span>
+            <strong id="bench2ProgressValue" class="tabular-nums notranslate" translate="no">18 / 494 (3.6%)</strong>
+          </div>
           <p id="bench2Desc" class="benchmark-desc">Michel II / Wilmès I &amp; II to De Croo</p>
         </div>
 
@@ -710,6 +711,10 @@
           </div>
           <div class="benchmark-track">
             <div id="benchBar236" class="benchmark-bar" style="width: 7.6%;"></div>
+          </div>
+          <div class="benchmark-progress">
+            <span id="bench3ProgressPrefix">Progress toward record:</span>
+            <strong id="bench3ProgressValue" class="tabular-nums notranslate" translate="no">18 / 236 (7.6%)</strong>
           </div>
           <p id="bench3Desc" class="benchmark-desc">June 2024 elections to De Wever I</p>
         </div>

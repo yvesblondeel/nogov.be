@@ -996,10 +996,28 @@ input:focus-visible {
   transition: width 450ms ease;
 }
 
-.benchmark-desc {
-  font-size: 11px;
+.benchmark-progress {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 4px 8px;
+  font-size: 11.5px;
   color: var(--md-sys-color-on-surface-variant);
-  margin-top: 6px;
+  margin-top: 7px;
+}
+
+.benchmark-progress strong {
+  font-family: var(--font-mono);
+  font-size: 11.5px;
+  font-weight: 700;
+  color: var(--md-sys-color-primary);
+}
+
+.benchmark-desc {
+  font-size: 11.5px;
+  color: var(--md-sys-color-outline);
+  margin-top: 4px;
 }
 
 /* ==========================================================================

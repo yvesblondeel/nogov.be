@@ -8,7 +8,7 @@
   const CARETAKER_START_ISO = '2026-12-12T15:00:00+01:00'; // Saturday, 12 Dec 2026 15:00 CET
   const CANONICAL_SHARE_URL = 'https://nogov.be/';
   const ENABLE_GLOBAL_TRANSLATE = true; // Set to false to instantly hide the "Other languages" popover
-  const SYNC_INTERVAL_SECONDS = 120;
+  const SYNC_INTERVAL_SECONDS = 300; // Background check every 5 min (feeds refresh ~every 15 min via GitHub Actions)
   const MAX_ARTICLES_PER_COLUMN = 10;
   const MAX_PALACE_ITEMS = 8;
   const CACHE_MAX_AGE_MS = 24 * 60 * 60 * 1000;
@@ -153,7 +153,8 @@
     en: {
       locale: 'en-GB',
       headerTagline: 'Belgium Federal Governance & Caretaker Watch',
-      liveSync: 'Live sync',
+      liveSync: 'Updated',
+      syncPillTitle: 'Feeds refresh automatically ~every 15 min · Click to check now',
       themeLight: 'Light',
       themeDark: 'Dark',
       statusCaretaker: 'WITHOUT A FULL-POWERS FEDERAL GOVERNMENT • CARETAKER STATUS',
@@ -180,6 +181,7 @@
       winterTimeTag: 'Standard Time',
       benchmarksTitle: 'Previous periods without a fully functional Federal Government',
       benchmarksSubtitle: 'Live comparison against modern Belgian government formation & caretaker records',
+      benchProgressPrefix: 'Progress toward record:',
       bench1Title: '2010–2011 (World Record)',
       bench1Days: '541 days',
       bench1Desc: 'Leterme II caretaker to Di Rupo I',
@@ -263,7 +265,8 @@
     fr: {
       locale: 'fr-BE',
       headerTagline: 'Suivi de la gouvernance fédérale belge et des affaires courantes',
-      liveSync: 'Synchro direct',
+      liveSync: 'Mis à jour',
+      syncPillTitle: 'Actualisation automatique ~toutes les 15 min · Cliquer pour vérifier',
       themeLight: 'Clair',
       themeDark: 'Sombre',
       statusCaretaker: 'SANS GOUVERNEMENT FÉDÉRAL DE PLEIN EXERCICE • AFFAIRES COURANTES',
@@ -290,6 +293,7 @@
       winterTimeTag: 'Heure d’hiver',
       benchmarksTitle: 'Périodes précédentes sans gouvernement fédéral de plein exercice',
       benchmarksSubtitle: 'Comparaison en direct avec les records belges de formation gouvernementale et d’affaires courantes',
+      benchProgressPrefix: 'Progression vers le record :',
       bench1Title: '2010–2011 (Record mondial)',
       bench1Days: '541 jours',
       bench1Desc: 'Affaires courantes Leterme II jusqu’à Di Rupo I',
@@ -373,7 +377,8 @@
     nl: {
       locale: 'nl-BE',
       headerTagline: 'Opvolging van de Belgische federale regering en lopende zaken',
-      liveSync: 'Live synchro',
+      liveSync: 'Bijgewerkt',
+      syncPillTitle: 'Automatische verversing ~elke 15 min · Klik om nu te controleren',
       themeLight: 'Licht',
       themeDark: 'Donker',
       statusCaretaker: 'ZONDER VOLWAARDIGE FEDERALE REGERING • LOPENDE ZAKEN',
@@ -400,6 +405,7 @@
       winterTimeTag: 'Wintertijd',
       benchmarksTitle: 'Eerdere periodes zonder volwaardige federale regering',
       benchmarksSubtitle: 'Live vergelijking met moderne Belgische regeringsvormingen en periodes in lopende zaken',
+      benchProgressPrefix: 'Voortgang richting record:',
       bench1Title: '2010–2011 (Wereldrecord)',
       bench1Days: '541 dagen',
       bench1Desc: 'Lopende zaken Leterme II tot Di Rupo I',
@@ -483,7 +489,8 @@
     de: {
       locale: 'de-BE',
       headerTagline: 'Überwachung der belgischen Föderalregierung & laufenden Geschäfte',
-      liveSync: 'Live-Sync',
+      liveSync: 'Aktualisiert',
+      syncPillTitle: 'Automatische Aktualisierung ~alle 15 Min. · Klicken zum Prüfen',
       themeLight: 'Hell',
       themeDark: 'Dunkel',
       statusCaretaker: 'OHNE VOLL HANDLUNGSFÄHIGE FÖDERALREGIERUNG • LAUFENDE GESCHÄFTE',
@@ -510,6 +517,7 @@
       winterTimeTag: 'Normalzeit',
       benchmarksTitle: 'Frühere Phasen ohne voll handlungsfähige Föderalregierung',
       benchmarksSubtitle: 'Live-Vergleich mit früheren belgischen Regierungsbildungen und Phasen laufender Geschäfte',
+      benchProgressPrefix: 'Fortschritt zum Rekord:',
       bench1Title: '2010–2011 (Weltrekord)',
       bench1Days: '541 Tage',
       bench1Desc: 'Laufende Geschäfte Leterme II bis Di Rupo I',
@@ -849,6 +857,8 @@
 
     setText('headerTagline', t.headerTagline);
     setText('liveSyncLabel', t.liveSync);
+    const syncPillEl = document.getElementById('syncPill');
+    if (syncPillEl && t.syncPillTitle) syncPillEl.title = t.syncPillTitle;
 
     setText('shareBtnLabel', t.shareBtn);
     setText('copyShareLabel', t.copyShare);
@@ -869,6 +879,9 @@
 
     setText('benchmarksTitle', t.benchmarksTitle);
     setText('benchmarksSubtitle', t.benchmarksSubtitle);
+    setText('bench1ProgressPrefix', t.benchProgressPrefix);
+    setText('bench2ProgressPrefix', t.benchProgressPrefix);
+    setText('bench3ProgressPrefix', t.benchProgressPrefix);
     setText('bench1Title', t.bench1Title);
     setText('bench1Days', t.bench1Days);
     setText('bench1Desc', t.bench1Desc);
@@ -1138,6 +1151,15 @@
       if (b541) b541.style.width = Math.min(100, Math.max(1.5, (wholeDays / 541) * 100)) + '%';
       if (b494) b494.style.width = Math.min(100, Math.max(1.5, (wholeDays / 494) * 100)) + '%';
       if (b236) b236.style.width = Math.min(100, Math.max(1.5, (wholeDays / 236) * 100)) + '%';
+
+      const formatBenchProgress = (target) => {
+        const rawPct = (wholeDays / target) * 100;
+        const pctStr = rawPct >= 100 ? '100%+' : rawPct >= 10 ? `${Math.round(rawPct)}%` : `${rawPct.toFixed(1)}%`;
+        return `${wholeDays} / ${target} (${pctStr})`;
+      };
+      setText('bench1ProgressValue', formatBenchProgress(541));
+      setText('bench2ProgressValue', formatBenchProgress(494));
+      setText('bench3ProgressValue', formatBenchProgress(236));
       lastCounterState.wholeDays = wholeDays;
     }
 
@@ -1521,6 +1543,7 @@
     setText('nlFeedStatusText', badgeFor('VRT NWS', state.feedMode.nl));
     setText('enFeedStatusText', badgeFor('Brussels Times', state.feedMode.en));
     setText('monarchyEnPill', t.monarchyEnPill);
+    updateSyncStatusUI();
     syncColumnHeaderHeights();
   }
 
@@ -1940,19 +1963,18 @@
   }
 
   /* ------------------------------------------------------------------------
-     11. SYNC RING & SNACKBAR
+     11. HEADER FEED STATUS & SNACKBAR
      ------------------------------------------------------------------------ */
-  function updateSyncCountdownUI() {
-    const s = Math.max(0, state.syncRemaining);
-    setText('syncCountdownText', `${s}s`);
-    setText('syncCountdownMobile', `${s}s`);
-
-    const circleEl = document.getElementById('syncProgressCircle');
-    if (circleEl) {
-      const circumference = 69.115;
-      const progress = (SYNC_INTERVAL_SECONDS - s) / SYNC_INTERVAL_SECONDS;
-      circleEl.style.strokeDashoffset = String(circumference * (1 - progress));
+  function updateSyncStatusUI() {
+    if (!state.lastSyncIso) {
+      setText('syncUpdatedTime', '—');
+      setText('syncUpdatedMobile', '—');
+      return;
     }
+    const syncDate = new Date(state.lastSyncIso);
+    const timeStr = Number.isNaN(syncDate.getTime()) ? '—' : formatBrusselsTimeShort(syncDate, state.uiLang);
+    setText('syncUpdatedTime', timeStr);
+    setText('syncUpdatedMobile', timeStr);
   }
 
   let snackbarTimeout = null;
@@ -2109,7 +2131,7 @@
     updateFeedStatusBadges();
 
     updateCounterDisplay(true);
-    updateSyncCountdownUI();
+    updateSyncStatusUI();
 
     setInterval(() => {
       updateCounterDisplay();
@@ -2119,7 +2141,6 @@
         state.syncRemaining = SYNC_INTERVAL_SECONDS;
         syncAllFeeds(false);
       }
-      updateSyncCountdownUI();
     }, 1000);
 
     syncAllFeeds(false);
