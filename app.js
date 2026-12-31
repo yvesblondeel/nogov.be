@@ -161,14 +161,15 @@
       const datePart = new Intl.DateTimeFormat(locale || 'en-GB', {
         day: 'numeric',
         month: 'short',
+        year: 'numeric',
         timeZone: BRUSSELS_TZ
       }).format(date);
       return {
         desktop: `${datePart}, ${timePart}`,
-        mobile: `${pad(p.day)}/${pad(p.month)} ${timePart}`
+        mobile: `${pad(p.day)}/${pad(p.month)}/${p.year} ${timePart}`
       };
     } catch {
-      const compact = `${pad(p.day)}/${pad(p.month)} ${timePart}`;
+      const compact = `${pad(p.day)}/${pad(p.month)}/${p.year} ${timePart}`;
       return { desktop: compact, mobile: compact };
     }
   }

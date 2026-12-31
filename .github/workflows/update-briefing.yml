@@ -2,8 +2,8 @@ name: Propose Situational Briefing Update (Gemini)
 
 on:
   schedule:
-    # Twice daily: 07:00 & 17:00 UTC (08:00 & 18:00 CET / 09:00 & 19:00 CEST)
-    - cron: "0 7,17 * * *"
+    # Twice daily at off-peak minute (:23) to avoid GitHub's top-of-the-hour cron throttling
+    - cron: "23 7,17 * * *"
   workflow_dispatch:
 
 permissions:

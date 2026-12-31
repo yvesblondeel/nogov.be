@@ -2,12 +2,16 @@ name: Update Belgian News Feeds
 
 on:
   schedule:
-    # Runs every 15 minutes (free on public GitHub Pages repos)
-    - cron: "*/15 * * * *"
+    # Off-peak minutes (:07 and :37) avoid GitHub's :00/:15/:30/:45 cron throttling
+    - cron: "7,37 * * * *"
   workflow_dispatch:
 
 permissions:
   contents: write
+
+concurrency:
+  group: update-feeds
+  cancel-in-progress: false
 
 jobs:
   update-feeds:
