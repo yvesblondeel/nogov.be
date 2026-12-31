@@ -35,6 +35,39 @@
   const IS_EXTERNALLY_TRANSLATED =
     typeof window !== 'undefined' && (window.location.hostname || '').toLowerCase().endsWith('.translate.goog');
 
+  // Anti-clickjacking / anti-embedding guard (allows Google Translate full-page proxy)
+  if (typeof window !== 'undefined' && window.top !== window.self && !IS_EXTERNALLY_TRANSLATED) {
+    try {
+      const topHost = (window.top.location.hostname || '').toLowerCase();
+      if (topHost !== window.location.hostname.toLowerCase()) {
+        window.top.location.href = window.location.href;
+      }
+    } catch {
+      // Cross-origin frame detected: break out if permitted
+      try {
+        window.top.location = window.location.href;
+      } catch {
+        // Ignore sandboxed frame restrictions
+      }
+    }
+  }
+
+  function sanitizeExternalUrl(rawUrl, fallbackUrl) {
+    const safeFallback = fallbackUrl || 'https://nogov.be/';
+    if (typeof rawUrl !== 'string') return safeFallback;
+    const trimmed = rawUrl.trim();
+    if (!trimmed) return safeFallback;
+    try {
+      const parsed = new URL(trimmed);
+      if (parsed.protocol === 'https:' || parsed.protocol === 'http:') {
+        return parsed.href;
+      }
+    } catch {
+      // Reject malformed or non-http(s) URLs (e.g. javascript:, data:)
+    }
+    return safeFallback;
+  }
+
   const state = {
     uiLang: IS_EXTERNALLY_TRANSLATED ? 'en' : validLangs.includes(savedLang) ? savedLang : 'en',
     syncRemaining: SYNC_INTERVAL_SECONDS,
@@ -1445,6 +1478,13 @@
           const displaySummary = tr?.title ? tr.summary || '' : article.summary || '';
           const hasSummary = Boolean(displaySummary.trim());
           const showOrigRef = Boolean(tr?.title && tr.title !== article.title);
+          const safeFallbackUrl =
+            articleLang === 'fr'
+              ? 'https://www.rtbf.be/en-continu'
+              : articleLang === 'nl'
+                ? 'https://www.vrt.be/vrtnws/nl/rubrieken/binnenland/politiek/'
+                : 'https://www.brusselstimes.com/belgium/politics';
+          const safeArticleUrl = sanitizeExternalUrl(article.url, safeFallbackUrl);
 
           return `
             <article class="wire-item m3-card-animate">
@@ -1461,7 +1501,7 @@
               </div>
 
               <h3 class="article-title">
-                <a href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer">
+                <a href="${escapeHtml(safeArticleUrl)}" target="_blank" rel="noopener noreferrer">
                   ${escapeHtml(displayTitle)}
                 </a>
               </h3>
@@ -1472,7 +1512,7 @@
 
               <div class="article-cta-row">
                 <span class="article-time tabular-nums">${timeInfo.exact ? `<span class="article-time-exact">${escapeHtml(timeInfo.exact)}</span>` : ''}</span>
-                <a href="${escapeHtml(article.url)}" target="_blank" rel="noopener noreferrer" class="article-cta">
+                <a href="${escapeHtml(safeArticleUrl)}" target="_blank" rel="noopener noreferrer" class="article-cta">
                   <span>${ctaLabel}</span>
                   <span class="icon icon-sm" aria-hidden="true">${ICON_EXT}</span>
                 </a>
@@ -1523,7 +1563,8 @@
           const displayTitle = tr?.title || post.title;
           const displayText = tr?.text || post.text;
           const showOrigRef = Boolean(tr?.title && post.title && tr.title !== post.title);
-          const ctaText = post.url && post.url.includes('x.com') ? 'View on X' : 'Read on monarchie.be';
+          const safePalaceUrl = sanitizeExternalUrl(post.url, 'https://x.com/MonarchieBe');
+          const ctaText = safePalaceUrl.includes('x.com') ? 'View on X' : 'Read on monarchie.be';
 
           return `
             <article class="wire-item m3-card-animate">
@@ -1536,7 +1577,7 @@
               <p class="palace-text">${escapeHtml(displayText)}</p>
               <div class="palace-footer-row">
                 <span class="palace-source">${escapeHtml(post.source || '@MonarchieBe • EN')}</span>
-                <a href="${escapeHtml(post.url || 'https://x.com/MonarchieBe')}" target="_blank" rel="noopener noreferrer" class="palace-link">
+                <a href="${escapeHtml(safePalaceUrl)}" target="_blank" rel="noopener noreferrer" class="palace-link">
                   <span>${ctaText}</span>
                   <span class="icon icon-sm" aria-hidden="true">${ICON_EXT}</span>
                 </a>

@@ -422,7 +422,7 @@ def merge_proposal_into_briefing(current: dict, proposal: dict, deepl_key: str) 
                 "title": title_loc["en"],
                 "text": text_loc["en"],
                 "timestamp": (pal.get("timestamp") or datetime.now(BRUSSELS_TZ).isoformat()).strip(),
-                "url": (pal.get("url") or "https://www.monarchie.be/en").strip(),
+                "url": fetch_feeds.sanitize_url(pal.get("url") or "", "https://www.monarchie.be/en"),
                 "source": (pal.get("source") or "@MonarchieBe • Royal Palace").strip(),
                 "isOfficialMilestone": True,
                 "translations": {

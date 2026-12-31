@@ -448,6 +448,19 @@ def enrich_with_deepl_translations(results: dict) -> dict:
     return stats
 
 
+def sanitize_url(raw_url: str, fallback: str) -> str:
+    candidate = (raw_url or "").strip()
+    if not candidate:
+        return fallback
+    try:
+        parsed = urllib.parse.urlparse(candidate)
+        if parsed.scheme in ("https", "http") and parsed.netloc:
+            return candidate
+    except Exception:
+        pass
+    return fallback
+
+
 def strip_html(text: str) -> str:
     cleaned = re.sub(r"<[^>]+>", " ", text or "")
     cleaned = html.unescape(cleaned)
@@ -600,7 +613,7 @@ def parse_feed(xml_text: str, default_url: str, default_source: str, is_gnews: b
             out.append({
                 "title": title,
                 "summary": summary,
-                "url": link,
+                "url": sanitize_url(link, default_url),
                 "timestamp": parse_iso(date_raw),
                 "source": default_source,
                 "priority": 2,
@@ -624,7 +637,7 @@ def parse_feed(xml_text: str, default_url: str, default_source: str, is_gnews: b
         out.append({
             "title": title,
             "summary": summary,
-            "url": link,
+            "url": sanitize_url(link, default_url),
             "timestamp": parse_iso(date_raw),
             "source": src,
             "priority": 1 if is_gnews else 2,
