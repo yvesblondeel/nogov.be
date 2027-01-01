@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T16:45:27.167199Z",
+  "fetchedAt": "2027-01-01T17:00:45.433243Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -456,7 +456,7 @@
       "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
       "summary": "",
       "category": "Federale politiek",
-      "timestamp": "2026-12-23T08:00:00Z",
+      "timestamp": "2026-12-23T10:25:24Z",
       "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVU5admlubTFxU2steGhnX1lXaHBGMmc5SUtNc1V1RGFOWjhVdGR5SDRqb3BNS2NMT19PbW51Ujk1bjQzVjlJRjR4UTdoSWp3R2dTUVB6VkZOYjk0cUtuZF9fUENzXzhVUUNHRkRtNVd1dm9DelcxQVlGVlREQWVaUVU0dXpPOURGQ1NaYU9HYnlZUFY3RVlJenVjTkFTRjg?oc=5",
       "source": "VRT NWS",
       "isLive": true,
@@ -694,31 +694,7 @@
       }
     },
     {
-      "id": "en-live-9-flemishfarrigh",
-      "title": "Flemish far-right leader backs his party for early elections",
-      "summary": "",
-      "category": "Elections",
-      "timestamp": "2026-12-20T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVN0eUtoTkE2NWMyTVBELWs5TjBkZjdIMmdQUUJtN3dtWHYyNFRuRmV4dEZlMTZxQjJWWkVaaUp4M1FOekI2dFlsRnhsWGFIRGp4dlFwWUNlS1NMSjBNam5mclQwNXVreDdoRkdVZC1mRi1vdjk5LVZ0M18wQXFYQTlmaXp3VF9nSFVpLUplb0l3Mkx5dTU1THdvdFBoRjg?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Le chef de file de l'extrême droite flamande soutient son parti en faveur d'élections anticipées",
-          "summary": ""
-        },
-        "nl": {
-          "title": "Vlaamse extreemrechtse leider steunt zijn partij voor vervroegde verkiezingen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-10-farleftpartyma",
+      "id": "en-live-9-farleftpartyma",
       "title": "Far-left party makes significant gains in Wallonia after government collapse",
       "summary": "",
       "category": "Caretaker Gov",
@@ -737,6 +713,30 @@
         },
         "de": {
           "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-flemishfarrigh",
+      "title": "Flemish far-right leader backs his party for early elections",
+      "summary": "",
+      "category": "Elections",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVN0eUtoTkE2NWMyTVBELWs5TjBkZjdIMmdQUUJtN3dtWHYyNFRuRmV4dEZlMTZxQjJWWkVaaUp4M1FOekI2dFlsRnhsWGFIRGp4dlFwWUNlS1NMSjBNam5mclQwNXVreDdoRkdVZC1mRi1vdjk5LVZ0M18wQXFYQTlmaXp3VF9nSFVpLUplb0l3Mkx5dTU1THdvdFBoRjg?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le chef de file de l'extrême droite flamande soutient son parti en faveur d'élections anticipées",
+          "summary": ""
+        },
+        "nl": {
+          "title": "Vlaamse extreemrechtse leider steunt zijn partij voor vervroegde verkiezingen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
           "summary": ""
         }
       }
