@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T13:45:28.077113Z",
+  "fetchedAt": "2027-01-01T14:00:46.625775Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -13,7 +13,7 @@
     "nlLive": true,
     "enLive": true,
     "frSourcesOk": 4,
-    "nlSourcesOk": 5,
+    "nlSourcesOk": 4,
     "enSourcesOk": 4
   },
   "fr": [
@@ -476,25 +476,25 @@
       }
     },
     {
-      "id": "nl-live-10-belangrijkesom",
-      "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
+      "id": "nl-live-10-vervroegdeverk",
+      "title": "Vervroegde verkiezingen lijken dichterbij, maar wanneer kunnen die dan plaatsvinden?",
       "summary": "",
-      "category": "Federale politiek",
-      "timestamp": "2026-12-23T10:25:24Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVU5admlubTFxU2steGhnX1lXaHBGMmc5SUtNc1V1RGFOWjhVdGR5SDRqb3BNS2NMT19PbW51Ujk1bjQzVjlJRjR4UTdoSWp3R2dTUVB6VkZOYjk0cUtuZF9fUENzXzhVUUNHRkRtNVd1dm9DelcxQVlGVlREQWVaUVU0dXpPOURGQ1NaYU9HYnlZUFY3RVlJenVjTkFTRjg?oc=5",
+      "category": "Verkiezingen",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOT2lnaWp2UTFwNVNLSjZTZ2VKcTFWSHJ3dmsxbU1KTl9EbWNtUjdGQUtRZGFNdHdHYXJIdlBZSUNQZXVxOEhnYV8zZ3JnS2NjSzVLbERSd0ZJM3R1MGtvVjVnTnE0b2RrTHlDa3cwS1ZjMVNpT2YtODJfajdaSXpjRHk4c3FaZWxrcm1vbVVRZlJma1RqSXpjaktmZlo0VzZDaENiUVV3?oc=5",
       "source": "VRT NWS",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Une somme importante pour les travaux du tunnel : le gouvernement fédéral approuve une enveloppe de 286 millions pour Bruxelles",
+          "title": "Des élections anticipées semblent se profiler, mais quand pourraient-elles avoir lieu ?",
           "summary": ""
         },
         "de": {
-          "title": "Bedeutende Summe für Tunnelbauarbeiten: Bundesregierung bewilligt 286 Millionen für Brüssel",
+          "title": "Vorzeitige Wahlen scheinen näher zu rücken, aber wann könnten sie stattfinden?",
           "summary": ""
         },
         "en": {
-          "title": "Major funding for tunnel works: federal government approves 286 million for Brussels",
+          "title": "Early elections seem to be drawing nearer, but when might they take place?",
           "summary": ""
         }
       }
@@ -670,31 +670,7 @@
       }
     },
     {
-      "id": "en-live-8-francophonepar",
-      "title": "Francophone parties reject De Wever's path to Belgian elections",
-      "summary": "",
-      "category": "Elections",
-      "timestamp": "2026-12-23T12:29:25Z",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGVmSHhoTWlSZGVYLUgtNTdYZXJxVVVtLWR2SzNxVGFmVU54REtBR3FuWHdtQzlyZ3JYS1J5MFpZTUI5c09UdURES0U5djJ0Zm5iNmcxeEI4b1Rvb1o3Y1U0VEY0am80Z1k1UXB4MkZNRC1CckplOUo0UVRYU2JJMFFwOS1rTENOS05CYnpWdmJKcUphMGFIcWR6S2xjU2ZJanc?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Les partis francophones rejettent la stratégie de De Wever en vue des élections belges",
-          "summary": ""
-        },
-        "nl": {
-          "title": "Franstalige partijen verwerpen De Wevers aanpak in de aanloop naar de Belgische verkiezingen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Französischsprachige Parteien lehnen De Wevers Kurs im Vorfeld der belgischen Wahlen ab",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-9-buyingnewf35sd",
+      "id": "en-live-8-buyingnewf35sd",
       "title": "Buying new F-35s deemed inappropriate for caretaker government",
       "summary": "",
       "category": "Caretaker Gov",
@@ -718,7 +694,7 @@
       }
     },
     {
-      "id": "en-live-10-farleftpartyma",
+      "id": "en-live-9-farleftpartyma",
       "title": "Far-left party makes significant gains in Wallonia after government collapse",
       "summary": "",
       "category": "Caretaker Gov",
@@ -737,6 +713,30 @@
         },
         "de": {
           "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-deweveropensdo",
+      "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
+      "summary": "",
+      "category": "Elections",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjNMRjNZUnhpWFJXLXNtWWd0NG5HcEVKYzVHQzNRMXp1S1dseVgwemtHNkoyTUdiTm9WSnE5V0JRMUhuVzBTUlVfREpKVmZxenh3dmJsNG1iTGJ1clBFa1p4MVdBZW1DX0NCMS0zYVdKcTRLdWlzdlo1UHItYnZLRFY4WGcyUm1WWWYyakJvUk10dng4OWNFeVFpdkt5bFdEYTVScXU0NjJINlZnekE?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "De Wever laisse entrevoir la possibilité d'élections : « En fin de compte, c'est au peuple qu'il reviendra de se prononcer »",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Wever zet de deur open voor verkiezingen: 'Uiteindelijk is het aan het volk om zich uit te spreken'",
+          "summary": ""
+        },
+        "de": {
+          "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
           "summary": ""
         }
       }
