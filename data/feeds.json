@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T15:15:41.721918Z",
+  "fetchedAt": "2027-01-01T15:30:39.406031Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -166,7 +166,7 @@
       "title": "Chute du gouvernement fédéral : le MR privilégie toujours la relance de l’Arizona",
       "summary": "",
       "category": "Coalition Arizona",
-      "timestamp": "2026-12-22T08:00:00Z",
+      "timestamp": "2026-12-23T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzIwUXZybTJhSDZsNzVfZ04zaU1xUkQtRXlKeUJUb3hmWDFESDZqMlUwZmdHd0cyRm83Wk8xZGdVeGxydE9RekpQN1FnZG95TFIwT0dFY3Y1OW05eDJnWjZJN1dpbEZqeUFUeWxkaVk1RTdkWFJtMFlsa2VMYU5haG5IdkFwbnI5OVJnd1JBczVpVnZDLWF3UDNQdXJybUJjXzYzcVJkb253eXA4SDBabw?oc=5",
       "source": "RTBF Actu",
       "isLive": true,
@@ -526,31 +526,7 @@
       }
     },
     {
-      "id": "en-live-2-ministerfranck",
-      "title": "Minister Francken visits military personnel in the Brussels Metro",
-      "summary": "",
-      "category": "Federal Politics",
-      "timestamp": "2026-12-31T21:37:39Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVkloeFJMbVg3MXhnZ3U2V29MMEtoRkFpOXYwcDlEbDkyTUU0clI2V2FYS2l6ODkyMmQyUzlrelFnVk9kS001VlZxaHQybHk1dV9BeDNFXzhYZzNmVnpyMUFONHJPU3RBTzlScW5hOFVaTWN5RkFpUDBsT1FMYndjVkg5Rm1jemViVmRPT2lPdHlmT1V4VXU5NURtQ2N4TTZfZ1BrVUE5aTRETlBkU21YaQ?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Le ministre Francken rend visite aux militaires dans le métro de Bruxelles",
-          "summary": ""
-        },
-        "nl": {
-          "title": "Minister Francken bezoekt militairen in de Brusselse metro",
-          "summary": ""
-        },
-        "de": {
-          "title": "Minister Francken besucht Militärangehörige in der Brüsseler U-Bahn",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-3-vooruitrejects",
+      "id": "en-live-2-vooruitrejects",
       "title": "Vooruit rejects De Wever's latest budget proposal aimed at reviving coalition",
       "summary": "",
       "category": "Budget & Spending",
@@ -574,7 +550,7 @@
       }
     },
     {
-      "id": "en-live-4-belgiankingcal",
+      "id": "en-live-3-belgiankingcal",
       "title": "Belgian King calls government fall ‘collective failure’ in Christmas speech",
       "summary": "",
       "category": "Caretaker Gov",
@@ -598,7 +574,7 @@
       }
     },
     {
-      "id": "en-live-5-federalgovernm",
+      "id": "en-live-4-federalgovernm",
       "title": "Federal government approves security funding for European summits in Brussels",
       "summary": "",
       "category": "Budget & Spending",
@@ -622,7 +598,7 @@
       }
     },
     {
-      "id": "en-live-6-federalgovernm",
+      "id": "en-live-5-federalgovernm",
       "title": "Federal government releases €286 million for Brussels public works",
       "summary": "",
       "category": "Budget & Spending",
@@ -646,7 +622,7 @@
       }
     },
     {
-      "id": "en-live-7-belgiangovernm",
+      "id": "en-live-6-belgiangovernm",
       "title": "Belgian government wants to give intelligence services powers to disrupt threats",
       "summary": "",
       "category": "Federal Politics",
@@ -670,7 +646,7 @@
       }
     },
     {
-      "id": "en-live-8-francophonepar",
+      "id": "en-live-7-francophonepar",
       "title": "Francophone parties reject De Wever's path to Belgian elections",
       "summary": "",
       "category": "Elections",
@@ -694,7 +670,7 @@
       }
     },
     {
-      "id": "en-live-9-buyingnewf35sd",
+      "id": "en-live-8-buyingnewf35sd",
       "title": "Buying new F-35s deemed inappropriate for caretaker government",
       "summary": "",
       "category": "Caretaker Gov",
@@ -718,7 +694,7 @@
       }
     },
     {
-      "id": "en-live-10-farleftpartyma",
+      "id": "en-live-9-farleftpartyma",
       "title": "Far-left party makes significant gains in Wallonia after government collapse",
       "summary": "",
       "category": "Caretaker Gov",
@@ -737,6 +713,30 @@
         },
         "de": {
           "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-flemishfarrigh",
+      "title": "Flemish far-right leader backs his party for early elections",
+      "summary": "",
+      "category": "Elections",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVN0eUtoTkE2NWMyTVBELWs5TjBkZjdIMmdQUUJtN3dtWHYyNFRuRmV4dEZlMTZxQjJWWkVaaUp4M1FOekI2dFlsRnhsWGFIRGp4dlFwWUNlS1NMSjBNam5mclQwNXVreDdoRkdVZC1mRi1vdjk5LVZ0M18wQXFYQTlmaXp3VF9nSFVpLUplb0l3Mkx5dTU1THdvdFBoRjg?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le chef de file de l'extrême droite flamande soutient son parti en faveur d'élections anticipées",
+          "summary": ""
+        },
+        "nl": {
+          "title": "Vlaamse extreemrechtse leider steunt zijn partij voor vervroegde verkiezingen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
           "summary": ""
         }
       }
