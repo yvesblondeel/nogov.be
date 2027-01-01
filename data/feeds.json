@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2027-01-01T02:00:47.159836Z",
+  "fetchedAt": "2027-01-01T02:15:33.787004Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
     "enabled": true,
-    "translatedNew": 0,
-    "cacheHits": 93,
+    "translatedNew": 3,
+    "cacheHits": 90,
     "error": null
   },
   "status": {
@@ -502,7 +502,31 @@
   ],
   "en": [
     {
-      "id": "en-live-1-ministerfranck",
+      "id": "en-live-1-connerrousseau",
+      "title": "Conner Rousseau fires back as blame game intensifies over government collapse",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2027-01-01T02:02:40Z",
+      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWpKU0xYWEpmWWRFWGh2THJsYTFiMFc0VDVGY3lhbjg2WkEtbHVxWlFSa2w2NTNVeXAxTmdxRDJ0Y3lDdGZiNXZVNHQtN1F0ZEVWVC1GeURjUWR5T0kzSmtzUXdtWnJvR3dIVC15VHNtM2Z6WEVvUTQ0b0ZHM3VUV0p1T1pOam9vdDdITk4ydDQtU3JpVUxELUoyNjF4d3o0dXlBY3dsRkoyMXl1cnVneHVCbXkyQU1h?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Conner Rousseau riposte alors que les accusations mutuelles s'intensifient suite à la chute du gouvernement",
+          "summary": ""
+        },
+        "nl": {
+          "title": "Conner Rousseau slaat terug nu de beschuldigingen over de val van de regering steeds heviger worden",
+          "summary": ""
+        },
+        "de": {
+          "title": "Conner Rousseau schlägt zurück, während sich die Schuldzuweisungen wegen des Regierungszusammenbruchs verschärfen",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-2-ministerfranck",
       "title": "Minister Francken visits military personnel in the Brussels Metro",
       "summary": "",
       "category": "Federal Politics",
@@ -526,7 +550,7 @@
       }
     },
     {
-      "id": "en-live-2-vooruitrejects",
+      "id": "en-live-3-vooruitrejects",
       "title": "Vooruit rejects De Wever's latest budget proposal aimed at reviving coalition",
       "summary": "",
       "category": "Budget & Spending",
@@ -550,7 +574,7 @@
       }
     },
     {
-      "id": "en-live-3-belgiankingcal",
+      "id": "en-live-4-belgiankingcal",
       "title": "Belgian King calls government fall ‘collective failure’ in Christmas speech",
       "summary": "",
       "category": "Caretaker Gov",
@@ -574,7 +598,7 @@
       }
     },
     {
-      "id": "en-live-4-federalgovernm",
+      "id": "en-live-5-federalgovernm",
       "title": "Federal government approves security funding for European summits in Brussels",
       "summary": "",
       "category": "Budget & Spending",
@@ -598,7 +622,7 @@
       }
     },
     {
-      "id": "en-live-5-federalgovernm",
+      "id": "en-live-6-federalgovernm",
       "title": "Federal government releases €286 million for Brussels public works",
       "summary": "",
       "category": "Budget & Spending",
@@ -622,7 +646,7 @@
       }
     },
     {
-      "id": "en-live-6-belgiangovernm",
+      "id": "en-live-7-belgiangovernm",
       "title": "Belgian government wants to give intelligence services powers to disrupt threats",
       "summary": "",
       "category": "Federal Politics",
@@ -641,30 +665,6 @@
         },
         "de": {
           "title": "Die belgische Regierung will den Geheimdiensten Befugnisse zur Abwehr von Bedrohungen einräumen",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-7-francophonepar",
-      "title": "Francophone parties reject De Wever's path to Belgian elections",
-      "summary": "",
-      "category": "Elections",
-      "timestamp": "2026-12-23T12:29:25Z",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGVmSHhoTWlSZGVYLUgtNTdYZXJxVVVtLWR2SzNxVGFmVU54REtBR3FuWHdtQzlyZ3JYS1J5MFpZTUI5c09UdURES0U5djJ0Zm5iNmcxeEI4b1Rvb1o3Y1U0VEY0am80Z1k1UXB4MkZNRC1CckplOUo0UVRYU2JJMFFwOS1rTENOS05CYnpWdmJKcUphMGFIcWR6S2xjU2ZJanc?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Les partis francophones rejettent la stratégie de De Wever en vue des élections belges",
-          "summary": ""
-        },
-        "nl": {
-          "title": "Franstalige partijen verwerpen De Wevers aanpak in de aanloop naar de Belgische verkiezingen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Französischsprachige Parteien lehnen De Wevers Kurs im Vorfeld der belgischen Wahlen ab",
           "summary": ""
         }
       }
