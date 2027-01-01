@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T03:45:29.562485Z",
+  "fetchedAt": "2027-01-01T04:00:46.361728Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -13,7 +13,7 @@
     "nlLive": true,
     "enLive": true,
     "frSourcesOk": 4,
-    "nlSourcesOk": 4,
+    "nlSourcesOk": 5,
     "enSourcesOk": 4
   },
   "fr": [
@@ -476,25 +476,25 @@
       }
     },
     {
-      "id": "nl-live-10-veelvragenvoor",
-      "title": "VIDEO Veel vragen voor premier De Wever in de Kamer: \"Het mag nu toch stilaan beginnen komen, is er een plan?\"",
+      "id": "nl-live-10-150talmensenbe",
+      "title": "150-tal mensen betoogt tegen Arizona-regering aan Zuidstation in Brussel, enkele arrestaties",
       "summary": "",
-      "category": "Federale politiek",
-      "timestamp": "2026-12-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEFDTTdJVTlWZ0xla2ZQZ2dRek9uazFrYURabEpZejRkdk5xUFd4ZkcxbFRCaU9Rd2Q5Y3F0OWk5SlBZTDQ5aHRrY3FLcTREVnRabThEdEhYRWJvY2cwQXE0bkJVSGluVWd4T3hHbVZ3aDR6dVAwbldYMzk5d25sYmFUTmh5dWhr?oc=5",
+      "category": "Arizona-coalitie",
+      "timestamp": "2026-12-19T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnd2RXNnZpZW9acTFZUEZnYk5hTTQzN3o0Y0xvbXlrTW95aHpoeG82X1ZyMXRpY1JBQ2ZnMmY4eHNaZ1o1dlhzM2o3STh5aVlIeUFZSHVZZUx5TTg4M3RfeG5td09nc1JERWpkTDNHZE5XNTRHeEJ6dQ?oc=5",
       "source": "VRT NWS",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "VIDÉO : De nombreuses questions adressées au Premier ministre De Wever à la Chambre : « Ça devrait quand même commencer à se mettre en place maintenant, y a-t-il un plan ? »",
+          "title": "Environ 150 personnes manifestent contre le gouvernement de l'Arizona à la gare du Midi à Bruxelles ; quelques arrestations ont eu lieu",
           "summary": ""
         },
         "de": {
-          "title": "VIDEO Viele Fragen an Ministerpräsident De Wever im Parlament: „Es sollte doch langsam losgehen – gibt es einen Plan?“",
+          "title": "Rund 150 Menschen demonstrieren am Südbahnhof in Brüssel gegen die Regierung von Arizona; es kam zu einigen Festnahmen",
           "summary": ""
         },
         "en": {
-          "title": "VIDEO: Lots of questions for Prime Minister De Wever in the Chamber: “Surely things can start to get back to normal now – is there a plan?”",
+          "title": "Around 150 people protest against the Arizona government at Brussels South Station; several arrests",
           "summary": ""
         }
       }
