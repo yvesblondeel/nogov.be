@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2027-01-01T10:00:49.677034Z",
+  "fetchedAt": "2027-01-01T10:15:30.464873Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
     "enabled": true,
-    "translatedNew": 9,
-    "cacheHits": 90,
+    "translatedNew": 0,
+    "cacheHits": 99,
     "error": null
   },
   "status": {
@@ -260,7 +260,31 @@
   ],
   "nl": [
     {
-      "id": "nl-live-1-arizonacoaliti",
+      "id": "nl-live-1-pensioenhervor",
+      "title": "Pensioenhervorming gaat nu echt van start: wat verandert er nu concreet voor jou?",
+      "summary": "De grootschalige pensioenhervorming van de federale regering, die het voorbije jaar is goedgekeurd, gaat nu echt van start. Wat er nu precies verandert voor jou? Wij maakten nog eens een overzicht van alle grote ingrepen.",
+      "category": "Federale politiek",
+      "timestamp": "2027-01-01T10:10:00Z",
+      "url": "https://vrtnws.be/p.lOqMQQR0o",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "La réforme des retraites entre enfin dans sa phase active : quels changements concrets cela implique-t-il pour vous ?",
+          "summary": "La réforme des retraites à grande échelle du gouvernement fédéral, adoptée l'année dernière, entre désormais véritablement en vigueur. Quels changements cela implique-t-il concrètement pour vous ? Nous avons dressé un récapitulatif de toutes les principales mesures."
+        },
+        "de": {
+          "title": "Die Rentenreform geht nun wirklich an den Start: Was ändert sich konkret für Sie?",
+          "summary": "Die im vergangenen Jahr verabschiedete umfassende Rentenreform der Bundesregierung tritt nun endgültig in Kraft. Was ändert sich nun konkret für Sie? Wir haben noch einmal eine Übersicht über alle wesentlichen Neuerungen zusammengestellt."
+        },
+        "en": {
+          "title": "Pension reform is now really getting underway: what exactly will change for you?",
+          "summary": "The federal government’s large-scale pension reform, which was approved last year, is now really getting under way. What exactly will change for you? We’ve put together another overview of all the major changes."
+        }
+      }
+    },
+    {
+      "id": "nl-live-2-arizonacoaliti",
       "title": "\"Arizona-coalitie is nu echt wel dood en begraven\": Verkiezingen dan maar? Of zijn er nog opties?",
       "summary": "Enkele pogingen onder de waterlijn ten spijt, lijken de feestdagen vooralsnog geen doorbraak te hebben opgeleverd in de politieke impasse. Daarmee is Bart De Wevers eigen deadline - 1 januari - verstreken. Verkiezingen dan maar? Of schudt de ontslagnemende premier toch nog iets uit zijn mouw?",
       "category": "Lopende zaken",
@@ -284,55 +308,7 @@
       }
     },
     {
-      "id": "nl-live-2-nudeweversdead",
-      "title": "Nu De Wevers deadline van 1 januari verstreken is: zijn we nu definitief op weg naar verkiezingen?",
-      "summary": "",
-      "category": "Verkiezingen",
-      "timestamp": "2027-01-01T09:38:18Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ244WEpqU004a2pfZGU2aWNRSW1iRlRKTkFrS25SblZ1TWNiaHROODVhSzl3VlZ4YzBhUEx6UnN3aFAzQWEzWEh4eEdMY0JRU0J4anFrRTd0MTZXcDBDVUd3b1JheFJkdVJBc0FqZzJfNnh5bkFiZUJ2bTJDejNxUDVGYlktaVpQSUxoVVpHTm5nSllFM1MyM0lvM25XakYyWkl5MXBtaw?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Maintenant que la date butoir du 1er janvier fixée par De Wever est passée, sommes-nous définitivement en route vers des élections ?",
-          "summary": ""
-        },
-        "de": {
-          "title": "Da die von De Wever gesetzte Frist vom 1. Januar abgelaufen ist: Stehen wir nun endgültig vor Neuwahlen?",
-          "summary": ""
-        },
-        "en": {
-          "title": "Now that De Wever’s 1 January deadline has passed: are we now definitely heading for an election?",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-3-pensioenhervor",
-      "title": "Pensioenhervorming gaat nu echt van start: wat verandert er nu concreet voor jou?",
-      "summary": "De grootschalige pensioenhervorming van de federale regering, die het voorbije jaar is goedgekeurd, gaat nu echt van start. Wat er nu precies verandert voor jou? Wij maakten nog eens een overzicht van alle grote ingrepen.",
-      "category": "Federale politiek",
-      "timestamp": "2027-01-01T00:00:00Z",
-      "url": "https://vrtnws.be/p.lOqMQQR0o",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "La réforme des retraites entre enfin dans sa phase active : quels changements concrets cela implique-t-il pour vous ?",
-          "summary": "La réforme des retraites à grande échelle du gouvernement fédéral, adoptée l'année dernière, entre désormais véritablement en vigueur. Quels changements cela implique-t-il concrètement pour vous ? Nous avons dressé un récapitulatif de toutes les principales mesures."
-        },
-        "de": {
-          "title": "Die Rentenreform geht nun wirklich an den Start: Was ändert sich konkret für Sie?",
-          "summary": "Die im vergangenen Jahr verabschiedete umfassende Rentenreform der Bundesregierung tritt nun endgültig in Kraft. Was ändert sich nun konkret für Sie? Wir haben noch einmal eine Übersicht über alle wesentlichen Neuerungen zusammengestellt."
-        },
-        "en": {
-          "title": "Pension reform is now really getting underway: what exactly will change for you?",
-          "summary": "The federal government’s large-scale pension reform, which was approved last year, is now really getting under way. What exactly will change for you? We’ve put together another overview of all the major changes."
-        }
-      }
-    },
-    {
-      "id": "nl-live-4-vsambassadeurb",
+      "id": "nl-live-3-vsambassadeurb",
       "title": "VS-ambassadeur Bill White bereid om toegang voor Belgen tot de VS te versoepelen",
       "summary": "De Amerikaanse ambassadeur Bill White wil dat België kan toetreden tot het Global Entry-programma van de Verenigde Staten. In een bericht op sociale media lijkt hij dat voorstel wel te koppelen aan de lange wachttijden voor reizigers van buiten de Europese Unie. Minister van Buitenlandse Zaken Maxime Prévot (Les Engagés) verwelkomt het Amerikaanse voorstel, maar stelt voorwaarden op het vlak van veiligheid en bescherming van persoonsgegevens.",
       "category": "Arizona-coalitie",
@@ -356,7 +332,7 @@
       }
     },
     {
-      "id": "nl-live-5-doorstartvanar",
+      "id": "nl-live-4-doorstartvanar",
       "title": "Doorstart van Arizona of vervroegde verkiezingen? \"We gaan naar verkiezingen, de vraag is alleen wanneer\"",
       "summary": "",
       "category": "Verkiezingen",
@@ -380,7 +356,7 @@
       }
     },
     {
-      "id": "nl-live-6-vooruitzegtnee",
+      "id": "nl-live-5-vooruitzegtnee",
       "title": "VIDEO Vooruit zegt nee tegen voorstel De Wever: \"Het spel van zwartepieten komt weer op gang\"",
       "summary": "",
       "category": "Arizona-coalitie",
@@ -404,7 +380,7 @@
       }
     },
     {
-      "id": "nl-live-7-vooruitwijstni",
+      "id": "nl-live-6-vooruitwijstni",
       "title": "Vooruit wijst nieuw begrotingsvoorstel De Wever af: \"Licht in Wetstraat 16 is stilaan aan het doven\"",
       "summary": "",
       "category": "Begroting 2027",
@@ -428,7 +404,7 @@
       }
     },
     {
-      "id": "nl-live-8-kersttoespraak",
+      "id": "nl-live-7-kersttoespraak",
       "title": "Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -452,7 +428,7 @@
       }
     },
     {
-      "id": "nl-live-9-koningfiliphar",
+      "id": "nl-live-8-koningfiliphar",
       "title": "VIDEO Koning Filip hard voor politieke stilstand in kersttoespraak",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -476,7 +452,7 @@
       }
     },
     {
-      "id": "nl-live-10-bekijkhierdeja",
+      "id": "nl-live-9-bekijkhierdeja",
       "title": "VIDEO Bekijk hier de jaarlijkse kersttoespraak van koning Filip",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -495,6 +471,30 @@
         },
         "en": {
           "title": "VIDEO Watch King Philippe’s annual Christmas address here",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-10-belangrijkesom",
+      "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
+      "summary": "",
+      "category": "Federale politiek",
+      "timestamp": "2026-12-23T10:25:24Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVU5admlubTFxU2steGhnX1lXaHBGMmc5SUtNc1V1RGFOWjhVdGR5SDRqb3BNS2NMT19PbW51Ujk1bjQzVjlJRjR4UTdoSWp3R2dTUVB6VkZOYjk0cUtuZF9fUENzXzhVUUNHRkRtNVd1dm9DelcxQVlGVlREQWVaUVU0dXpPOURGQ1NaYU9HYnlZUFY3RVlJenVjTkFTRjg?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Une somme importante pour les travaux du tunnel : le gouvernement fédéral approuve une enveloppe de 286 millions pour Bruxelles",
+          "summary": ""
+        },
+        "de": {
+          "title": "Bedeutende Summe für Tunnelbauarbeiten: Bundesregierung bewilligt 286 Millionen für Brüssel",
+          "summary": ""
+        },
+        "en": {
+          "title": "Major funding for tunnel works: federal government approves 286 million for Brussels",
           "summary": ""
         }
       }
