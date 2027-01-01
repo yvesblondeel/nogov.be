@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T15:45:29.319344Z",
+  "fetchedAt": "2027-01-01T16:00:45.778532Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -166,7 +166,7 @@
       "title": "Chute du gouvernement fédéral : le MR privilégie toujours la relance de l’Arizona",
       "summary": "",
       "category": "Coalition Arizona",
-      "timestamp": "2026-12-22T08:00:00Z",
+      "timestamp": "2026-12-23T08:00:00Z",
       "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzIwUXZybTJhSDZsNzVfZ04zaU1xUkQtRXlKeUJUb3hmWDFESDZqMlUwZmdHd0cyRm83Wk8xZGdVeGxydE9RekpQN1FnZG95TFIwT0dFY3Y1OW05eDJnWjZJN1dpbEZqeUFUeWxkaVk1RTdkWFJtMFlsa2VMYU5haG5IdkFwbnI5OVJnd1JBczVpVnZDLWF3UDNQdXJybUJjXzYzcVJkb253eXA4SDBabw?oc=5",
       "source": "RTBF Actu",
       "isLive": true,
@@ -599,30 +599,6 @@
     },
     {
       "id": "en-live-5-federalgovernm",
-      "title": "Federal government approves security funding for European summits in Brussels",
-      "summary": "",
-      "category": "Budget & Spending",
-      "timestamp": "2026-12-24T02:19:58Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFo4dWVnNHhsZk44Wm13NC04QUJqVWJkOHhJcmw1Tm51WDFuazFmNnpLM0JReXN2dEhHdWpHbUE2ZkY5dHY3SkRVc0gzQWw0WUtOeDBtSkdfdHJMT08yQ1JEdVpobGRvRDF4UEdlU2hjRXVqRVZpQ1lnSExoOGxCSW1vcU1paTlDQktVcmVtYWlTVWE4dEhicGRWNEdoMW9nend6cElJM0RvSGQwQ0p2MEJMQkw4Zw?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Le gouvernement fédéral approuve le financement des mesures de sécurité pour les sommets européens à Bruxelles",
-          "summary": ""
-        },
-        "nl": {
-          "title": "De federale regering keurt veiligheidsfinanciering goed voor Europese topontmoetingen in Brussel",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Bundesregierung genehmigt Sicherheitsmittel für die EU-Gipfeltreffen in Brüssel",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-6-federalgovernm",
       "title": "Federal government releases €286 million for Brussels public works",
       "summary": "",
       "category": "Budget & Spending",
@@ -646,7 +622,7 @@
       }
     },
     {
-      "id": "en-live-7-belgiangovernm",
+      "id": "en-live-6-belgiangovernm",
       "title": "Belgian government wants to give intelligence services powers to disrupt threats",
       "summary": "",
       "category": "Federal Politics",
@@ -670,7 +646,7 @@
       }
     },
     {
-      "id": "en-live-8-francophonepar",
+      "id": "en-live-7-francophonepar",
       "title": "Francophone parties reject De Wever's path to Belgian elections",
       "summary": "",
       "category": "Elections",
@@ -689,6 +665,30 @@
         },
         "de": {
           "title": "Französischsprachige Parteien lehnen De Wevers Kurs im Vorfeld der belgischen Wahlen ab",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-8-federalgovernm",
+      "title": "Federal government approves security funding for European summits in Brussels",
+      "summary": "",
+      "category": "Budget & Spending",
+      "timestamp": "2026-12-23T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPOHBPUmQxSjBjN3VwYWZmejdTb3QyMzZKSDN0R3diSG9NVW1sTE1UeU9YM083V1FabDhNZEtnQkQwRm1iVHBkdEF2a2JpWWN4V2NwbU9LRVlZX2ZGOTIycC1FeHRkMDZKTmFnc0h5S3cyRGlmZWEtdGhlb0FQWWJDZTJDeFlfS0ZieEpCUC1EU0VjSk84ZHdLS3oycGhXTEZZNERpNy1IbENKTHBWUzlUZkVYQ0JBLUEyMENDUUJpeEsxUQ?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le gouvernement fédéral approuve le financement des mesures de sécurité pour les sommets européens à Bruxelles",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De federale regering keurt veiligheidsfinanciering goed voor Europese topontmoetingen in Brussel",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Bundesregierung genehmigt Sicherheitsmittel für die EU-Gipfeltreffen in Brüssel",
           "summary": ""
         }
       }
