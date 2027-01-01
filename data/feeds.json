@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T13:15:27.668973Z",
+  "fetchedAt": "2027-01-01T13:30:40.692657Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -670,31 +670,7 @@
       }
     },
     {
-      "id": "en-live-8-francophonepar",
-      "title": "Francophone parties reject De Wever's path to Belgian elections",
-      "summary": "",
-      "category": "Elections",
-      "timestamp": "2026-12-23T12:29:25Z",
-      "url": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPUGVmSHhoTWlSZGVYLUgtNTdYZXJxVVVtLWR2SzNxVGFmVU54REtBR3FuWHdtQzlyZ3JYS1J5MFpZTUI5c09UdURES0U5djJ0Zm5iNmcxeEI4b1Rvb1o3Y1U0VEY0am80Z1k1UXB4MkZNRC1CckplOUo0UVRYU2JJMFFwOS1rTENOS05CYnpWdmJKcUphMGFIcWR6S2xjU2ZJanc?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Les partis francophones rejettent la stratégie de De Wever en vue des élections belges",
-          "summary": ""
-        },
-        "nl": {
-          "title": "Franstalige partijen verwerpen De Wevers aanpak in de aanloop naar de Belgische verkiezingen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Französischsprachige Parteien lehnen De Wevers Kurs im Vorfeld der belgischen Wahlen ab",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-9-buyingnewf35sd",
+      "id": "en-live-8-buyingnewf35sd",
       "title": "Buying new F-35s deemed inappropriate for caretaker government",
       "summary": "",
       "category": "Caretaker Gov",
@@ -718,25 +694,49 @@
       }
     },
     {
-      "id": "en-live-10-flemishfarrigh",
-      "title": "Flemish far-right leader backs his party for early elections",
+      "id": "en-live-9-farleftpartyma",
+      "title": "Far-left party makes significant gains in Wallonia after government collapse",
       "summary": "",
-      "category": "Elections",
+      "category": "Caretaker Gov",
       "timestamp": "2026-12-20T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVN0eUtoTkE2NWMyTVBELWs5TjBkZjdIMmdQUUJtN3dtWHYyNFRuRmV4dEZlMTZxQjJWWkVaaUp4M1FOekI2dFlsRnhsWGFIRGp4dlFwWUNlS1NMSjBNam5mclQwNXVreDdoRkdVZC1mRi1vdjk5LVZ0M18wQXFYQTlmaXp3VF9nSFVpLUplb0l3Mkx5dTU1THdvdFBoRjg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTdXVEpkZ3pHZ0tmNjVrSGplMkVqTGNWamhicXpZT0hNTHZQMTB3RDhIdEJhYWRtTEQtcVVUUGwzWVRoWE5XV1c3T1h3WlBvQnJTa0cxZGs3cFNmeTl5cDdHM09HVm9lR25tdDFFeWU2WDVwczNkb3dNMWFjdUNTOW05c254bjhUYk9LcE55ek1fRFI4VEFMcElVaGl6aWtWYW1ZdjFGMk9vU0w0bHJlNDlndGw?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Le chef de file de l'extrême droite flamande soutient son parti en faveur d'élections anticipées",
+          "title": "Un parti d'extrême gauche enregistre des gains importants en Wallonie après la chute du gouvernement",
           "summary": ""
         },
         "nl": {
-          "title": "Vlaamse extreemrechtse leider steunt zijn partij voor vervroegde verkiezingen",
+          "title": "Extreemlinkse partij boekt aanzienlijke winst in Wallonië na het vallen van de regering",
           "summary": ""
         },
         "de": {
-          "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
+          "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-deweveropensdo",
+      "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
+      "summary": "",
+      "category": "Elections",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjNMRjNZUnhpWFJXLXNtWWd0NG5HcEVKYzVHQzNRMXp1S1dseVgwemtHNkoyTUdiTm9WSnE5V0JRMUhuVzBTUlVfREpKVmZxenh3dmJsNG1iTGJ1clBFa1p4MVdBZW1DX0NCMS0zYVdKcTRLdWlzdlo1UHItYnZLRFY4WGcyUm1WWWYyakJvUk10dng4OWNFeVFpdkt5bFdEYTVScXU0NjJINlZnekE?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "De Wever laisse entrevoir la possibilité d'élections : « En fin de compte, c'est au peuple qu'il reviendra de se prononcer »",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Wever zet de deur open voor verkiezingen: 'Uiteindelijk is het aan het volk om zich uit te spreken'",
+          "summary": ""
+        },
+        "de": {
+          "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
           "summary": ""
         }
       }
