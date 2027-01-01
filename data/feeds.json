@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T12:15:40.391181Z",
+  "fetchedAt": "2027-01-01T12:30:55.318898Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -12,9 +12,9 @@
     "frLive": true,
     "nlLive": true,
     "enLive": true,
-    "frSourcesOk": 4,
+    "frSourcesOk": 3,
     "nlSourcesOk": 5,
-    "enSourcesOk": 4
+    "enSourcesOk": 3
   },
   "fr": [
     {
@@ -138,121 +138,121 @@
       }
     },
     {
-      "id": "fr-live-6-affairescouran",
-      "title": "Affaires courantes : le contrat de gestion de bpost prolongé en 2027",
+      "id": "fr-live-6-crisegouvernem",
+      "title": "Crise gouvernementale : le petit glossaire pour tout comprendre",
       "summary": "",
-      "category": "Affaires courantes",
-      "timestamp": "2026-12-23T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0t5R2lmWG9nLV9TazZyWU9FbldBb2tHWG5veDBkTFd2dGZUU3lsZG1FZENIRU92ZmN5TUV5YWY0ajhqWktScE4wWHVSbThWWDFJbVg5WXN2LUlfeEo2WWNhbWpVVlNZeldMWURwNDBEc2hld2twejlOQS16bUJybWpVempfamhsNG1lZkNtRmRnLUlobVIyNV85ekhmaWd4VWNXRlJ3?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "Dagelijkse gang van zaken: het beheercontract van bpost verlengd tot 2027",
-          "summary": ""
-        },
-        "de": {
-          "title": "Laufende Angelegenheiten: Der Verwaltungsvertrag mit bpost wurde bis 2027 verlängert",
-          "summary": ""
-        },
-        "en": {
-          "title": "Day-to-day business: bpost’s management contract extended until 2027",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-7-chutedugouvern",
-      "title": "Chute du gouvernement fédéral : le MR privilégie toujours la relance de l’Arizona",
-      "summary": "",
-      "category": "Coalition Arizona",
-      "timestamp": "2026-12-22T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPZzIwUXZybTJhSDZsNzVfZ04zaU1xUkQtRXlKeUJUb3hmWDFESDZqMlUwZmdHd0cyRm83Wk8xZGdVeGxydE9RekpQN1FnZG95TFIwT0dFY3Y1OW05eDJnWjZJN1dpbEZqeUFUeWxkaVk1RTdkWFJtMFlsa2VMYU5haG5IdkFwbnI5OVJnd1JBczVpVnZDLWF3UDNQdXJybUJjXzYzcVJkb253eXA4SDBabw?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "Val van de federale regering: de MR blijft prioriteit geven aan het herstel van Arizona",
-          "summary": ""
-        },
-        "de": {
-          "title": "Sturz der Bundesregierung: Die MR setzt weiterhin auf den Wiederaufschwung in Arizona",
-          "summary": ""
-        },
-        "en": {
-          "title": "Fall of the federal government: the MR still prioritises Arizona’s recovery",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-8-larevuedepress",
-      "title": "La revue de presse : pouvoir d’achat en chute libre, la faute à l’Arizona ?",
-      "summary": "",
-      "category": "Coalition Arizona",
-      "timestamp": "2026-12-22T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkhwNVhQVUtoOS1vTm5HeDloaVJ6SUNTX21uVkVIU25NZmNfOW9lb2hCWjRZZkJ2R1ZZMWJuNFVMLWlfQk9HVlFxcFg2V2N0UlREUWdibFo2ZVY2Q3c1eG5yRzZiSklRbHhiS21jamNZUDNyLUlCZ2VuVEVGd1lGTmVSTWFJakhkZmdHSDhaenhLS2VaUHIzT2dLZm1IM2JFUDJSa25yc3BhcmM?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "Persoverzicht: koopkracht in vrije val – is Arizona hier debet aan?",
-          "summary": ""
-        },
-        "de": {
-          "title": "Presseschau: Kaufkraft im freien Fall – ist Arizona schuld?",
-          "summary": ""
-        },
-        "en": {
-          "title": "Press round-up: purchasing power in freefall – is Arizona to blame?",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-9-utilisationdar",
-      "title": "Utilisation d'armes 'à létalité réduite' par la police : le ministre de l'Intérieur en affaires courantes donne son feu vert pour un projet pilote",
-      "summary": "",
-      "category": "Affaires courantes",
-      "timestamp": "2026-12-22T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPRF9hYlVLUkp5RDBON2lURzY0UnRZbmYxYm01bFJoNndEZFRVZ0FrbVR4OVlPYkxRUkx6U2JIMlJWdzlyQ0JadHJWa0t5UktJNS01Q0ZObjBTRlpiSjNwWllSclBzTWNLTE5nZ0dlYVZSdjRhMVhOUmJ5NkExU0JrX244c3V6U1VaNmJmb1BlRmRCY29IR1dwRTFyelBiNGM0WlpnYVpWQ29qVHd1MXRoQjVFU3lKeTc2ZmNqS1dVMXktbGx0QkpPeEZ2VzdZallGQVhVOW1ILUROLVlaU0tsRQ?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "Gebruik van ‘minder dodelijke’ wapens door de politie: de minister van Binnenlandse Zaken (belast met de lopende zaken) geeft groen licht voor een proefproject",
-          "summary": ""
-        },
-        "de": {
-          "title": "Einsatz von Waffen mit „geringerer Tödlichkeit“ durch die Polizei: Der amtierende Innenminister gibt grünes Licht für ein Pilotprojekt",
-          "summary": ""
-        },
-        "en": {
-          "title": "Use of ‘less-lethal’ weapons by the police: the Minister for Home Affairs (acting) gives the go-ahead for a pilot scheme",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-10-achatdef35maxi",
-      "title": "Achat de F-35 : Maxime Prévot juge inopportun une décision en affaires courantes, Francken maintient",
-      "summary": "",
-      "category": "Affaires courantes",
+      "category": "Politique fédérale",
       "timestamp": "2026-12-21T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxONWE5UV8xM1ZrMWdvNlI3eE9zUHpSZlNMaUNuU0RRWExTVkpyalQ4RVVZNjVKU29tR3dBTTdnYXd3RTFJUFVBdE5pVHVna0VjSjFvc1Z3S1paNjFLYVcwOVhub1hWekF1Qlhid1EybmcxUElSTTlRSmJCUFpnajJpNXl0QTRIR1lwNzNVUFg5YzFGT09iV2d6RkhUcG9WVWJaYVFWckpfWnc2OEZFRWFwTjk0UHR5dw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNeU82R2U4ZnUwYlQ1X3JhVmZjTEZhN2J6SEJjWjJzNm15WXR5Sl82Q21oeG80WUk3Q0dldXNFOERJb19kWVlCVUdmaERESklhdDIwMnZRbFA0RFVsNFpOTUJGSml2VkxvNUxCZnNrWEk3MElvWGJ5Q3QyX050ZnREVDVaanp4al8wVFlFY0hDTW9LdF84MW5PeEtqVXVEbXM?oc=5",
       "source": "RTBF Actu",
       "isLive": true,
       "translations": {
         "nl": {
-          "title": "Aankoop van F-35’s: Maxime Prévot vindt een besluit in het kader van de lopende zaken ongepast, Francken houdt voet bij stuk",
+          "title": "Regeringscrisis: een korte woordenlijst om alles te begrijpen",
           "summary": ""
         },
         "de": {
-          "title": "Kauf der F-35: Maxime Prévot hält eine Entscheidung im Rahmen der laufenden Geschäfte für unangebracht, Francken bleibt dabei",
+          "title": "Regierungskrise: Ein kleines Glossar, um alles zu verstehen",
           "summary": ""
         },
         "en": {
-          "title": "F-35 purchase: Maxime Prévot considers a decision on routine business to be ill-timed; Francken stands by his position",
+          "title": "Government crisis: a short glossary to help you understand it all",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-7-article195dela",
+      "title": "Article 195 de la Constitution : pourquoi Bart De Wever veut-il passer par une révision constitutionnelle pour renvoyer les Belges aux urnes",
+      "summary": "",
+      "category": "Politique fédérale",
+      "timestamp": "2026-12-18T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNOUthWjBvb3ppVEZ6b2xEOFNoLXZOVi02eXVNYmZRYnlNb2V1RlRacmUwTGpTR2ZpVHBtNHNReklSX0wyeVVDTWhqSUhLanU4Y3MyVGhDeFJyVFg2amdrRzAtSjQ2LVpDdzdFQWwxMEV0LUc5dnZNZTEtTzZNUjlWQ3A1MFdCWXZfWHZxUlpyVTNHblBmQXhmTkd4NVlXdW8xWUo3UmRnMlBrY1BUaDYwMnJzVEtoZTJUR3ppNkZUU3JsRklNa0dvUzdjanliTGh3dkRyZkRsN3ctVkU?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Artikel 195 van de Grondwet: waarom wil Bart De Wever via een grondwetsherziening de Belgen opnieuw naar de stembus sturen?",
+          "summary": ""
+        },
+        "de": {
+          "title": "Artikel 195 der Verfassung: Warum will Bart De Wever eine Verfassungsänderung, um die Belgier erneut an die Urnen zu schicken?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Article 195 of the Constitution: why does Bart De Wever want to use a constitutional amendment to send the Belgians back to the polls?",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-8-crisepolitique",
+      "title": "Crise politique : le rôle complexe du roi entre tentation d’intervenir et devoir d’être au-dessus de la mêlée",
+      "summary": "",
+      "category": "Palais Royal",
+      "timestamp": "2026-12-18T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOV3pobndNd3hWai1RRDRvTjNZOFAxaFhQNGFuRHliSVJGR1ZvMnl5UjlacENrdUIwa3FzQXc2S1piRlBvSDhyY3R6MzR5Q2hIdWFsQlpTTXlKcWFRWnF6ZGdSOUJzYWt6aWh2NDVOZmFUOWxUT0RJVVlMLU4wN1NDWGZfek94eXpOY3ZxRVdLQ01OR1ZnY0hkUlhJUVdWa0cyVGpheWlROTI0TE85QTFZcFZRTUIxTzZaQi1SZ1dwR00wcGRKd3BLSllfa2MyMmFPczg1bjZQaVhUNHp6?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Politieke crisis: de complexe rol van de koning tussen de verleiding om in te grijpen en de plicht om boven de strijd te staan",
+          "summary": ""
+        },
+        "de": {
+          "title": "Politische Krise: Die komplexe Rolle des Königs zwischen der Versuchung, einzugreifen, und der Pflicht, sich aus dem Geschehen herauszuhalten",
+          "summary": ""
+        },
+        "en": {
+          "title": "Political crisis: the king’s complex role, torn between the temptation to intervene and the duty to remain above the fray",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-9-crisegouvernem",
+      "title": "Crise gouvernementale : démission refusée, conclave raté, démission acceptée et le flou : comment en est-on arrivé là",
+      "summary": "",
+      "category": "Politique fédérale",
+      "timestamp": "2026-12-18T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQT2pmcGhQaUpRZC1tWFJ3cDROZElCOXNSaS1yaUZQUDZjRkhwb1I3N3ZuR3BOdEJFQ0V2S2trcXBxdTdJR1I5SU1hN0pkVWZFLXpZQzJrbGV0OTJiNDNVS25VUlNIOUNFcGl5OGlhcVlRVkdnZDRrLWJHYU9HcS0zbzBzeUl3OVc4YkZzYTlZSXJ0YVpwVXFibDJ2UEJLS1l2QU82TjhneXRKSmd5V2w3SUdoYTJlRG1YVmdteUhyT3ljTV9kazNueG9UaG9pak8wcGJvd0M0U0ZER1lvQXdZ?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Regeringscrisis: ontslag afgewezen, conclaaf mislukt, ontslag aanvaard en onduidelijkheid: hoe is het zover gekomen?",
+          "summary": ""
+        },
+        "de": {
+          "title": "Regierungskrise: Rücktritt abgelehnt, Konsultationen gescheitert, Rücktritt angenommen und Ungewissheit: Wie ist es dazu gekommen?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Government crisis: resignation rejected, failed closed-door meeting, resignation accepted and uncertainty: how did we get to this point?",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-10-choleraquelech",
+      "title": "“Choléra”, “quel échec”, “seule issue logique” : le monde politique réagit au discours vers les élections de Bart De Wever",
+      "summary": "",
+      "category": "Élections",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxQYkxNdzB6a0dnb1pMaVJ6UXFOT29hTWJZNmZ4S2E5ZlZncXVKWExfOEdTeFZ6eHE4UTJkWG5rTTI5eDJkNFNTYTVGUzUySDJ5UFFOM1dURVRjXzBaZTRSWmNTcWhpNE1KcE9HQzgzWS1nekIxM1BZdHFxUlpVTW5DUmRPSE5zRGFtLXN1ek8zbE9RbVJYVld5TXU0dlRiOUVDTndJT0xWV1FxLUhsT0hkWTVPelFUZmF0OHdWdmRncWlfZ1FiUzZvUmVRUWI2R2FUYUxPR01vTXRwdDctSTUyaVJ6MA?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "“Cholera”, “wat een mislukking”, “enige logische uitweg”: de politieke wereld reageert op de toespraak van Bart De Wever in de aanloop naar de verkiezingen",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Cholera“, „was für ein Misserfolg“, „der einzig logische Ausweg“: Die Politik reagiert auf Bart De Wevers Wahlrede",
+          "summary": ""
+        },
+        "en": {
+          "title": "“Cholera”, “what a failure”, “the only logical outcome”: the political world reacts to Bart De Wever’s pre-election speech",
           "summary": ""
         }
       }
@@ -718,25 +718,25 @@
       }
     },
     {
-      "id": "en-live-10-deweveropensdo",
-      "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
+      "id": "en-live-10-governmentcoll",
+      "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
       "summary": "",
-      "category": "Elections",
+      "category": "Caretaker Gov",
       "timestamp": "2026-12-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjNMRjNZUnhpWFJXLXNtWWd0NG5HcEVKYzVHQzNRMXp1S1dseVgwemtHNkoyTUdiTm9WSnE5V0JRMUhuVzBTUlVfREpKVmZxenh3dmJsNG1iTGJ1clBFa1p4MVdBZW1DX0NCMS0zYVdKcTRLdWlzdlo1UHItYnZLRFY4WGcyUm1WWWYyakJvUk10dng4OWNFeVFpdkt5bFdEYTVScXU0NjJINlZnekE?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjhObjNVM3Y4VEk5WXF0ajNKZElKOFVSZDBUNHlwYWFmWkplYklZYXYzR0FGRzZnOHNfaDF6cHJCa25JWFR4TzlpbHZRU3dLcE9NcjBRY3FkeW5PZTZtR3AydGJxam1JcFhPS25NbDJwYndfWmh3N05BQVNVa2pOMUljdmZnRDltQ092ZXpQM0FWeXFoMDZNdTIwNlNkN181OVdWTENjSG1GakZiQlE?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "De Wever laisse entrevoir la possibilité d'élections : « En fin de compte, c'est au peuple qu'il reviendra de se prononcer »",
+          "title": "La chute du gouvernement pourrait retarder l'adoption des lois belges relatives aux droits des travailleurs et des consommateurs",
           "summary": ""
         },
         "nl": {
-          "title": "De Wever zet de deur open voor verkiezingen: 'Uiteindelijk is het aan het volk om zich uit te spreken'",
+          "title": "De val van de regering zou de Belgische wetgeving inzake werknemers- en consumentenrechten kunnen vertragen",
           "summary": ""
         },
         "de": {
-          "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
+          "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
           "summary": ""
         }
       }
