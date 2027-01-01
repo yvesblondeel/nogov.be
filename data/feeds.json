@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T18:30:36.839122Z",
+  "fetchedAt": "2027-01-01T18:45:28.262241Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -718,25 +718,25 @@
       }
     },
     {
-      "id": "en-live-10-farleftpartyma",
-      "title": "Far-left party makes significant gains in Wallonia after government collapse",
+      "id": "en-live-10-deweveropensdo",
+      "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
-      "category": "Caretaker Gov",
-      "timestamp": "2026-12-20T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTdXVEpkZ3pHZ0tmNjVrSGplMkVqTGNWamhicXpZT0hNTHZQMTB3RDhIdEJhYWRtTEQtcVVUUGwzWVRoWE5XV1c3T1h3WlBvQnJTa0cxZGs3cFNmeTl5cDdHM09HVm9lR25tdDFFeWU2WDVwczNkb3dNMWFjdUNTOW05c254bjhUYk9LcE55ek1fRFI4VEFMcElVaGl6aWtWYW1ZdjFGMk9vU0w0bHJlNDlndGw?oc=5",
+      "category": "Elections",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjNMRjNZUnhpWFJXLXNtWWd0NG5HcEVKYzVHQzNRMXp1S1dseVgwemtHNkoyTUdiTm9WSnE5V0JRMUhuVzBTUlVfREpKVmZxenh3dmJsNG1iTGJ1clBFa1p4MVdBZW1DX0NCMS0zYVdKcTRLdWlzdlo1UHItYnZLRFY4WGcyUm1WWWYyakJvUk10dng4OWNFeVFpdkt5bFdEYTVScXU0NjJINlZnekE?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Un parti d'extrême gauche enregistre des gains importants en Wallonie après la chute du gouvernement",
+          "title": "De Wever laisse entrevoir la possibilité d'élections : « En fin de compte, c'est au peuple qu'il reviendra de se prononcer »",
           "summary": ""
         },
         "nl": {
-          "title": "Extreemlinkse partij boekt aanzienlijke winst in Wallonië na het vallen van de regering",
+          "title": "De Wever zet de deur open voor verkiezingen: 'Uiteindelijk is het aan het volk om zich uit te spreken'",
           "summary": ""
         },
         "de": {
-          "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
+          "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
           "summary": ""
         }
       }
