@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T03:30:58.860679Z",
+  "fetchedAt": "2027-01-01T03:45:29.562485Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -12,8 +12,8 @@
     "frLive": true,
     "nlLive": true,
     "enLive": true,
-    "frSourcesOk": 3,
-    "nlSourcesOk": 5,
+    "frSourcesOk": 4,
+    "nlSourcesOk": 4,
     "enSourcesOk": 4
   },
   "fr": [
@@ -476,25 +476,25 @@
       }
     },
     {
-      "id": "nl-live-10-150talmensenbe",
-      "title": "150-tal mensen betoogt tegen Arizona-regering aan Zuidstation in Brussel, enkele arrestaties",
+      "id": "nl-live-10-veelvragenvoor",
+      "title": "VIDEO Veel vragen voor premier De Wever in de Kamer: \"Het mag nu toch stilaan beginnen komen, is er een plan?\"",
       "summary": "",
-      "category": "Arizona-coalitie",
-      "timestamp": "2026-12-19T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnd2RXNnZpZW9acTFZUEZnYk5hTTQzN3o0Y0xvbXlrTW95aHpoeG82X1ZyMXRpY1JBQ2ZnMmY4eHNaZ1o1dlhzM2o3STh5aVlIeUFZSHVZZUx5TTg4M3RfeG5td09nc1JERWpkTDNHZE5XNTRHeEJ6dQ?oc=5",
+      "category": "Federale politiek",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEFDTTdJVTlWZ0xla2ZQZ2dRek9uazFrYURabEpZejRkdk5xUFd4ZkcxbFRCaU9Rd2Q5Y3F0OWk5SlBZTDQ5aHRrY3FLcTREVnRabThEdEhYRWJvY2cwQXE0bkJVSGluVWd4T3hHbVZ3aDR6dVAwbldYMzk5d25sYmFUTmh5dWhr?oc=5",
       "source": "VRT NWS",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Environ 150 personnes manifestent contre le gouvernement de l'Arizona à la gare du Midi à Bruxelles ; quelques arrestations ont eu lieu",
+          "title": "VIDÉO : De nombreuses questions adressées au Premier ministre De Wever à la Chambre : « Ça devrait quand même commencer à se mettre en place maintenant, y a-t-il un plan ? »",
           "summary": ""
         },
         "de": {
-          "title": "Rund 150 Menschen demonstrieren am Südbahnhof in Brüssel gegen die Regierung von Arizona; es kam zu einigen Festnahmen",
+          "title": "VIDEO Viele Fragen an Ministerpräsident De Wever im Parlament: „Es sollte doch langsam losgehen – gibt es einen Plan?“",
           "summary": ""
         },
         "en": {
-          "title": "Around 150 people protest against the Arizona government at Brussels South Station; several arrests",
+          "title": "VIDEO: Lots of questions for Prime Minister De Wever in the Chamber: “Surely things can start to get back to normal now – is there a plan?”",
           "summary": ""
         }
       }
@@ -507,7 +507,7 @@
       "summary": "",
       "category": "Caretaker Gov",
       "timestamp": "2027-01-01T02:02:40Z",
-      "url": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPTWpKU0xYWEpmWWRFWGh2THJsYTFiMFc0VDVGY3lhbjg2WkEtbHVxWlFSa2w2NTNVeXAxTmdxRDJ0Y3lDdGZiNXZVNHQtN1F0ZEVWVC1GeURjUWR5T0kzSmtzUXdtWnJvR3dIVC15VHNtM2Z6WEVvUTQ0b0ZHM3VUV0p1T1pOam9vdDdITk4ydDQtU3JpVUxELUoyNjF4d3o0dXlBY3dsRkoyMXl1cnVneHVCbXkyQU1h?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQanFMWUhGNWs4WndsbmN5bDV4QXZOb0VwVmVZUkFOUmd6NXFrODQ1UzY4bmJTZlRMMEdEeHRscy1MSEVocVdEWkZTbmpDNzMxME84d0o0STlzcUR6a3pHRHk4QmR5aHpjWXUyX1B6Ui1adEVOTWpfczVURWgycDZnZEd1MlpUQUlOLVc5RWhoeVVFMkpMdHl1LXNWeVNEN3dLcFJHMFVlNEg4SG1YYVplVmo2QVRTcnB5YjUwMmQ5NA?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
@@ -694,7 +694,31 @@
       }
     },
     {
-      "id": "en-live-9-deweveropensdo",
+      "id": "en-live-9-farleftpartyma",
+      "title": "Far-left party makes significant gains in Wallonia after government collapse",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTdXVEpkZ3pHZ0tmNjVrSGplMkVqTGNWamhicXpZT0hNTHZQMTB3RDhIdEJhYWRtTEQtcVVUUGwzWVRoWE5XV1c3T1h3WlBvQnJTa0cxZGs3cFNmeTl5cDdHM09HVm9lR25tdDFFeWU2WDVwczNkb3dNMWFjdUNTOW05c254bjhUYk9LcE55ek1fRFI4VEFMcElVaGl6aWtWYW1ZdjFGMk9vU0w0bHJlNDlndGw?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Un parti d'extrême gauche enregistre des gains importants en Wallonie après la chute du gouvernement",
+          "summary": ""
+        },
+        "nl": {
+          "title": "Extreemlinkse partij boekt aanzienlijke winst in Wallonië na het vallen van de regering",
+          "summary": ""
+        },
+        "de": {
+          "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-deweveropensdo",
       "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
@@ -713,30 +737,6 @@
         },
         "de": {
           "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-10-governmentcoll",
-      "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
-      "summary": "",
-      "category": "Caretaker Gov",
-      "timestamp": "2026-12-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjhObjNVM3Y4VEk5WXF0ajNKZElKOFVSZDBUNHlwYWFmWkplYklZYXYzR0FGRzZnOHNfaDF6cHJCa25JWFR4TzlpbHZRU3dLcE9NcjBRY3FkeW5PZTZtR3AydGJxam1JcFhPS25NbDJwYndfWmh3N05BQVNVa2pOMUljdmZnRDltQ092ZXpQM0FWeXFoMDZNdTIwNlNkN181OVdWTENjSG1GakZiQlE?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "La chute du gouvernement pourrait retarder l'adoption des lois belges relatives aux droits des travailleurs et des consommateurs",
-          "summary": ""
-        },
-        "nl": {
-          "title": "De val van de regering zou de Belgische wetgeving inzake werknemers- en consumentenrechten kunnen vertragen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
           "summary": ""
         }
       }
