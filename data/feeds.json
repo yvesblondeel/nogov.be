@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T20:45:28.667062Z",
+  "fetchedAt": "2027-01-01T21:00:45.426408Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -380,31 +380,7 @@
       }
     },
     {
-      "id": "nl-live-6-kersttoespraak",
-      "title": "Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier",
-      "summary": "",
-      "category": "Koninklijk Paleis",
-      "timestamp": "2026-12-24T14:34:34Z",
-      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzFIX0Izd09qTGhrRlpuNVZGV2JwSU1HYmRsNUI1UUpsQ1VKQVJwcFdIeU9EN3g4bFgyUUgwbWtfcmZhdEsyUWlUb01QUXVHYnBZT3B6X2ZDWDdpSndpQjQyUXlva0hBSmlPTEFDVWQtZHRTNHZVd1R1dEVSQlhoX1RaTTRGTGdhRGVHaEthRUhYSV9iSXV1SFVXUTB1Y0VicnBBQXZBVkg?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Le discours de Noël : une gifle pour la classe politique ? Deux observateurs de la Wetstraat reviennent sur la similitude avec le discours du Premier ministre",
-          "summary": ""
-        },
-        "de": {
-          "title": "Weihnachtsansprache als Standpauke für die Politik? Zwei „Wetstraatwatcher“ über die Übereinstimmung mit dem Diskurs des Ministerpräsidenten",
-          "summary": ""
-        },
-        "en": {
-          "title": "Is the Christmas address a dressing-down for the political establishment? Two Wetstraatwatchers on the similarities with the Prime Minister’s speech",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-7-koningfiliphar",
+      "id": "nl-live-6-koningfiliphar",
       "title": "VIDEO Koning Filip hard voor politieke stilstand in kersttoespraak",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -428,7 +404,7 @@
       }
     },
     {
-      "id": "nl-live-8-bekijkhierdeja",
+      "id": "nl-live-7-bekijkhierdeja",
       "title": "VIDEO Bekijk hier de jaarlijkse kersttoespraak van koning Filip",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -447,6 +423,30 @@
         },
         "en": {
           "title": "VIDEO Watch King Philippe’s annual Christmas address here",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-8-kersttoespraak",
+      "title": "Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier",
+      "summary": "",
+      "category": "Koninklijk Paleis",
+      "timestamp": "2026-12-24T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzFIX0Izd09qTGhrRlpuNVZGV2JwSU1HYmRsNUI1UUpsQ1VKQVJwcFdIeU9EN3g4bFgyUUgwbWtfcmZhdEsyUWlUb01QUXVHYnBZT3B6X2ZDWDdpSndpQjQyUXlva0hBSmlPTEFDVWQtZHRTNHZVd1R1dEVSQlhoX1RaTTRGTGdhRGVHaEthRUhYSV9iSXV1SFVXUTB1Y0VicnBBQXZBVkg?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le discours de Noël : une gifle pour la classe politique ? Deux observateurs de la Wetstraat reviennent sur la similitude avec le discours du Premier ministre",
+          "summary": ""
+        },
+        "de": {
+          "title": "Weihnachtsansprache als Standpauke für die Politik? Zwei „Wetstraatwatcher“ über die Übereinstimmung mit dem Diskurs des Ministerpräsidenten",
+          "summary": ""
+        },
+        "en": {
+          "title": "Is the Christmas address a dressing-down for the political establishment? Two Wetstraatwatchers on the similarities with the Prime Minister’s speech",
           "summary": ""
         }
       }
