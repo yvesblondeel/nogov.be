@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2027-01-01T09:45:57.971655Z",
+  "fetchedAt": "2027-01-01T10:00:49.677034Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
     "enabled": true,
-    "translatedNew": 6,
-    "cacheHits": 6,
+    "translatedNew": 9,
+    "cacheHits": 90,
     "error": null
   },
   "status": {
-    "frLive": false,
+    "frLive": true,
     "nlLive": true,
-    "enLive": false,
-    "frSourcesOk": 1,
-    "nlSourcesOk": 1,
-    "enSourcesOk": 0
+    "enLive": true,
+    "frSourcesOk": 4,
+    "nlSourcesOk": 5,
+    "enSourcesOk": 4
   },
   "fr": [
     {
@@ -260,8 +260,8 @@
   ],
   "nl": [
     {
-      "id": "nl-live-1-nudeweversdead",
-      "title": "Nu De Wevers deadline van 1 januari verstreken is: zijn we nu definitief op weg naar verkiezingen?",
+      "id": "nl-live-1-arizonacoaliti",
+      "title": "\"Arizona-coalitie is nu echt wel dood en begraven\": Verkiezingen dan maar? Of zijn er nog opties?",
       "summary": "Enkele pogingen onder de waterlijn ten spijt, lijken de feestdagen vooralsnog geen doorbraak te hebben opgeleverd in de politieke impasse. Daarmee is Bart De Wevers eigen deadline - 1 januari - verstreken. Verkiezingen dan maar? Of schudt de ontslagnemende premier toch nog iets uit zijn mouw?",
       "category": "Lopende zaken",
       "timestamp": "2027-01-01T09:38:18Z",
@@ -270,21 +270,69 @@
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Maintenant que la date butoir du 1er janvier fixée par De Wever est passée, sommes-nous définitivement en route vers des élections ?",
+          "title": "« La coalition de l'Arizona est bel et bien morte et enterrée » : faut-il donc passer aux élections ? Ou reste-t-il encore des options ?",
           "summary": "Malgré quelques tentatives en coulisses, les fêtes de fin d'année ne semblent pour l'instant pas avoir permis de sortir de l'impasse politique. Le délai fixé par Bart De Wever – le 1er janvier – est donc dépassé. Faut-il donc en venir à des élections ? Ou bien le Premier ministre sortant va-t-il encore sortir un tour de son chapeau ?"
         },
         "de": {
-          "title": "Da die von De Wever gesetzte Frist vom 1. Januar abgelaufen ist: Stehen wir nun endgültig vor Neuwahlen?",
+          "title": "„Die Arizona-Koalition ist nun endgültig tot und begraben“: Heißt das dann Wahlen? Oder gibt es noch andere Möglichkeiten?",
           "summary": "Trotz einiger Versuche hinter den Kulissen scheinen die Feiertage bislang keinen Durchbruch in der politischen Pattsituation gebracht zu haben. Damit ist Bart De Wevers’ eigene Frist – der 1. Januar – abgelaufen. Kommen nun doch Wahlen? Oder hat der zurücktretende Ministerpräsident doch noch ein Ass im Ärmel?"
         },
         "en": {
-          "title": "Now that De Wever’s 1 January deadline has passed: are we now definitely heading for an election?",
+          "title": "\"The Arizona coalition is well and truly dead and buried\": So, elections then? Or are there still other options?",
           "summary": "Despite a few behind-the-scenes attempts, the festive period does not appear to have brought about a breakthrough in the political deadlock as yet. This means that Bart De Wever’s own deadline – 1 January – has now passed. So, will there be an election after all? Or will the outgoing prime minister still pull something out of his sleeve?"
         }
       }
     },
     {
-      "id": "nl-live-2-vsambassadeurb",
+      "id": "nl-live-2-nudeweversdead",
+      "title": "Nu De Wevers deadline van 1 januari verstreken is: zijn we nu definitief op weg naar verkiezingen?",
+      "summary": "",
+      "category": "Verkiezingen",
+      "timestamp": "2027-01-01T09:38:18Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQ244WEpqU004a2pfZGU2aWNRSW1iRlRKTkFrS25SblZ1TWNiaHROODVhSzl3VlZ4YzBhUEx6UnN3aFAzQWEzWEh4eEdMY0JRU0J4anFrRTd0MTZXcDBDVUd3b1JheFJkdVJBc0FqZzJfNnh5bkFiZUJ2bTJDejNxUDVGYlktaVpQSUxoVVpHTm5nSllFM1MyM0lvM25XakYyWkl5MXBtaw?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Maintenant que la date butoir du 1er janvier fixée par De Wever est passée, sommes-nous définitivement en route vers des élections ?",
+          "summary": ""
+        },
+        "de": {
+          "title": "Da die von De Wever gesetzte Frist vom 1. Januar abgelaufen ist: Stehen wir nun endgültig vor Neuwahlen?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Now that De Wever’s 1 January deadline has passed: are we now definitely heading for an election?",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-3-pensioenhervor",
+      "title": "Pensioenhervorming gaat nu echt van start: wat verandert er nu concreet voor jou?",
+      "summary": "De grootschalige pensioenhervorming van de federale regering, die het voorbije jaar is goedgekeurd, gaat nu echt van start. Wat er nu precies verandert voor jou? Wij maakten nog eens een overzicht van alle grote ingrepen.",
+      "category": "Federale politiek",
+      "timestamp": "2027-01-01T00:00:00Z",
+      "url": "https://vrtnws.be/p.lOqMQQR0o",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "La réforme des retraites entre enfin dans sa phase active : quels changements concrets cela implique-t-il pour vous ?",
+          "summary": "La réforme des retraites à grande échelle du gouvernement fédéral, adoptée l'année dernière, entre désormais véritablement en vigueur. Quels changements cela implique-t-il concrètement pour vous ? Nous avons dressé un récapitulatif de toutes les principales mesures."
+        },
+        "de": {
+          "title": "Die Rentenreform geht nun wirklich an den Start: Was ändert sich konkret für Sie?",
+          "summary": "Die im vergangenen Jahr verabschiedete umfassende Rentenreform der Bundesregierung tritt nun endgültig in Kraft. Was ändert sich nun konkret für Sie? Wir haben noch einmal eine Übersicht über alle wesentlichen Neuerungen zusammengestellt."
+        },
+        "en": {
+          "title": "Pension reform is now really getting underway: what exactly will change for you?",
+          "summary": "The federal government’s large-scale pension reform, which was approved last year, is now really getting under way. What exactly will change for you? We’ve put together another overview of all the major changes."
+        }
+      }
+    },
+    {
+      "id": "nl-live-4-vsambassadeurb",
       "title": "VS-ambassadeur Bill White bereid om toegang voor Belgen tot de VS te versoepelen",
       "summary": "De Amerikaanse ambassadeur Bill White wil dat België kan toetreden tot het Global Entry-programma van de Verenigde Staten. In een bericht op sociale media lijkt hij dat voorstel wel te koppelen aan de lange wachttijden voor reizigers van buiten de Europese Unie. Minister van Buitenlandse Zaken Maxime Prévot (Les Engagés) verwelkomt het Amerikaanse voorstel, maar stelt voorwaarden op het vlak van veiligheid en bescherming van persoonsgegevens.",
       "category": "Arizona-coalitie",
@@ -304,6 +352,150 @@
         "en": {
           "title": "US Ambassador Bill White is prepared to ease entry restrictions for Belgians travelling to the US",
           "summary": "The US Ambassador, Bill White, wants Belgium to be able to join the United States’ Global Entry programme. In a social media post, he appears to link this proposal to the long waiting times faced by travellers from outside the European Union. Foreign Minister Maxime Prévot (Les Engagés) welcomes the US proposal, but has set conditions relating to security and the protection of personal data."
+        }
+      }
+    },
+    {
+      "id": "nl-live-5-doorstartvanar",
+      "title": "Doorstart van Arizona of vervroegde verkiezingen? \"We gaan naar verkiezingen, de vraag is alleen wanneer\"",
+      "summary": "",
+      "category": "Verkiezingen",
+      "timestamp": "2026-12-30T13:48:03Z",
+      "url": "https://news.google.com/rss/articles/CBMikwFBVV95cUxPazNqN0lERUlyMmxrUUtSemZyZy1YMjNIOWs2bGRHQjFhWGtYYWlSeEJaV2haZmJfcDlwbm5KTmRwYnNPZnJYNVp4Z2ZSZDdCbG0zYjJPNUtJLUpXaWJKTXhRXzdEWC1rUWV0RzdVbHBKU1BzZjVrNzI4eVU3NEU2NHk5em8wbHJoMzAwVk5FZW5samM?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Un nouveau départ pour l'Arizona ou des élections anticipées ? « Nous allons vers des élections, la seule question est de savoir quand. »",
+          "summary": ""
+        },
+        "de": {
+          "title": "Neustart in Arizona oder vorgezogene Wahlen? „Es wird Wahlen geben, die Frage ist nur, wann.“",
+          "summary": ""
+        },
+        "en": {
+          "title": "A fresh start for Arizona or early elections? “We’re heading for an election; the only question is when”",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-6-vooruitzegtnee",
+      "title": "VIDEO Vooruit zegt nee tegen voorstel De Wever: \"Het spel van zwartepieten komt weer op gang\"",
+      "summary": "",
+      "category": "Arizona-coalitie",
+      "timestamp": "2026-12-29T12:24:05Z",
+      "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNdkc1X09KWjBPWWVkbzM3Tlp4bUVrYzkzeklVRUd4Wk5qbTUyNkRVVi1PRzB5NEo3Z0FoX3B6aFE1bEljVDhjbTItZmhHVXZBeGgwZ2hhRndrWEk5d2RiMjJkVURLTUZ6N041YWJiUWljM1RnWG5SWVlDSkpXZkpLRjU2OXNFZlRmcVVIejNnVDNUQktpN2pPUlJtMURwbWhMc3g5dlVoemh5b09JNERLSll4UQ?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "VIDÉO : Vooruit rejette la proposition de De Wever : « Le jeu du bouc émissaire recommence »",
+          "summary": ""
+        },
+        "de": {
+          "title": "VIDEO: „Vooruit“ lehnt De Wevers Vorschlag ab: „Das Schwarze-Peter-Spiel geht wieder los“",
+          "summary": ""
+        },
+        "en": {
+          "title": "VIDEO Vooruit rejects De Wever’s proposal: “The blame game is starting up again”",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-7-vooruitwijstni",
+      "title": "Vooruit wijst nieuw begrotingsvoorstel De Wever af: \"Licht in Wetstraat 16 is stilaan aan het doven\"",
+      "summary": "",
+      "category": "Begroting 2027",
+      "timestamp": "2026-12-29T09:12:24Z",
+      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHNoWG50SVA5TTRSNnl2UmlGczU3dm5jNjctYUUtb21IaWpXUU4tVDBFWnBaMEhrc0hCRGpLTTlKVUdLLVI5Skt5Yy04ZlpSTHFfU1llNjFucjZFZjQxYV9NdUpLc08xenRjVy10LUJLMmlqNXp2VEYxeTc1MDRXdVo3aDE0dC1PaFc2XzV2MEZNRXpLcDVkNENONA?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Vooruit rejette la nouvelle proposition de budget de De Wever : « La lumière au 16 de la Wetstraat s'éteint peu à peu »",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Vooruit“ lehnt De Wevers neuen Haushaltsentwurf ab: „Das Licht in der Wetstraat 16 erlischt langsam“",
+          "summary": ""
+        },
+        "en": {
+          "title": "Vooruit rejects De Wever’s new budget proposal: “The light at 16 Wetstraat is gradually fading”",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-8-kersttoespraak",
+      "title": "Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier",
+      "summary": "",
+      "category": "Koninklijk Paleis",
+      "timestamp": "2026-12-24T14:34:34Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPYzFIX0Izd09qTGhrRlpuNVZGV2JwSU1HYmRsNUI1UUpsQ1VKQVJwcFdIeU9EN3g4bFgyUUgwbWtfcmZhdEsyUWlUb01QUXVHYnBZT3B6X2ZDWDdpSndpQjQyUXlva0hBSmlPTEFDVWQtZHRTNHZVd1R1dEVSQlhoX1RaTTRGTGdhRGVHaEthRUhYSV9iSXV1SFVXUTB1Y0VicnBBQXZBVkg?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le discours de Noël : une gifle pour la classe politique ? Deux observateurs de la Wetstraat reviennent sur la similitude avec le discours du Premier ministre",
+          "summary": ""
+        },
+        "de": {
+          "title": "Weihnachtsansprache als Standpauke für die Politik? Zwei „Wetstraatwatcher“ über die Übereinstimmung mit dem Diskurs des Ministerpräsidenten",
+          "summary": ""
+        },
+        "en": {
+          "title": "Is the Christmas address a dressing-down for the political establishment? Two Wetstraatwatchers on the similarities with the Prime Minister’s speech",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-9-koningfiliphar",
+      "title": "VIDEO Koning Filip hard voor politieke stilstand in kersttoespraak",
+      "summary": "",
+      "category": "Koninklijk Paleis",
+      "timestamp": "2026-12-24T12:05:34Z",
+      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnBpQ09ZRk9ycGFxY3RNTjhpWGg5b0V0UkhJUV82NmVadzAtYUROR0RrSnhReEFjSThQQ2owN2t4N0FFc213VTBzSmp3TGM2ZFVEcTJ0MVNRUnhSV3k2VmF1dTFXSERvemt3TUM3YnNaSmV1WTlYNzNPUnE4MXBGSVFpTzEyVUM2U01oWg?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "VIDÉO : Le roi Philippe dénonce fermement l'impasse politique dans son discours de Noël",
+          "summary": ""
+        },
+        "de": {
+          "title": "VIDEO: König Philippe kritisiert in seiner Weihnachtsansprache den politischen Stillstand scharf",
+          "summary": ""
+        },
+        "en": {
+          "title": "VIDEO: King Philippe takes a hard line on the political deadlock in his Christmas address",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-10-bekijkhierdeja",
+      "title": "VIDEO Bekijk hier de jaarlijkse kersttoespraak van koning Filip",
+      "summary": "",
+      "category": "Koninklijk Paleis",
+      "timestamp": "2026-12-24T11:59:52Z",
+      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVlpcW1JS0Z2WG1tTHlsMjBtbl9JU0lOR3MyaG5pN3NzT1ZGclZHSlNjekpVLXRNSkthdkNMQ192anR5NFN5V29wU1FlczJqc0gzanA0NlE5a2RVeGhQV0c5cUQ5c3AwcDg5eWp6OWJ4YTlFNDlEVXJTTXBzZExMRDRWa1hYeWZON1Q5WDFhdG8teTRXMVRiVGU1SHYweFUyOFByVk1LVEwwc3VQWEVJ?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "VIDÉO : Découvrez ici le discours annuel de Noël du roi Philippe",
+          "summary": ""
+        },
+        "de": {
+          "title": "VIDEO Sehen Sie sich hier die jährliche Weihnachtsansprache von König Philippe an",
+          "summary": ""
+        },
+        "en": {
+          "title": "VIDEO Watch King Philippe’s annual Christmas address here",
+          "summary": ""
         }
       }
     }
@@ -526,25 +718,25 @@
       }
     },
     {
-      "id": "en-live-10-flemishfarrigh",
-      "title": "Flemish far-right leader backs his party for early elections",
+      "id": "en-live-10-deweveropensdo",
+      "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
-      "timestamp": "2026-12-20T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxOdVN0eUtoTkE2NWMyTVBELWs5TjBkZjdIMmdQUUJtN3dtWHYyNFRuRmV4dEZlMTZxQjJWWkVaaUp4M1FOekI2dFlsRnhsWGFIRGp4dlFwWUNlS1NMSjBNam5mclQwNXVreDdoRkdVZC1mRi1vdjk5LVZ0M18wQXFYQTlmaXp3VF9nSFVpLUplb0l3Mkx5dTU1THdvdFBoRjg?oc=5",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjNMRjNZUnhpWFJXLXNtWWd0NG5HcEVKYzVHQzNRMXp1S1dseVgwemtHNkoyTUdiTm9WSnE5V0JRMUhuVzBTUlVfREpKVmZxenh3dmJsNG1iTGJ1clBFa1p4MVdBZW1DX0NCMS0zYVdKcTRLdWlzdlo1UHItYnZLRFY4WGcyUm1WWWYyakJvUk10dng4OWNFeVFpdkt5bFdEYTVScXU0NjJINlZnekE?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "Le chef de file de l'extrême droite flamande soutient son parti en faveur d'élections anticipées",
+          "title": "De Wever laisse entrevoir la possibilité d'élections : « En fin de compte, c'est au peuple qu'il reviendra de se prononcer »",
           "summary": ""
         },
         "nl": {
-          "title": "Vlaamse extreemrechtse leider steunt zijn partij voor vervroegde verkiezingen",
+          "title": "De Wever zet de deur open voor verkiezingen: 'Uiteindelijk is het aan het volk om zich uit te spreken'",
           "summary": ""
         },
         "de": {
-          "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
+          "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
           "summary": ""
         }
       }
