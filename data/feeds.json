@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-01T22:45:28.138874Z",
+  "fetchedAt": "2027-01-01T23:01:00.526702Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -13,8 +13,8 @@
     "nlLive": true,
     "enLive": true,
     "frSourcesOk": 4,
-    "nlSourcesOk": 5,
-    "enSourcesOk": 4
+    "nlSourcesOk": 3,
+    "enSourcesOk": 2
   },
   "fr": [
     {
@@ -380,55 +380,7 @@
       }
     },
     {
-      "id": "nl-live-6-koningfiliphar",
-      "title": "VIDEO Koning Filip hard voor politieke stilstand in kersttoespraak",
-      "summary": "",
-      "category": "Koninklijk Paleis",
-      "timestamp": "2026-12-24T12:05:34Z",
-      "url": "https://news.google.com/rss/articles/CBMijAFBVV95cUxOTnBpQ09ZRk9ycGFxY3RNTjhpWGg5b0V0UkhJUV82NmVadzAtYUROR0RrSnhReEFjSThQQ2owN2t4N0FFc213VTBzSmp3TGM2ZFVEcTJ0MVNRUnhSV3k2VmF1dTFXSERvemt3TUM3YnNaSmV1WTlYNzNPUnE4MXBGSVFpTzEyVUM2U01oWg?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "VIDÉO : Le roi Philippe dénonce fermement l'impasse politique dans son discours de Noël",
-          "summary": ""
-        },
-        "de": {
-          "title": "VIDEO: König Philippe kritisiert in seiner Weihnachtsansprache den politischen Stillstand scharf",
-          "summary": ""
-        },
-        "en": {
-          "title": "VIDEO: King Philippe takes a hard line on the political deadlock in his Christmas address",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-7-bekijkhierdeja",
-      "title": "VIDEO Bekijk hier de jaarlijkse kersttoespraak van koning Filip",
-      "summary": "",
-      "category": "Koninklijk Paleis",
-      "timestamp": "2026-12-24T11:59:52Z",
-      "url": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOMVlpcW1JS0Z2WG1tTHlsMjBtbl9JU0lOR3MyaG5pN3NzT1ZGclZHSlNjekpVLXRNSkthdkNMQ192anR5NFN5V29wU1FlczJqc0gzanA0NlE5a2RVeGhQV0c5cUQ5c3AwcDg5eWp6OWJ4YTlFNDlEVXJTTXBzZExMRDRWa1hYeWZON1Q5WDFhdG8teTRXMVRiVGU1SHYweFUyOFByVk1LVEwwc3VQWEVJ?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "VIDÉO : Découvrez ici le discours annuel de Noël du roi Philippe",
-          "summary": ""
-        },
-        "de": {
-          "title": "VIDEO Sehen Sie sich hier die jährliche Weihnachtsansprache von König Philippe an",
-          "summary": ""
-        },
-        "en": {
-          "title": "VIDEO Watch King Philippe’s annual Christmas address here",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-8-kersttoespraak",
+      "id": "nl-live-6-kersttoespraak",
       "title": "Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -452,31 +404,7 @@
       }
     },
     {
-      "id": "nl-live-9-belangrijkesom",
-      "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
-      "summary": "",
-      "category": "Federale politiek",
-      "timestamp": "2026-12-23T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVU5admlubTFxU2steGhnX1lXaHBGMmc5SUtNc1V1RGFOWjhVdGR5SDRqb3BNS2NMT19PbW51Ujk1bjQzVjlJRjR4UTdoSWp3R2dTUVB6VkZOYjk0cUtuZF9fUENzXzhVUUNHRkRtNVd1dm9DelcxQVlGVlREQWVaUVU0dXpPOURGQ1NaYU9HYnlZUFY3RVlJenVjTkFTRjg?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Une somme importante pour les travaux du tunnel : le gouvernement fédéral approuve une enveloppe de 286 millions pour Bruxelles",
-          "summary": ""
-        },
-        "de": {
-          "title": "Bedeutende Summe für Tunnelbauarbeiten: Bundesregierung bewilligt 286 Millionen für Brüssel",
-          "summary": ""
-        },
-        "en": {
-          "title": "Major funding for tunnel works: federal government approves 286 million for Brussels",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-10-vervroegdeverk",
+      "id": "nl-live-7-vervroegdeverk",
       "title": "Vervroegde verkiezingen lijken dichterbij, maar wanneer kunnen die dan plaatsvinden?",
       "summary": "",
       "category": "Verkiezingen",
@@ -495,6 +423,78 @@
         },
         "en": {
           "title": "Early elections seem to be drawing nearer, but when might they take place?",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-8-150talmensenbe",
+      "title": "150-tal mensen betoogt tegen Arizona-regering aan Zuidstation in Brussel, enkele arrestaties",
+      "summary": "",
+      "category": "Arizona-coalitie",
+      "timestamp": "2026-12-19T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnd2RXNnZpZW9acTFZUEZnYk5hTTQzN3o0Y0xvbXlrTW95aHpoeG82X1ZyMXRpY1JBQ2ZnMmY4eHNaZ1o1dlhzM2o3STh5aVlIeUFZSHVZZUx5TTg4M3RfeG5td09nc1JERWpkTDNHZE5XNTRHeEJ6dQ?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Environ 150 personnes manifestent contre le gouvernement de l'Arizona à la gare du Midi à Bruxelles ; quelques arrestations ont eu lieu",
+          "summary": ""
+        },
+        "de": {
+          "title": "Rund 150 Menschen demonstrieren am Südbahnhof in Brüssel gegen die Regierung von Arizona; es kam zu einigen Festnahmen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Around 150 people protest against the Arizona government at Brussels South Station; several arrests",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-9-veelvragenvoor",
+      "title": "VIDEO Veel vragen voor premier De Wever in de Kamer: \"Het mag nu toch stilaan beginnen komen, is er een plan?\"",
+      "summary": "",
+      "category": "Federale politiek",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEFDTTdJVTlWZ0xla2ZQZ2dRek9uazFrYURabEpZejRkdk5xUFd4ZkcxbFRCaU9Rd2Q5Y3F0OWk5SlBZTDQ5aHRrY3FLcTREVnRabThEdEhYRWJvY2cwQXE0bkJVSGluVWd4T3hHbVZ3aDR6dVAwbldYMzk5d25sYmFUTmh5dWhr?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "VIDÉO : De nombreuses questions adressées au Premier ministre De Wever à la Chambre : « Ça devrait quand même commencer à se mettre en place maintenant, y a-t-il un plan ? »",
+          "summary": ""
+        },
+        "de": {
+          "title": "VIDEO Viele Fragen an Ministerpräsident De Wever im Parlament: „Es sollte doch langsam losgehen – gibt es einen Plan?“",
+          "summary": ""
+        },
+        "en": {
+          "title": "VIDEO: Lots of questions for Prime Minister De Wever in the Chamber: “Surely things can start to get back to normal now – is there a plan?”",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-10-uitspraakdewev",
+      "title": "\"Uitspraak De Wever is eerste fase\", krijgt België straks nieuwe staatshervorming?",
+      "summary": "",
+      "category": "Federale politiek",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOQTEyblgzOXdhbUNRbVhpQkVOaXRSdTFyOVdXWktwcHM4SUpkakJuM3J0cVZFcEppZmwyeloybU1CSVFUVEVzQlVKVTMxaTBrcTVjMFdaVm11aDFDUkM1UmVVYmFiMF91U3lfVGxEck5lbmZtTDF2d1dIYkxxQzJmbW5ZSVl0WFV2bFlXT2dkMXlDMUlJaDZKUmFfS0M3U2Q0X3VRTTFFZzFPVlo0?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "« La décision concernant De Wever n'est qu'une première étape » : la Belgique va-t-elle bientôt connaître une nouvelle réforme de l'État ?",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Das Urteil im Fall De Wever ist die erste Phase“ – steht Belgien bald eine neue Staatsreform bevor?",
+          "summary": ""
+        },
+        "en": {
+          "title": "\"De Wever’s ruling is the first phase\" – is Belgium set for further state reform?",
           "summary": ""
         }
       }
@@ -526,31 +526,7 @@
       }
     },
     {
-      "id": "en-live-2-ministerfranck",
-      "title": "Minister Francken visits military personnel in the Brussels Metro",
-      "summary": "",
-      "category": "Federal Politics",
-      "timestamp": "2026-12-31T21:37:39Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNVkloeFJMbVg3MXhnZ3U2V29MMEtoRkFpOXYwcDlEbDkyTUU0clI2V2FYS2l6ODkyMmQyUzlrelFnVk9kS001VlZxaHQybHk1dV9BeDNFXzhYZzNmVnpyMUFONHJPU3RBTzlScW5hOFVaTWN5RkFpUDBsT1FMYndjVkg5Rm1jemViVmRPT2lPdHlmT1V4VXU5NURtQ2N4TTZfZ1BrVUE5aTRETlBkU21YaQ?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Le ministre Francken rend visite aux militaires dans le métro de Bruxelles",
-          "summary": ""
-        },
-        "nl": {
-          "title": "Minister Francken bezoekt militairen in de Brusselse metro",
-          "summary": ""
-        },
-        "de": {
-          "title": "Minister Francken besucht Militärangehörige in der Brüsseler U-Bahn",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-3-vooruitrejects",
+      "id": "en-live-2-vooruitrejects",
       "title": "Vooruit rejects De Wever's latest budget proposal aimed at reviving coalition",
       "summary": "",
       "category": "Budget & Spending",
@@ -574,7 +550,7 @@
       }
     },
     {
-      "id": "en-live-4-federalgovernm",
+      "id": "en-live-3-federalgovernm",
       "title": "Federal government releases €286 million for Brussels public works",
       "summary": "",
       "category": "Budget & Spending",
@@ -598,7 +574,7 @@
       }
     },
     {
-      "id": "en-live-5-belgiangovernm",
+      "id": "en-live-4-belgiangovernm",
       "title": "Belgian government wants to give intelligence services powers to disrupt threats",
       "summary": "",
       "category": "Federal Politics",
@@ -622,7 +598,7 @@
       }
     },
     {
-      "id": "en-live-6-francophonepar",
+      "id": "en-live-5-francophonepar",
       "title": "Francophone parties reject De Wever's path to Belgian elections",
       "summary": "",
       "category": "Elections",
@@ -646,7 +622,7 @@
       }
     },
     {
-      "id": "en-live-7-federalgovernm",
+      "id": "en-live-6-federalgovernm",
       "title": "Federal government approves security funding for European summits in Brussels",
       "summary": "",
       "category": "Budget & Spending",
@@ -670,7 +646,7 @@
       }
     },
     {
-      "id": "en-live-8-buyingnewf35sd",
+      "id": "en-live-7-buyingnewf35sd",
       "title": "Buying new F-35s deemed inappropriate for caretaker government",
       "summary": "",
       "category": "Caretaker Gov",
@@ -694,7 +670,7 @@
       }
     },
     {
-      "id": "en-live-9-deweveropensdo",
+      "id": "en-live-8-deweveropensdo",
       "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
@@ -718,7 +694,7 @@
       }
     },
     {
-      "id": "en-live-10-governmentcoll",
+      "id": "en-live-9-governmentcoll",
       "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
       "summary": "",
       "category": "Caretaker Gov",
@@ -737,6 +713,30 @@
         },
         "de": {
           "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-dewevertomakef",
+      "title": "De Wever to make first Parliamentary appearance since resigning as PM",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-16T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlRLRGlHSUlwV2lqRXZweDhqZWFvRUkwQXF0Y3pwWjFBZ2JRZ19tZUEtY0h5WTNVbnN1VmZkZkJ1MVRCaGw1cVJSVEZqbWJ5WmNodXNaVGFfeTFKNGF2bF9PQ0FiZklSV3VYNG8xRzFQQzAyekNNQjBhT0cyVHE0YTRSQnZseTVrMVlSR09hLUlMWWFDdjl6MGZTZERXNldCWkxHTWl0X28wQkU?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "De Wever fera sa première apparition au Parlement depuis sa démission du poste de Premier ministre",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Wever verschijnt voor het eerst in het parlement sinds zijn aftreden als premier",
+          "summary": ""
+        },
+        "de": {
+          "title": "De Wever tritt zum ersten Mal seit seinem Rücktritt als Ministerpräsident vor dem Parlament auf",
           "summary": ""
         }
       }
