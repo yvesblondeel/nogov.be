@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T01:30:36.607297Z",
+  "fetchedAt": "2027-01-02T01:45:26.586471Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -90,31 +90,7 @@
       }
     },
     {
-      "id": "fr-live-4-cetecheccollec",
-      "title": "'Cet échec collectif aurait pu être évité' : dans son discours de Noël, le Roi ne ménage pas les partis au pouvoir au fédéral",
-      "summary": "",
-      "category": "Palais Royal",
-      "timestamp": "2026-12-24T12:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLUZYbkZ6QUljb0I4OGJuUWZTY1J3d09fMHEwNTBmTWExZ1JWMHB1SzBaWGNkdl9idTZmR3g2X3dhVElrQkxEdHBnNE5BY0YzVm5oYnQ5S2xTM2NLUWozNzV2Zm0zREd0dE5LRWRnd09GZVJvYm5rbFo3M0tYaHFXcVN1cUFrQzlHZlpIYjc0VGd2VjhfcERFRnhOSUVqUkM4aUYzSmllY2pmQ2VyVWJqaW5VVjVrT2Y0RzFGYThNZTR2Y1dKWkVjM1FLdWhjS2NKWXBmbWpDU3QxeUdFOXh2dU85VlFfWjdn?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "'Deze collectieve mislukking had voorkomen kunnen worden': in zijn kersttoespraak spaart de koning de regeringspartijen op federaal niveau niet",
-          "summary": ""
-        },
-        "de": {
-          "title": "„Dieses kollektive Versagen hätte vermieden werden können“: In seiner Weihnachtsansprache nimmt der König kein Blatt vor den Mund gegenüber den Parteien, die auf Bundesebene an der Macht sind",
-          "summary": ""
-        },
-        "en": {
-          "title": "'This collective failure could have been avoided': in his Christmas address, the King did not hold back in his criticism of the parties in power at federal level",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-5-causesdelimpas",
+      "id": "fr-live-4-causesdelimpas",
       "title": "Causes de l'impasse politique, prochaines élections : un discours de Noël du Roi aux multiples interprétations",
       "summary": "",
       "category": "Palais Royal",
@@ -133,6 +109,30 @@
         },
         "en": {
           "title": "Causes of the political deadlock, upcoming elections: a Christmas speech by the King open to multiple interpretations",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-5-cetecheccollec",
+      "title": "'Cet échec collectif aurait pu être évité' : dans son discours de Noël, le Roi ne ménage pas les partis au pouvoir au fédéral",
+      "summary": "",
+      "category": "Palais Royal",
+      "timestamp": "2026-12-24T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLUZYbkZ6QUljb0I4OGJuUWZTY1J3d09fMHEwNTBmTWExZ1JWMHB1SzBaWGNkdl9idTZmR3g2X3dhVElrQkxEdHBnNE5BY0YzVm5oYnQ5S2xTM2NLUWozNzV2Zm0zREd0dE5LRWRnd09GZVJvYm5rbFo3M0tYaHFXcVN1cUFrQzlHZlpIYjc0VGd2VjhfcERFRnhOSUVqUkM4aUYzSmllY2pmQ2VyVWJqaW5VVjVrT2Y0RzFGYThNZTR2Y1dKWkVjM1FLdWhjS2NKWXBmbWpDU3QxeUdFOXh2dU85VlFfWjdn?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "'Deze collectieve mislukking had voorkomen kunnen worden': in zijn kersttoespraak spaart de koning de regeringspartijen op federaal niveau niet",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Dieses kollektive Versagen hätte vermieden werden können“: In seiner Weihnachtsansprache nimmt der König kein Blatt vor den Mund gegenüber den Parteien, die auf Bundesebene an der Macht sind",
+          "summary": ""
+        },
+        "en": {
+          "title": "'This collective failure could have been avoided': in his Christmas address, the King did not hold back in his criticism of the parties in power at federal level",
           "summary": ""
         }
       }
