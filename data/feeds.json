@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T08:45:28.460709Z",
+  "fetchedAt": "2027-01-02T09:00:58.884434Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -12,9 +12,9 @@
     "frLive": true,
     "nlLive": true,
     "enLive": true,
-    "frSourcesOk": 4,
+    "frSourcesOk": 3,
     "nlSourcesOk": 5,
-    "enSourcesOk": 4
+    "enSourcesOk": 3
   },
   "fr": [
     {
@@ -90,31 +90,7 @@
       }
     },
     {
-      "id": "fr-live-4-causesdelimpas",
-      "title": "Causes de l'impasse politique, prochaines élections : un discours de Noël du Roi aux multiples interprétations",
-      "summary": "",
-      "category": "Palais Royal",
-      "timestamp": "2026-12-24T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdU05UFlqWFpDZTB5ME5vT0lnbzBkY2tQZmlhVnRwWTJrdV9DbjVlYUUyaVNmdEtFMjZxUFU3NkZHYzA3UEdhekViUFNnX0hNRXItRGoyVkhja3RjVEdOQ0lXbjl2amxFRHNPZmp2eEtmN3NNSXVjSThYTm9ySUsyZXhGNkpkd1V1QkRXZDZobUFQZFRtNXExS1N2REduNVROM3dkWkliYUJjRlBGdE9FVVNZUTdTaGpFRDY2Mmx4OW56WVpmR1JENGFfT2JZYTRySGJDa3F6eFhlWXlt?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "Oorzaken van de politieke impasse, komende verkiezingen: een kersttoespraak van de koning die op verschillende manieren kan worden geïnterpreteerd",
-          "summary": ""
-        },
-        "de": {
-          "title": "Ursachen der politischen Pattsituation, bevorstehende Wahlen: Eine Weihnachtsansprache des Königs, die viel Raum für Interpretationen lässt",
-          "summary": ""
-        },
-        "en": {
-          "title": "Causes of the political deadlock, upcoming elections: a Christmas speech by the King open to multiple interpretations",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-5-cetecheccollec",
+      "id": "fr-live-4-cetecheccollec",
       "title": "'Cet échec collectif aurait pu être évité' : dans son discours de Noël, le Roi ne ménage pas les partis au pouvoir au fédéral",
       "summary": "",
       "category": "Palais Royal",
@@ -133,6 +109,30 @@
         },
         "en": {
           "title": "'This collective failure could have been avoided': in his Christmas address, the King did not hold back in his criticism of the parties in power at federal level",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-5-causesdelimpas",
+      "title": "Causes de l'impasse politique, prochaines élections : un discours de Noël du Roi aux multiples interprétations",
+      "summary": "",
+      "category": "Palais Royal",
+      "timestamp": "2026-12-24T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxPdU05UFlqWFpDZTB5ME5vT0lnbzBkY2tQZmlhVnRwWTJrdV9DbjVlYUUyaVNmdEtFMjZxUFU3NkZHYzA3UEdhekViUFNnX0hNRXItRGoyVkhja3RjVEdOQ0lXbjl2amxFRHNPZmp2eEtmN3NNSXVjSThYTm9ySUsyZXhGNkpkd1V1QkRXZDZobUFQZFRtNXExS1N2REduNVROM3dkWkliYUJjRlBGdE9FVVNZUTdTaGpFRDY2Mmx4OW56WVpmR1JENGFfT2JZYTRySGJDa3F6eFhlWXlt?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Oorzaken van de politieke impasse, komende verkiezingen: een kersttoespraak van de koning die op verschillende manieren kan worden geïnterpreteerd",
+          "summary": ""
+        },
+        "de": {
+          "title": "Ursachen der politischen Pattsituation, bevorstehende Wahlen: Eine Weihnachtsansprache des Königs, die viel Raum für Interpretationen lässt",
+          "summary": ""
+        },
+        "en": {
+          "title": "Causes of the political deadlock, upcoming elections: a Christmas speech by the King open to multiple interpretations",
           "summary": ""
         }
       }
