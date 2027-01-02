@@ -1,11 +1,11 @@
 {
-  "fetchedAt": "2027-01-02T08:00:49.161741Z",
+  "fetchedAt": "2027-01-02T08:15:28.723616Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
     "enabled": true,
-    "translatedNew": 3,
-    "cacheHits": 87,
+    "translatedNew": 0,
+    "cacheHits": 90,
     "error": null
   },
   "status": {
