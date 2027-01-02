@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T13:30:55.032961Z",
+  "fetchedAt": "2027-01-02T13:45:27.256454Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -598,31 +598,7 @@
       }
     },
     {
-      "id": "en-live-5-federalgovernm",
-      "title": "Federal government releases €286 million for Brussels public works",
-      "summary": "",
-      "category": "Budget & Spending",
-      "timestamp": "2026-12-24T01:02:58Z",
-      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTV9DRGd1ckl1akRCTnZYUUlEUWJ6YVB0a2RwVXRpbzZmYnBkcndCVTQ1OFVxSHBhUG1tZ3FUS1BmOE9rM1c0bFdFaXdSd3NPZHY4YjBqTUJzbWpZNGpGV25lN29nS1FONk9TbzVHdlY0ZEV2VTVSeGVjU184aFZ1QTlkSnhyVEIwdzJxVm5mWEFXZFhLOVkySGRqU25JaE80ZDJOVUplNA?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Le gouvernement fédéral débloque 286 millions d'euros pour les travaux publics à Bruxelles",
-          "summary": ""
-        },
-        "nl": {
-          "title": "De federale regering maakt 286 miljoen euro vrij voor openbare werken in Brussel",
-          "summary": ""
-        },
-        "de": {
-          "title": "Die Bundesregierung stellt 286 Millionen Euro für öffentliche Bauvorhaben in Brüssel bereit",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-6-francophonepar",
+      "id": "en-live-5-francophonepar",
       "title": "Francophone parties reject De Wever's path to Belgian elections",
       "summary": "",
       "category": "Elections",
@@ -646,7 +622,7 @@
       }
     },
     {
-      "id": "en-live-7-federalgovernm",
+      "id": "en-live-6-federalgovernm",
       "title": "Federal government approves security funding for European summits in Brussels",
       "summary": "",
       "category": "Budget & Spending",
@@ -670,7 +646,7 @@
       }
     },
     {
-      "id": "en-live-8-flemishfarrigh",
+      "id": "en-live-7-flemishfarrigh",
       "title": "Flemish far-right leader backs his party for early elections",
       "summary": "",
       "category": "Elections",
@@ -694,7 +670,7 @@
       }
     },
     {
-      "id": "en-live-9-deweveropensdo",
+      "id": "en-live-8-deweveropensdo",
       "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
@@ -718,7 +694,7 @@
       }
     },
     {
-      "id": "en-live-10-governmentcoll",
+      "id": "en-live-9-governmentcoll",
       "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
       "summary": "",
       "category": "Caretaker Gov",
@@ -737,6 +713,30 @@
         },
         "de": {
           "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-10-dewevertomakef",
+      "title": "De Wever to make first Parliamentary appearance since resigning as PM",
+      "summary": "",
+      "category": "Caretaker Gov",
+      "timestamp": "2026-12-16T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlRLRGlHSUlwV2lqRXZweDhqZWFvRUkwQXF0Y3pwWjFBZ2JRZ19tZUEtY0h5WTNVbnN1VmZkZkJ1MVRCaGw1cVJSVEZqbWJ5WmNodXNaVGFfeTFKNGF2bF9PQ0FiZklSV3VYNG8xRzFQQzAyekNNQjBhT0cyVHE0YTRSQnZseTVrMVlSR09hLUlMWWFDdjl6MGZTZERXNldCWkxHTWl0X28wQkU?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "De Wever fera sa première apparition au Parlement depuis sa démission du poste de Premier ministre",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Wever verschijnt voor het eerst in het parlement sinds zijn aftreden als premier",
+          "summary": ""
+        },
+        "de": {
+          "title": "De Wever tritt zum ersten Mal seit seinem Rücktritt als Ministerpräsident vor dem Parlament auf",
           "summary": ""
         }
       }
