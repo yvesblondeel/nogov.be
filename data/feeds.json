@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T15:15:28.100669Z",
+  "fetchedAt": "2027-01-02T15:30:38.623158Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -14,7 +14,7 @@
     "enLive": true,
     "frSourcesOk": 4,
     "nlSourcesOk": 5,
-    "enSourcesOk": 3
+    "enSourcesOk": 4
   },
   "fr": [
     {
@@ -646,7 +646,31 @@
       }
     },
     {
-      "id": "en-live-7-flemishfarrigh",
+      "id": "en-live-7-federalgovernm",
+      "title": "Federal government approves security funding for European summits in Brussels",
+      "summary": "",
+      "category": "Budget & Spending",
+      "timestamp": "2026-12-23T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPbFo4dWVnNHhsZk44Wm13NC04QUJqVWJkOHhJcmw1Tm51WDFuazFmNnpLM0JReXN2dEhHdWpHbUE2ZkY5dHY3SkRVc0gzQWw0WUtOeDBtSkdfdHJMT08yQ1JEdVpobGRvRDF4UEdlU2hjRXVqRVZpQ1lnSExoOGxCSW1vcU1paTlDQktVcmVtYWlTVWE4dEhicGRWNEdoMW9nend6cElJM0RvSGQwQ0p2MEJMQkw4Zw?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le gouvernement fédéral approuve le financement des mesures de sécurité pour les sommets européens à Bruxelles",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De federale regering keurt veiligheidsfinanciering goed voor Europese topontmoetingen in Brussel",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Bundesregierung genehmigt Sicherheitsmittel für die EU-Gipfeltreffen in Brüssel",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-8-flemishfarrigh",
       "title": "Flemish far-right leader backs his party for early elections",
       "summary": "",
       "category": "Elections",
@@ -665,30 +689,6 @@
         },
         "de": {
           "title": "Flügelrechter flämischer Politiker spricht sich für vorgezogene Wahlen aus",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-8-farleftpartyma",
-      "title": "Far-left party makes significant gains in Wallonia after government collapse",
-      "summary": "",
-      "category": "Caretaker Gov",
-      "timestamp": "2026-12-20T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTdXVEpkZ3pHZ0tmNjVrSGplMkVqTGNWamhicXpZT0hNTHZQMTB3RDhIdEJhYWRtTEQtcVVUUGwzWVRoWE5XV1c3T1h3WlBvQnJTa0cxZGs3cFNmeTl5cDdHM09HVm9lR25tdDFFeWU2WDVwczNkb3dNMWFjdUNTOW05c254bjhUYk9LcE55ek1fRFI4VEFMcElVaGl6aWtWYW1ZdjFGMk9vU0w0bHJlNDlndGw?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Un parti d'extrême gauche enregistre des gains importants en Wallonie après la chute du gouvernement",
-          "summary": ""
-        },
-        "nl": {
-          "title": "Extreemlinkse partij boekt aanzienlijke winst in Wallonië na het vallen van de regering",
-          "summary": ""
-        },
-        "de": {
-          "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
           "summary": ""
         }
       }
@@ -718,25 +718,25 @@
       }
     },
     {
-      "id": "en-live-10-dewevertomakef",
-      "title": "De Wever to make first Parliamentary appearance since resigning as PM",
+      "id": "en-live-10-governmentcoll",
+      "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
       "summary": "",
       "category": "Caretaker Gov",
-      "timestamp": "2026-12-16T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlRLRGlHSUlwV2lqRXZweDhqZWFvRUkwQXF0Y3pwWjFBZ2JRZ19tZUEtY0h5WTNVbnN1VmZkZkJ1MVRCaGw1cVJSVEZqbWJ5WmNodXNaVGFfeTFKNGF2bF9PQ0FiZklSV3VYNG8xRzFQQzAyekNNQjBhT0cyVHE0YTRSQnZseTVrMVlSR09hLUlMWWFDdjl6MGZTZERXNldCWkxHTWl0X28wQkU?oc=5",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjhObjNVM3Y4VEk5WXF0ajNKZElKOFVSZDBUNHlwYWFmWkplYklZYXYzR0FGRzZnOHNfaDF6cHJCa25JWFR4TzlpbHZRU3dLcE9NcjBRY3FkeW5PZTZtR3AydGJxam1JcFhPS25NbDJwYndfWmh3N05BQVNVa2pOMUljdmZnRDltQ092ZXpQM0FWeXFoMDZNdTIwNlNkN181OVdWTENjSG1GakZiQlE?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "De Wever fera sa première apparition au Parlement depuis sa démission du poste de Premier ministre",
+          "title": "La chute du gouvernement pourrait retarder l'adoption des lois belges relatives aux droits des travailleurs et des consommateurs",
           "summary": ""
         },
         "nl": {
-          "title": "De Wever verschijnt voor het eerst in het parlement sinds zijn aftreden als premier",
+          "title": "De val van de regering zou de Belgische wetgeving inzake werknemers- en consumentenrechten kunnen vertragen",
           "summary": ""
         },
         "de": {
-          "title": "De Wever tritt zum ersten Mal seit seinem Rücktritt als Ministerpräsident vor dem Parlament auf",
+          "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
           "summary": ""
         }
       }
