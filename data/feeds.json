@@ -1,20 +1,20 @@
 {
-  "fetchedAt": "2027-01-02T09:15:28.089209Z",
+  "fetchedAt": "2027-01-02T09:31:03.305428Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
     "enabled": true,
     "translatedNew": 0,
-    "cacheHits": 90,
+    "cacheHits": 0,
     "error": null
   },
   "status": {
-    "frLive": true,
-    "nlLive": true,
-    "enLive": true,
-    "frSourcesOk": 4,
-    "nlSourcesOk": 5,
-    "enSourcesOk": 4
+    "frLive": false,
+    "nlLive": false,
+    "enLive": false,
+    "frSourcesOk": 1,
+    "nlSourcesOk": 1,
+    "enSourcesOk": 0
   },
   "fr": [
     {
