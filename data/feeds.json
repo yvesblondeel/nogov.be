@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T10:30:38.298854Z",
+  "fetchedAt": "2027-01-02T10:45:41.892239Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -452,7 +452,31 @@
       }
     },
     {
-      "id": "nl-live-9-vervroegdeverk",
+      "id": "nl-live-9-michaelvandroo",
+      "title": "VIDEO Michaël Van Droogenbroeck: \"Signalen dat Bouchez mogelijk op btw zou willen terugkomen\"",
+      "summary": "",
+      "category": "Begroting 2027",
+      "timestamp": "2026-12-22T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81UXhrRTYxek45dmQ4TU9VcDZnSjExbktTUzAydnFFcEdNQ3ZUX0NmcFdaSFdDN3dQQlB6eTdiQ0hqaGlVMkJ0OEgwYjVFVk5kRTNPQ3lZTHBMM2dBc2dJZDMyQVhKOHkyZmV0T0pQSGdyQVZHSmsyTEY2Yw?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "VIDÉO Michaël Van Droogenbroeck : « Des signes indiquant que Bouchez pourrait vouloir revenir sur la TVA »",
+          "summary": ""
+        },
+        "de": {
+          "title": "VIDEO Michaël Van Droogenbroeck: „Anzeichen dafür, dass Bouchez möglicherweise auf die Mehrwertsteuer zurückkommen möchte“",
+          "summary": ""
+        },
+        "en": {
+          "title": "VIDEO Michaël Van Droogenbroeck: \"There are indications that Bouchez might want to revisit the issue of VAT\"",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-10-vervroegdeverk",
       "title": "Vervroegde verkiezingen lijken dichterbij, maar wanneer kunnen die dan plaatsvinden?",
       "summary": "",
       "category": "Verkiezingen",
@@ -471,30 +495,6 @@
         },
         "en": {
           "title": "Early elections seem to be drawing nearer, but when might they take place?",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-10-150talmensenbe",
-      "title": "150-tal mensen betoogt tegen Arizona-regering aan Zuidstation in Brussel, enkele arrestaties",
-      "summary": "",
-      "category": "Arizona-coalitie",
-      "timestamp": "2026-12-19T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnd2RXNnZpZW9acTFZUEZnYk5hTTQzN3o0Y0xvbXlrTW95aHpoeG82X1ZyMXRpY1JBQ2ZnMmY4eHNaZ1o1dlhzM2o3STh5aVlIeUFZSHVZZUx5TTg4M3RfeG5td09nc1JERWpkTDNHZE5XNTRHeEJ6dQ?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Environ 150 personnes manifestent contre le gouvernement de l'Arizona à la gare du Midi à Bruxelles ; quelques arrestations ont eu lieu",
-          "summary": ""
-        },
-        "de": {
-          "title": "Rund 150 Menschen demonstrieren am Südbahnhof in Brüssel gegen die Regierung von Arizona; es kam zu einigen Festnahmen",
-          "summary": ""
-        },
-        "en": {
-          "title": "Around 150 people protest against the Arizona government at Brussels South Station; several arrests",
           "summary": ""
         }
       }
