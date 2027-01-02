@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T12:00:49.274687Z",
+  "fetchedAt": "2027-01-02T12:15:28.933441Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -138,31 +138,7 @@
       }
     },
     {
-      "id": "fr-live-6-affairescouran",
-      "title": "Affaires courantes : le contrat de gestion de bpost prolongé en 2027",
-      "summary": "",
-      "category": "Affaires courantes",
-      "timestamp": "2026-12-23T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0t5R2lmWG9nLV9TazZyWU9FbldBb2tHWG5veDBkTFd2dGZUU3lsZG1FZENIRU92ZmN5TUV5YWY0ajhqWktScE4wWHVSbThWWDFJbVg5WXN2LUlfeEo2WWNhbWpVVlNZeldMWURwNDBEc2hld2twejlOQS16bUJybWpVempfamhsNG1lZkNtRmRnLUlobVIyNV85ekhmaWd4VWNXRlJ3?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "Dagelijkse gang van zaken: het beheercontract van bpost verlengd tot 2027",
-          "summary": ""
-        },
-        "de": {
-          "title": "Laufende Angelegenheiten: Der Verwaltungsvertrag mit bpost wurde bis 2027 verlängert",
-          "summary": ""
-        },
-        "en": {
-          "title": "Day-to-day business: bpost’s management contract extended until 2027",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-7-chutedugouvern",
+      "id": "fr-live-6-chutedugouvern",
       "title": "Chute du gouvernement fédéral : le MR privilégie toujours la relance de l’Arizona",
       "summary": "",
       "category": "Coalition Arizona",
@@ -181,6 +157,30 @@
         },
         "en": {
           "title": "Fall of the federal government: the MR still prioritises Arizona’s recovery",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-7-affairescouran",
+      "title": "Affaires courantes : le contrat de gestion de bpost prolongé en 2027",
+      "summary": "",
+      "category": "Affaires courantes",
+      "timestamp": "2026-12-23T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQS0t5R2lmWG9nLV9TazZyWU9FbldBb2tHWG5veDBkTFd2dGZUU3lsZG1FZENIRU92ZmN5TUV5YWY0ajhqWktScE4wWHVSbThWWDFJbVg5WXN2LUlfeEo2WWNhbWpVVlNZeldMWURwNDBEc2hld2twejlOQS16bUJybWpVempfamhsNG1lZkNtRmRnLUlobVIyNV85ekhmaWd4VWNXRlJ3?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Dagelijkse gang van zaken: het beheercontract van bpost verlengd tot 2027",
+          "summary": ""
+        },
+        "de": {
+          "title": "Laufende Angelegenheiten: Der Verwaltungsvertrag mit bpost wurde bis 2027 verlängert",
+          "summary": ""
+        },
+        "en": {
+          "title": "Day-to-day business: bpost’s management contract extended until 2027",
           "summary": ""
         }
       }
