@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T13:45:27.256454Z",
+  "fetchedAt": "2027-01-02T14:00:56.044917Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -13,7 +13,7 @@
     "nlLive": true,
     "enLive": true,
     "frSourcesOk": 4,
-    "nlSourcesOk": 5,
+    "nlSourcesOk": 4,
     "enSourcesOk": 4
   },
   "fr": [
@@ -308,55 +308,7 @@
       }
     },
     {
-      "id": "nl-live-3-vooruitzegtnee",
-      "title": "VIDEO Vooruit zegt nee tegen voorstel De Wever: \"Het spel van zwartepieten komt weer op gang\"",
-      "summary": "",
-      "category": "Arizona-coalitie",
-      "timestamp": "2026-12-29T12:24:05Z",
-      "url": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNd2NmSzBhSHJVVUgxcGh3SFJmUFYycFh6RTVkSUxtSWs3eGlCaEVpbEFvZUNXbVl2UmdLdDBBWGJHZmpqdHQwUTRLS09XX1k4NTdPR2FaU093a3E0LTd5S0MwcDNLYW0xMF9kVmg0YmtaWHNlWmhlcDJ4RFJrQWJtbTZwODFBcl9NejN0WFVhZEZfQmx5bHpPQU4yeUdlaTFP?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "VIDÉO : Vooruit rejette la proposition de De Wever : « Le jeu du bouc émissaire recommence »",
-          "summary": ""
-        },
-        "de": {
-          "title": "VIDEO: „Vooruit“ lehnt De Wevers Vorschlag ab: „Das Schwarze-Peter-Spiel geht wieder los“",
-          "summary": ""
-        },
-        "en": {
-          "title": "VIDEO Vooruit rejects De Wever’s proposal: “The blame game is starting up again”",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-4-vooruitwijstni",
-      "title": "Vooruit wijst nieuw begrotingsvoorstel De Wever af: \"Licht in Wetstraat 16 is stilaan aan het doven\"",
-      "summary": "",
-      "category": "Begroting 2027",
-      "timestamp": "2026-12-29T09:12:24Z",
-      "url": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQRHNoWG50SVA5TTRSNnl2UmlGczU3dm5jNjctYUUtb21IaWpXUU4tVDBFWnBaMEhrc0hCRGpLTTlKVUdLLVI5Skt5Yy04ZlpSTHFfU1llNjFucjZFZjQxYV9NdUpLc08xenRjVy10LUJLMmlqNXp2VEYxeTc1MDRXdVo3aDE0dC1PaFc2XzV2MEZNRXpLcDVkNENONA?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "Vooruit rejette la nouvelle proposition de budget de De Wever : « La lumière au 16 de la Wetstraat s'éteint peu à peu »",
-          "summary": ""
-        },
-        "de": {
-          "title": "„Vooruit“ lehnt De Wevers neuen Haushaltsentwurf ab: „Das Licht in der Wetstraat 16 erlischt langsam“",
-          "summary": ""
-        },
-        "en": {
-          "title": "Vooruit rejects De Wever’s new budget proposal: “The light at 16 Wetstraat is gradually fading”",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-5-koningfiliphar",
+      "id": "nl-live-3-koningfiliphar",
       "title": "VIDEO Koning Filip hard voor politieke stilstand in kersttoespraak",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -380,7 +332,7 @@
       }
     },
     {
-      "id": "nl-live-6-bekijkhierdeja",
+      "id": "nl-live-4-bekijkhierdeja",
       "title": "VIDEO Bekijk hier de jaarlijkse kersttoespraak van koning Filip",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -404,7 +356,7 @@
       }
     },
     {
-      "id": "nl-live-7-kersttoespraak",
+      "id": "nl-live-5-kersttoespraak",
       "title": "Kersttoespraak als bolwassing voor de politiek? Twee Wetstraatwatchers over overeenkomst met discours van de premier",
       "summary": "",
       "category": "Koninklijk Paleis",
@@ -428,7 +380,7 @@
       }
     },
     {
-      "id": "nl-live-8-belangrijkesom",
+      "id": "nl-live-6-belangrijkesom",
       "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
       "summary": "",
       "category": "Federale politiek",
@@ -452,31 +404,7 @@
       }
     },
     {
-      "id": "nl-live-9-michaelvandroo",
-      "title": "VIDEO Michaël Van Droogenbroeck: \"Signalen dat Bouchez mogelijk op btw zou willen terugkomen\"",
-      "summary": "",
-      "category": "Begroting 2027",
-      "timestamp": "2026-12-22T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81UXhrRTYxek45dmQ4TU9VcDZnSjExbktTUzAydnFFcEdNQ3ZUX0NmcFdaSFdDN3dQQlB6eTdiQ0hqaGlVMkJ0OEgwYjVFVk5kRTNPQ3lZTHBMM2dBc2dJZDMyQVhKOHkyZmV0T0pQSGdyQVZHSmsyTEY2Yw?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "VIDÉO Michaël Van Droogenbroeck : « Des signes indiquant que Bouchez pourrait vouloir revenir sur la TVA »",
-          "summary": ""
-        },
-        "de": {
-          "title": "VIDEO Michaël Van Droogenbroeck: „Anzeichen dafür, dass Bouchez möglicherweise auf die Mehrwertsteuer zurückkommen möchte“",
-          "summary": ""
-        },
-        "en": {
-          "title": "VIDEO Michaël Van Droogenbroeck: \"There are indications that Bouchez might want to revisit the issue of VAT\"",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-10-vervroegdeverk",
+      "id": "nl-live-7-vervroegdeverk",
       "title": "Vervroegde verkiezingen lijken dichterbij, maar wanneer kunnen die dan plaatsvinden?",
       "summary": "",
       "category": "Verkiezingen",
@@ -495,6 +423,78 @@
         },
         "en": {
           "title": "Early elections seem to be drawing nearer, but when might they take place?",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-8-150talmensenbe",
+      "title": "150-tal mensen betoogt tegen Arizona-regering aan Zuidstation in Brussel, enkele arrestaties",
+      "summary": "",
+      "category": "Arizona-coalitie",
+      "timestamp": "2026-12-19T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBnd2RXNnZpZW9acTFZUEZnYk5hTTQzN3o0Y0xvbXlrTW95aHpoeG82X1ZyMXRpY1JBQ2ZnMmY4eHNaZ1o1dlhzM2o3STh5aVlIeUFZSHVZZUx5TTg4M3RfeG5td09nc1JERWpkTDNHZE5XNTRHeEJ6dQ?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Environ 150 personnes manifestent contre le gouvernement de l'Arizona à la gare du Midi à Bruxelles ; quelques arrestations ont eu lieu",
+          "summary": ""
+        },
+        "de": {
+          "title": "Rund 150 Menschen demonstrieren am Südbahnhof in Brüssel gegen die Regierung von Arizona; es kam zu einigen Festnahmen",
+          "summary": ""
+        },
+        "en": {
+          "title": "Around 150 people protest against the Arizona government at Brussels South Station; several arrests",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-9-vooruitencdvwe",
+      "title": "Vooruit en CD&V weigeren in lopende zaken groen licht voor aankoop 11 extra F-35's",
+      "summary": "",
+      "category": "Lopende zaken",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE1IRVdZQzFZZ0ppbU1DRVFRVFBCdWlpTFFQNDJaTmlUX29yOUhVNk1mTHFPSmNacE13RkdTWlVPYVRvdTBRXzNuX2ZTTWR2VFBoZnl6OHpfZi16dXpkY01va3gyejF6SWhOeGszaVNYUm9WZw?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le Vooruit et le CD&V refusent de donner leur feu vert à l'achat de 11 F-35 supplémentaires dans le cadre des dossiers en cours",
+          "summary": ""
+        },
+        "de": {
+          "title": "Vooruit und CD&V verweigern in laufenden Verfahren die Genehmigung für den Kauf von 11 weiteren F-35",
+          "summary": ""
+        },
+        "en": {
+          "title": "Vooruit and CD&V refuse to give the go-ahead for the purchase of 11 additional F-35s in ongoing cases",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-10-spreekjeovergr",
+      "title": "\"Spreek je over Grondwet, dan spreek je over staatshervorming\": heeft Bart De Wever kiescampagne N-VA afgetrapt met verklaring in Kamer?",
+      "summary": "",
+      "category": "Verkiezingen",
+      "timestamp": "2026-12-17T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxONjB2R1hfbTVGYUJUMVh5dE9URm94VjMxWmpRQjNzRkpRU0QzRnk0QWt2MF9lX1dZRkk4M1F2TFNZR0FzazZBN2cwNzJkNEZTZWxIZmE3T242ZnRmSnE2c2pFalBtcl9rdHdxYVdPYmRGMFg0UnphMC1LX0lFMWVFUmxWSHJlclpDbkNUT2VQb2k2STRQcTlhZnhBMlVTN2JfcHlocnRLSjQ?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "« Parler de Constitution, c'est parler de réforme de l'État » : Bart De Wever a-t-il lancé la campagne électorale de la N-VA par cette déclaration à la Chambre ?",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Wenn man über die Verfassung spricht, spricht man über eine Staatsreform“: Hat Bart De Wever mit dieser Erklärung im Parlament den Wahlkampf der N-VA eingeläutet?",
+          "summary": ""
+        },
+        "en": {
+          "title": "\"When you talk about the Constitution, you’re talking about state reform\": did Bart De Wever kick off the N-VA’s election campaign with a statement in the Chamber?",
           "summary": ""
         }
       }
@@ -598,7 +598,31 @@
       }
     },
     {
-      "id": "en-live-5-francophonepar",
+      "id": "en-live-5-federalgovernm",
+      "title": "Federal government releases €286 million for Brussels public works",
+      "summary": "",
+      "category": "Budget & Spending",
+      "timestamp": "2026-12-24T01:02:58Z",
+      "url": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOTV9DRGd1ckl1akRCTnZYUUlEUWJ6YVB0a2RwVXRpbzZmYnBkcndCVTQ1OFVxSHBhUG1tZ3FUS1BmOE9rM1c0bFdFaXdSd3NPZHY4YjBqTUJzbWpZNGpGV25lN29nS1FONk9TbzVHdlY0ZEV2VTVSeGVjU184aFZ1QTlkSnhyVEIwdzJxVm5mWEFXZFhLOVkySGRqU25JaE80ZDJOVUplNA?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le gouvernement fédéral débloque 286 millions d'euros pour les travaux publics à Bruxelles",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De federale regering maakt 286 miljoen euro vrij voor openbare werken in Brussel",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die Bundesregierung stellt 286 Millionen Euro für öffentliche Bauvorhaben in Brüssel bereit",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-6-francophonepar",
       "title": "Francophone parties reject De Wever's path to Belgian elections",
       "summary": "",
       "category": "Elections",
@@ -622,7 +646,7 @@
       }
     },
     {
-      "id": "en-live-6-federalgovernm",
+      "id": "en-live-7-federalgovernm",
       "title": "Federal government approves security funding for European summits in Brussels",
       "summary": "",
       "category": "Budget & Spending",
@@ -646,7 +670,7 @@
       }
     },
     {
-      "id": "en-live-7-flemishfarrigh",
+      "id": "en-live-8-flemishfarrigh",
       "title": "Flemish far-right leader backs his party for early elections",
       "summary": "",
       "category": "Elections",
@@ -670,7 +694,7 @@
       }
     },
     {
-      "id": "en-live-8-deweveropensdo",
+      "id": "en-live-9-deweveropensdo",
       "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
@@ -694,7 +718,7 @@
       }
     },
     {
-      "id": "en-live-9-governmentcoll",
+      "id": "en-live-10-governmentcoll",
       "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
       "summary": "",
       "category": "Caretaker Gov",
@@ -713,30 +737,6 @@
         },
         "de": {
           "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-10-dewevertomakef",
-      "title": "De Wever to make first Parliamentary appearance since resigning as PM",
-      "summary": "",
-      "category": "Caretaker Gov",
-      "timestamp": "2026-12-16T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOZlRLRGlHSUlwV2lqRXZweDhqZWFvRUkwQXF0Y3pwWjFBZ2JRZ19tZUEtY0h5WTNVbnN1VmZkZkJ1MVRCaGw1cVJSVEZqbWJ5WmNodXNaVGFfeTFKNGF2bF9PQ0FiZklSV3VYNG8xRzFQQzAyekNNQjBhT0cyVHE0YTRSQnZseTVrMVlSR09hLUlMWWFDdjl6MGZTZERXNldCWkxHTWl0X28wQkU?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "De Wever fera sa première apparition au Parlement depuis sa démission du poste de Premier ministre",
-          "summary": ""
-        },
-        "nl": {
-          "title": "De Wever verschijnt voor het eerst in het parlement sinds zijn aftreden als premier",
-          "summary": ""
-        },
-        "de": {
-          "title": "De Wever tritt zum ersten Mal seit seinem Rücktritt als Ministerpräsident vor dem Parlament auf",
           "summary": ""
         }
       }
