@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T07:15:28.262662Z",
+  "fetchedAt": "2027-01-02T07:30:37.835577Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -13,7 +13,7 @@
     "nlLive": true,
     "enLive": true,
     "frSourcesOk": 4,
-    "nlSourcesOk": 4,
+    "nlSourcesOk": 5,
     "enSourcesOk": 4
   },
   "fr": [
@@ -428,7 +428,31 @@
       }
     },
     {
-      "id": "nl-live-8-vervroegdeverk",
+      "id": "nl-live-8-belangrijkesom",
+      "title": "Belangrijke som voor tunnelwerken: federale regering keurt 286 miljoen goed voor Brussel",
+      "summary": "",
+      "category": "Federale politiek",
+      "timestamp": "2026-12-23T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMinwFBVV95cUxNVU5admlubTFxU2steGhnX1lXaHBGMmc5SUtNc1V1RGFOWjhVdGR5SDRqb3BNS2NMT19PbW51Ujk1bjQzVjlJRjR4UTdoSWp3R2dTUVB6VkZOYjk0cUtuZF9fUENzXzhVUUNHRkRtNVd1dm9DelcxQVlGVlREQWVaUVU0dXpPOURGQ1NaYU9HYnlZUFY3RVlJenVjTkFTRjg?oc=5",
+      "source": "VRT NWS",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Une somme importante pour les travaux du tunnel : le gouvernement fédéral approuve une enveloppe de 286 millions pour Bruxelles",
+          "summary": ""
+        },
+        "de": {
+          "title": "Bedeutende Summe für Tunnelbauarbeiten: Bundesregierung bewilligt 286 Millionen für Brüssel",
+          "summary": ""
+        },
+        "en": {
+          "title": "Major funding for tunnel works: federal government approves 286 million for Brussels",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "nl-live-9-vervroegdeverk",
       "title": "Vervroegde verkiezingen lijken dichterbij, maar wanneer kunnen die dan plaatsvinden?",
       "summary": "",
       "category": "Verkiezingen",
@@ -452,7 +476,7 @@
       }
     },
     {
-      "id": "nl-live-9-150talmensenbe",
+      "id": "nl-live-10-150talmensenbe",
       "title": "150-tal mensen betoogt tegen Arizona-regering aan Zuidstation in Brussel, enkele arrestaties",
       "summary": "",
       "category": "Arizona-coalitie",
@@ -471,30 +495,6 @@
         },
         "en": {
           "title": "Around 150 people protest against the Arizona government at Brussels South Station; several arrests",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "nl-live-10-veelvragenvoor",
-      "title": "VIDEO Veel vragen voor premier De Wever in de Kamer: \"Het mag nu toch stilaan beginnen komen, is er een plan?\"",
-      "summary": "",
-      "category": "Federale politiek",
-      "timestamp": "2026-12-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdEFDTTdJVTlWZ0xla2ZQZ2dRek9uazFrYURabEpZejRkdk5xUFd4ZkcxbFRCaU9Rd2Q5Y3F0OWk5SlBZTDQ5aHRrY3FLcTREVnRabThEdEhYRWJvY2cwQXE0bkJVSGluVWd4T3hHbVZ3aDR6dVAwbldYMzk5d25sYmFUTmh5dWhr?oc=5",
-      "source": "VRT NWS",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "VIDÉO : De nombreuses questions adressées au Premier ministre De Wever à la Chambre : « Ça devrait quand même commencer à se mettre en place maintenant, y a-t-il un plan ? »",
-          "summary": ""
-        },
-        "de": {
-          "title": "VIDEO Viele Fragen an Ministerpräsident De Wever im Parlament: „Es sollte doch langsam losgehen – gibt es einen Plan?“",
-          "summary": ""
-        },
-        "en": {
-          "title": "VIDEO: Lots of questions for Prime Minister De Wever in the Chamber: “Surely things can start to get back to normal now – is there a plan?”",
           "summary": ""
         }
       }
