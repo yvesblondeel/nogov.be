@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T06:45:27.536175Z",
+  "fetchedAt": "2027-01-02T07:00:44.334061Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -14,7 +14,7 @@
     "enLive": true,
     "frSourcesOk": 4,
     "nlSourcesOk": 5,
-    "enSourcesOk": 4
+    "enSourcesOk": 3
   },
   "fr": [
     {
