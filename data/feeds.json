@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T12:45:37.357504Z",
+  "fetchedAt": "2027-01-02T13:00:45.287134Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -555,7 +555,7 @@
       "summary": "",
       "category": "Budget & Spending",
       "timestamp": "2026-12-29T11:55:57Z",
-      "url": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOMk1YczlCbWR6ZEdSWk5fQl90THhta0hjalBVcTlDbzFIU1E1OHJZX0RWNDR0MnhvTlBwVkdpQmJNVFVxMFVFVHhfbHk4VG9DMnFIbjlEdHBZbHd4SWdtb2swSTRwN0V6cWpDN3dFUWxPclFsbWw4eC1qM21Xa2p4dl9tQW9UWER4U1lJZVRCSmV4SjNGZkFKbXRuclktN0FHay1KZkxHZ1hsWUZSSUlnVg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPUHlzNFJnbXlLODB2NGpBQkhwa0ZDMEpubFVCVzJ2QlhyZmdEQ093MlBxa2dXangtNjQtMTNINy1hREd5dUNYU05FaGFVMDFCUlp0TlhnLU1QRmhuU3Z4eGlLdHNSOGxteTZGb2NDSVpVX05sU1ZIYlB0RHVlbFFEVVJ3cFNoVVpyVXRRVWJZU2ZUcFlFcjJaU0VwYWhEc0NjeDk3ckZB?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
@@ -622,7 +622,31 @@
       }
     },
     {
-      "id": "en-live-6-francophonepar",
+      "id": "en-live-6-belgiangovernm",
+      "title": "Belgian government wants to give intelligence services powers to disrupt threats",
+      "summary": "",
+      "category": "Federal Politics",
+      "timestamp": "2026-12-23T12:29:27Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSEtXQUtzM2dmRWtMS01QZndGZF82LTBNN0FQVE1RWGYtLW4xMzZ1Y3NrVXBRXzRDTmRaanhqMEdrdDNNM2lULTdzNzZCdW5RUjVvQWNxdkd1MXlKcFBRSGs3Y1AxajBMXzdfVWdKbE9QMjYya2FET1lGQktKMXdWbVIwdFI4a0E0UlJuQ21xVVdjRmRZeTdGUFF4LVAxR2dOdXFzbVhqNjh5aFVMcXVXdlUzU2FlcWFGb1E?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le gouvernement belge souhaite doter les services de renseignement de pouvoirs leur permettant de neutraliser les menaces",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Belgische regering wil de inlichtingendiensten bevoegdheden toekennen om dreigingen te verijdelen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die belgische Regierung will den Geheimdiensten Befugnisse zur Abwehr von Bedrohungen einräumen",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-7-francophonepar",
       "title": "Francophone parties reject De Wever's path to Belgian elections",
       "summary": "",
       "category": "Elections",
@@ -646,7 +670,7 @@
       }
     },
     {
-      "id": "en-live-7-federalgovernm",
+      "id": "en-live-8-federalgovernm",
       "title": "Federal government approves security funding for European summits in Brussels",
       "summary": "",
       "category": "Budget & Spending",
@@ -670,7 +694,7 @@
       }
     },
     {
-      "id": "en-live-8-flemishfarrigh",
+      "id": "en-live-9-flemishfarrigh",
       "title": "Flemish far-right leader backs his party for early elections",
       "summary": "",
       "category": "Elections",
@@ -694,7 +718,7 @@
       }
     },
     {
-      "id": "en-live-9-deweveropensdo",
+      "id": "en-live-10-deweveropensdo",
       "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
       "summary": "",
       "category": "Elections",
@@ -713,30 +737,6 @@
         },
         "de": {
           "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-10-governmentcoll",
-      "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
-      "summary": "",
-      "category": "Caretaker Gov",
-      "timestamp": "2026-12-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjhObjNVM3Y4VEk5WXF0ajNKZElKOFVSZDBUNHlwYWFmWkplYklZYXYzR0FGRzZnOHNfaDF6cHJCa25JWFR4TzlpbHZRU3dLcE9NcjBRY3FkeW5PZTZtR3AydGJxam1JcFhPS25NbDJwYndfWmh3N05BQVNVa2pOMUljdmZnRDltQ092ZXpQM0FWeXFoMDZNdTIwNlNkN181OVdWTENjSG1GakZiQlE?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "La chute du gouvernement pourrait retarder l'adoption des lois belges relatives aux droits des travailleurs et des consommateurs",
-          "summary": ""
-        },
-        "nl": {
-          "title": "De val van de regering zou de Belgische wetgeving inzake werknemers- en consumentenrechten kunnen vertragen",
-          "summary": ""
-        },
-        "de": {
-          "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
           "summary": ""
         }
       }
