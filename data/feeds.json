@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T09:00:58.884434Z",
+  "fetchedAt": "2027-01-02T09:15:28.089209Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -12,9 +12,9 @@
     "frLive": true,
     "nlLive": true,
     "enLive": true,
-    "frSourcesOk": 3,
+    "frSourcesOk": 4,
     "nlSourcesOk": 5,
-    "enSourcesOk": 3
+    "enSourcesOk": 4
   },
   "fr": [
     {
@@ -90,31 +90,7 @@
       }
     },
     {
-      "id": "fr-live-4-cetecheccollec",
-      "title": "'Cet échec collectif aurait pu être évité' : dans son discours de Noël, le Roi ne ménage pas les partis au pouvoir au fédéral",
-      "summary": "",
-      "category": "Palais Royal",
-      "timestamp": "2026-12-24T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLUZYbkZ6QUljb0I4OGJuUWZTY1J3d09fMHEwNTBmTWExZ1JWMHB1SzBaWGNkdl9idTZmR3g2X3dhVElrQkxEdHBnNE5BY0YzVm5oYnQ5S2xTM2NLUWozNzV2Zm0zREd0dE5LRWRnd09GZVJvYm5rbFo3M0tYaHFXcVN1cUFrQzlHZlpIYjc0VGd2VjhfcERFRnhOSUVqUkM4aUYzSmllY2pmQ2VyVWJqaW5VVjVrT2Y0RzFGYThNZTR2Y1dKWkVjM1FLdWhjS2NKWXBmbWpDU3QxeUdFOXh2dU85VlFfWjdn?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "'Deze collectieve mislukking had voorkomen kunnen worden': in zijn kersttoespraak spaart de koning de regeringspartijen op federaal niveau niet",
-          "summary": ""
-        },
-        "de": {
-          "title": "„Dieses kollektive Versagen hätte vermieden werden können“: In seiner Weihnachtsansprache nimmt der König kein Blatt vor den Mund gegenüber den Parteien, die auf Bundesebene an der Macht sind",
-          "summary": ""
-        },
-        "en": {
-          "title": "'This collective failure could have been avoided': in his Christmas address, the King did not hold back in his criticism of the parties in power at federal level",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-5-causesdelimpas",
+      "id": "fr-live-4-causesdelimpas",
       "title": "Causes de l'impasse politique, prochaines élections : un discours de Noël du Roi aux multiples interprétations",
       "summary": "",
       "category": "Palais Royal",
@@ -133,6 +109,30 @@
         },
         "en": {
           "title": "Causes of the political deadlock, upcoming elections: a Christmas speech by the King open to multiple interpretations",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-5-cetecheccollec",
+      "title": "'Cet échec collectif aurait pu être évité' : dans son discours de Noël, le Roi ne ménage pas les partis au pouvoir au fédéral",
+      "summary": "",
+      "category": "Palais Royal",
+      "timestamp": "2026-12-24T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOLUZYbkZ6QUljb0I4OGJuUWZTY1J3d09fMHEwNTBmTWExZ1JWMHB1SzBaWGNkdl9idTZmR3g2X3dhVElrQkxEdHBnNE5BY0YzVm5oYnQ5S2xTM2NLUWozNzV2Zm0zREd0dE5LRWRnd09GZVJvYm5rbFo3M0tYaHFXcVN1cUFrQzlHZlpIYjc0VGd2VjhfcERFRnhOSUVqUkM4aUYzSmllY2pmQ2VyVWJqaW5VVjVrT2Y0RzFGYThNZTR2Y1dKWkVjM1FLdWhjS2NKWXBmbWpDU3QxeUdFOXh2dU85VlFfWjdn?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "'Deze collectieve mislukking had voorkomen kunnen worden': in zijn kersttoespraak spaart de koning de regeringspartijen op federaal niveau niet",
+          "summary": ""
+        },
+        "de": {
+          "title": "„Dieses kollektive Versagen hätte vermieden werden können“: In seiner Weihnachtsansprache nimmt der König kein Blatt vor den Mund gegenüber den Parteien, die auf Bundesebene an der Macht sind",
+          "summary": ""
+        },
+        "en": {
+          "title": "'This collective failure could have been avoided': in his Christmas address, the King did not hold back in his criticism of the parties in power at federal level",
           "summary": ""
         }
       }
@@ -622,7 +622,31 @@
       }
     },
     {
-      "id": "en-live-6-francophonepar",
+      "id": "en-live-6-belgiangovernm",
+      "title": "Belgian government wants to give intelligence services powers to disrupt threats",
+      "summary": "",
+      "category": "Federal Politics",
+      "timestamp": "2026-12-23T12:29:27Z",
+      "url": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSEtXQUtzM2dmRWtMS01QZndGZF82LTBNN0FQVE1RWGYtLW4xMzZ1Y3NrVXBRXzRDTmRaanhqMEdrdDNNM2lULTdzNzZCdW5RUjVvQWNxdkd1MXlKcFBRSGs3Y1AxajBMXzdfVWdKbE9QMjYya2FET1lGQktKMXdWbVIwdFI4a0E0UlJuQ21xVVdjRmRZeTdGUFF4LVAxR2dOdXFzbVhqNjh5aFVMcXVXdlUzU2FlcWFGb1E?oc=5",
+      "source": "The Brussels Times",
+      "isLive": true,
+      "translations": {
+        "fr": {
+          "title": "Le gouvernement belge souhaite doter les services de renseignement de pouvoirs leur permettant de neutraliser les menaces",
+          "summary": ""
+        },
+        "nl": {
+          "title": "De Belgische regering wil de inlichtingendiensten bevoegdheden toekennen om dreigingen te verijdelen",
+          "summary": ""
+        },
+        "de": {
+          "title": "Die belgische Regierung will den Geheimdiensten Befugnisse zur Abwehr von Bedrohungen einräumen",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "en-live-7-francophonepar",
       "title": "Francophone parties reject De Wever's path to Belgian elections",
       "summary": "",
       "category": "Elections",
@@ -646,7 +670,7 @@
       }
     },
     {
-      "id": "en-live-7-federalgovernm",
+      "id": "en-live-8-federalgovernm",
       "title": "Federal government approves security funding for European summits in Brussels",
       "summary": "",
       "category": "Budget & Spending",
@@ -670,7 +694,7 @@
       }
     },
     {
-      "id": "en-live-8-flemishfarrigh",
+      "id": "en-live-9-flemishfarrigh",
       "title": "Flemish far-right leader backs his party for early elections",
       "summary": "",
       "category": "Elections",
@@ -694,49 +718,25 @@
       }
     },
     {
-      "id": "en-live-9-deweveropensdo",
-      "title": "De Wever opens door to elections: 'It will ultimately be up to the people to have their say'",
-      "summary": "",
-      "category": "Elections",
-      "timestamp": "2026-12-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNcjNMRjNZUnhpWFJXLXNtWWd0NG5HcEVKYzVHQzNRMXp1S1dseVgwemtHNkoyTUdiTm9WSnE5V0JRMUhuVzBTUlVfREpKVmZxenh3dmJsNG1iTGJ1clBFa1p4MVdBZW1DX0NCMS0zYVdKcTRLdWlzdlo1UHItYnZLRFY4WGcyUm1WWWYyakJvUk10dng4OWNFeVFpdkt5bFdEYTVScXU0NjJINlZnekE?oc=5",
-      "source": "The Brussels Times",
-      "isLive": true,
-      "translations": {
-        "fr": {
-          "title": "De Wever laisse entrevoir la possibilité d'élections : « En fin de compte, c'est au peuple qu'il reviendra de se prononcer »",
-          "summary": ""
-        },
-        "nl": {
-          "title": "De Wever zet de deur open voor verkiezingen: 'Uiteindelijk is het aan het volk om zich uit te spreken'",
-          "summary": ""
-        },
-        "de": {
-          "title": "De Wever lässt die Möglichkeit von Neuwahlen offen: „Letztendlich wird es am Volk liegen, sich zu äußern“",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "en-live-10-governmentcoll",
-      "title": "Government collapse may hold up Belgian laws on worker and consumer rights",
+      "id": "en-live-10-farleftpartyma",
+      "title": "Far-left party makes significant gains in Wallonia after government collapse",
       "summary": "",
       "category": "Caretaker Gov",
-      "timestamp": "2026-12-17T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPTjhObjNVM3Y4VEk5WXF0ajNKZElKOFVSZDBUNHlwYWFmWkplYklZYXYzR0FGRzZnOHNfaDF6cHJCa25JWFR4TzlpbHZRU3dLcE9NcjBRY3FkeW5PZTZtR3AydGJxam1JcFhPS25NbDJwYndfWmh3N05BQVNVa2pOMUljdmZnRDltQ092ZXpQM0FWeXFoMDZNdTIwNlNkN181OVdWTENjSG1GakZiQlE?oc=5",
+      "timestamp": "2026-12-20T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQLTdXVEpkZ3pHZ0tmNjVrSGplMkVqTGNWamhicXpZT0hNTHZQMTB3RDhIdEJhYWRtTEQtcVVUUGwzWVRoWE5XV1c3T1h3WlBvQnJTa0cxZGs3cFNmeTl5cDdHM09HVm9lR25tdDFFeWU2WDVwczNkb3dNMWFjdUNTOW05c254bjhUYk9LcE55ek1fRFI4VEFMcElVaGl6aWtWYW1ZdjFGMk9vU0w0bHJlNDlndGw?oc=5",
       "source": "The Brussels Times",
       "isLive": true,
       "translations": {
         "fr": {
-          "title": "La chute du gouvernement pourrait retarder l'adoption des lois belges relatives aux droits des travailleurs et des consommateurs",
+          "title": "Un parti d'extrême gauche enregistre des gains importants en Wallonie après la chute du gouvernement",
           "summary": ""
         },
         "nl": {
-          "title": "De val van de regering zou de Belgische wetgeving inzake werknemers- en consumentenrechten kunnen vertragen",
+          "title": "Extreemlinkse partij boekt aanzienlijke winst in Wallonië na het vallen van de regering",
           "summary": ""
         },
         "de": {
-          "title": "Der Regierungssturz könnte die Verabschiedung belgischer Gesetze zu Arbeitnehmer- und Verbraucherrechten verzögern",
+          "title": "Extremlinke Partei verzeichnet nach Regierungssturz deutliche Zugewinne in Wallonien",
           "summary": ""
         }
       }
