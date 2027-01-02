@@ -1,5 +1,5 @@
 {
-  "fetchedAt": "2027-01-02T08:15:28.723616Z",
+  "fetchedAt": "2027-01-02T08:26:32.424375Z",
   "caretakerStartIso": "2026-12-12T15:00:00+01:00",
   "translation": {
     "provider": "DeepL",
@@ -186,31 +186,7 @@
       }
     },
     {
-      "id": "fr-live-8-larevuedepress",
-      "title": "La revue de presse : pouvoir d’achat en chute libre, la faute à l’Arizona ?",
-      "summary": "",
-      "category": "Coalition Arizona",
-      "timestamp": "2026-12-22T08:00:00Z",
-      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkhwNVhQVUtoOS1vTm5HeDloaVJ6SUNTX21uVkVIU25NZmNfOW9lb2hCWjRZZkJ2R1ZZMWJuNFVMLWlfQk9HVlFxcFg2V2N0UlREUWdibFo2ZVY2Q3c1eG5yRzZiSklRbHhiS21jamNZUDNyLUlCZ2VuVEVGd1lGTmVSTWFJakhkZmdHSDhaenhLS2VaUHIzT2dLZm1IM2JFUDJSa25yc3BhcmM?oc=5",
-      "source": "RTBF Actu",
-      "isLive": true,
-      "translations": {
-        "nl": {
-          "title": "Persoverzicht: koopkracht in vrije val – is Arizona hier debet aan?",
-          "summary": ""
-        },
-        "de": {
-          "title": "Presseschau: Kaufkraft im freien Fall – ist Arizona schuld?",
-          "summary": ""
-        },
-        "en": {
-          "title": "Press round-up: purchasing power in freefall – is Arizona to blame?",
-          "summary": ""
-        }
-      }
-    },
-    {
-      "id": "fr-live-9-utilisationdar",
+      "id": "fr-live-8-utilisationdar",
       "title": "Utilisation d'armes 'à létalité réduite' par la police : le ministre de l'Intérieur en affaires courantes donne son feu vert pour un projet pilote",
       "summary": "",
       "category": "Affaires courantes",
@@ -229,6 +205,30 @@
         },
         "en": {
           "title": "Use of ‘less-lethal’ weapons by the police: the Minister for Home Affairs (acting) gives the go-ahead for a pilot scheme",
+          "summary": ""
+        }
+      }
+    },
+    {
+      "id": "fr-live-9-larevuedepress",
+      "title": "La revue de presse : pouvoir d’achat en chute libre, la faute à l’Arizona ?",
+      "summary": "",
+      "category": "Coalition Arizona",
+      "timestamp": "2026-12-22T08:00:00Z",
+      "url": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNVkhwNVhQVUtoOS1vTm5HeDloaVJ6SUNTX21uVkVIU25NZmNfOW9lb2hCWjRZZkJ2R1ZZMWJuNFVMLWlfQk9HVlFxcFg2V2N0UlREUWdibFo2ZVY2Q3c1eG5yRzZiSklRbHhiS21jamNZUDNyLUlCZ2VuVEVGd1lGTmVSTWFJakhkZmdHSDhaenhLS2VaUHIzT2dLZm1IM2JFUDJSa25yc3BhcmM?oc=5",
+      "source": "RTBF Actu",
+      "isLive": true,
+      "translations": {
+        "nl": {
+          "title": "Persoverzicht: koopkracht in vrije val – is Arizona hier debet aan?",
+          "summary": ""
+        },
+        "de": {
+          "title": "Presseschau: Kaufkraft im freien Fall – ist Arizona schuld?",
+          "summary": ""
+        },
+        "en": {
+          "title": "Press round-up: purchasing power in freefall – is Arizona to blame?",
           "summary": ""
         }
       }
